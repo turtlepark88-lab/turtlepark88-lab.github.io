@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b3b5c">
+<title>일시불 vs 무이자 할부 계산기 | 최저가정보원</title>
+<meta name="description" content="일시불 할인율과 무이자 할부 개월 수를 넣으면 어느 쪽이 얼마 더 유리한지, 손익분기 할인율이 몇 %인지 바로 계산합니다. 자금 운용 이율(파킹통장·CMA)과 이자소득세 15.4%까지 반영한 무료 계산기.">
+<meta name="keywords" content="일시불 할부 계산기, 무이자 할부 계산, 일시불 할인 비교, 할부 vs 일시불, 손익분기 할인율, 파킹통장 이자, 카드 할부 계산기, 무이자 할부 이득">
+<meta name="author" content="최저가정보원">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://turtlepark88-lab.github.io/installment-calc/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="최저가정보원">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="일시불 vs 무이자 할부 계산기 | 최저가정보원">
+<meta property="og:description" content="일시불 할인과 무이자 할부, 어느 쪽이 얼마 더 유리한지 손익분기 할인율까지 숫자로 계산합니다. 운용 이율·이자소득세 반영, 가입 없이 무료.">
+<meta property="og:url" content="https://turtlepark88-lab.github.io/installment-calc/">
+<meta property="og:image" content="https://turtlepark88-lab.github.io/installment-calc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="일시불 vs 무이자 할부 계산기 | 최저가정보원">
+<meta name="twitter:description" content="일시불 할인과 무이자 할부 중 뭐가 유리한지, 손익분기 할인율이 몇 %인지 계산합니다.">
+<meta name="twitter:image" content="https://turtlepark88-lab.github.io/installment-calc/og.png">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "일시불 vs 무이자 할부 계산기",
+  "url": "https://turtlepark88-lab.github.io/installment-calc/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "일시불 할인율·추가 할인과 무이자 할부 개월 수, 자금 운용 이율(이자소득세 15.4% 반영)을 입력하면 어느 쪽이 얼마 더 유리한지와 손익분기 할인율을 계산하는 무료 계산기.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "publisher": { "@type": "Organization", "name": "최저가정보원", "url": "https://goldmoneytree-us.blogspot.com/" }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "무이자 할부는 무조건 이득인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이자는 0원이지만 공짜는 아닙니다. 일시불로 내면 받을 수 있는 할인·포인트를 포기하고, 할부금을 매달 갚는 동안 남은 돈으로 버는 운용이자만큼만 이득입니다. 상품가 100만원·12개월·연 3%라면 세후 운용이자는 약 1만6천원으로, 일시불 할인이 2% (2만원)만 돼도 일시불이 더 유리합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "손익분기 할인율은 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "손익분기 할인율(%) = (할부 기간 동안의 세후 운용이자 − 추가 포인트·청구할인) ÷ 상품가격 × 100 입니다. 실제 일시불 할인율이 이 값보다 높으면 일시불, 낮으면 무이자 할부가 유리합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "계산에 이자소득세를 넣어야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "파킹통장·CMA 이자는 이자소득세 15.4%(소득세 14% + 지방소득세 1.4%)가 원천징수됩니다. 세후 이자로 비교해야 실제 통장에 남는 돈이 맞습니다. 비과세·세금우대 상품이면 체크를 해제해 세전 기준으로 보세요."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#101b2d;
+    --ink-soft:#4b5b70;
+    --line:#dde4ee;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --brand:#0b3b5c;
+    --brand-2:#0f7a6c;
+    --accent:#1f6feb;
+    --win:#0f7a6c;
+    --win-bg:#e8f6f1;
+    --lose:#8a5a00;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(16,27,45,.06), 0 8px 24px rgba(16,27,45,.06);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    line-height:1.55; font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 16px}
+  main.wrap{padding:22px 16px 40px}
+
+  /* ---------- header ---------- */
+  header.site{
+    background:linear-gradient(135deg,#0b3b5c 0%,#0d4f66 55%,#0f7a6c 100%);
+    color:#fff; padding:22px 0 18px;
+  }
+  .brand{display:flex; align-items:center; gap:12px; color:#fff; text-decoration:none}
+  .brand:hover{text-decoration:none}
+  .brand .mark{
+    width:44px; height:44px; flex:0 0 44px; border-radius:12px;
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.35);
+    display:grid; place-items:center; font-weight:800; font-size:19px; letter-spacing:-.5px;
+  }
+  .brand .name{font-size:19px; margin:0; font-weight:800; letter-spacing:-.4px; line-height:1.3}
+  .brand .name .sub{display:block; font-weight:600; font-size:13px; opacity:.85; letter-spacing:0; margin-top:3px}
+  .brand .go{font-size:12px; opacity:.8; white-space:nowrap; border-bottom:1px dotted rgba(255,255,255,.5); margin-left:auto}
+  header.site nav.pagenav{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px}
+  header.site nav.pagenav a{
+    color:#fff; font-size:12.5px; font-weight:700; padding:6px 11px; border-radius:999px;
+    background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22);
+  }
+  header.site nav.pagenav a:hover{background:rgba(255,255,255,.2); text-decoration:none}
+  @media (max-width:640px){
+    .brand .name{font-size:16px}
+    .brand .go{display:none}
+    header.site .tagline{font-size:13px}
+  }
+
+  h1.page{font-size:24px; line-height:1.4; letter-spacing:-.6px; margin:0 0 8px; word-break:keep-all}
+  p.intro{margin:0 0 18px; color:var(--ink-soft); font-size:14px; word-break:keep-all}
+  p.intro strong{color:var(--ink)}
+
+  /* ---------- presets ---------- */
+  .presets{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px}
+  .chip{
+    appearance:none; font:inherit; font-size:13px; font-weight:700; cursor:pointer;
+    border:1px solid var(--line); background:#fff; color:var(--ink-soft); border-radius:999px; padding:8px 13px;
+  }
+  .chip:hover{border-color:#bcd3e8; color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand); border-color:var(--brand); color:#fff}
+
+  /* ---------- layout / cards ---------- */
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+  @media (max-width:760px){ .grid2{grid-template-columns:1fr} }
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+  .form{padding:16px}
+  .form h2{font-size:15px; margin:0 0 12px; letter-spacing:-.3px}
+  .group{font-size:11.5px; font-weight:800; color:#7a8798; letter-spacing:.4px; margin:14px 0 8px}
+  .group:first-of-type{margin-top:0}
+
+  .field{display:grid; grid-template-columns:1fr 132px; gap:10px; align-items:center; margin-bottom:9px}
+  .field > label{font-size:13.5px; color:var(--ink-soft)}
+  .field .hint{display:block; font-size:11.5px; color:#7a8798; margin-top:1px}
+  .inputwrap{position:relative; display:flex}
+  input.num, select.unit{
+    font:inherit; font-size:14.5px; font-weight:600; font-variant-numeric:tabular-nums;
+    width:100%; padding:9px 26px 9px 10px; border:1px solid var(--line); border-radius:9px; background:#fff; color:var(--ink);
+    text-align:right;
+  }
+  select.unit{padding:9px 6px; text-align:center; cursor:pointer; padding-right:6px}
+  input.num:focus, select.unit:focus{outline:2px solid rgba(31,111,235,.35); outline-offset:1px; border-color:var(--accent)}
+  .unit-tail{position:absolute; right:9px; top:50%; transform:translateY(-50%); font-size:12px; color:#8a97a8; pointer-events:none}
+  .field .inputwrap select + .unit-tail{display:none}
+  .check{display:flex; gap:9px; align-items:flex-start; margin:10px 0 2px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:#f9fbfe}
+  .check input{margin:3px 0 0; width:16px; height:16px; flex:0 0 16px; accent-color:var(--brand)}
+  .check label{font-size:13px; font-weight:700; color:var(--ink)}
+  .check .hint{display:block; font-size:11.5px; font-weight:500; color:#7a8798; margin-top:2px}
+  .resetrow{display:flex; justify-content:flex-end; margin-top:10px}
+  .mini{appearance:none; border:none; background:transparent; color:#7a8798; font:inherit; font-size:12.5px; cursor:pointer; text-decoration:underline; padding:6px 2px}
+  .mini:hover{color:var(--brand)}
+
+  /* ---------- results ---------- */
+  .verdict{
+    display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+    background:var(--win-bg); border:1px solid #bfe6da; color:#0b5d51;
+    border-radius:var(--radius); padding:14px 16px; margin-bottom:12px;
+  }
+  .verdict .big{font-size:16.5px; font-weight:800; letter-spacing:-.3px}
+  .verdict .amount{font-weight:800; font-variant-numeric:tabular-nums}
+  .verdict .note{font-size:12.5px; color:#2f6b60; width:100%}
+  .verdict.tie{background:#eef2f8; border-color:#cfd9e6; color:var(--ink-soft)}
+  .verdict.tie .note{color:var(--ink-soft)}
+
+  .rescard{padding:16px; position:relative}
+  .rescard.win{border-color:#8fd3c0; box-shadow:0 0 0 2px rgba(15,122,108,.14), var(--shadow)}
+  .rc-head{display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin-bottom:2px}
+  .rc-name{font-size:14px; font-weight:800; letter-spacing:-.2px}
+  .flag{font-size:11px; font-weight:800; color:#fff; background:var(--win); padding:2px 8px; border-radius:999px}
+  .flag[hidden]{display:none}
+  .final{font-size:26px; font-weight:800; letter-spacing:-.8px; font-variant-numeric:tabular-nums; margin:6px 0 2px}
+  .final small{font-size:13px; font-weight:600; color:var(--ink-soft); letter-spacing:0}
+  .sublabel{font-size:11.5px; color:#7a8798; margin-bottom:10px}
+  .break{border-top:1px dashed var(--line); padding-top:10px; margin-top:4px; font-size:13px}
+  .break div{display:flex; justify-content:space-between; gap:8px; padding:3px 0; font-variant-numeric:tabular-nums}
+  .break .k{color:var(--ink-soft)}
+  .break .minus{color:#b42318}
+  .break .plus{color:#0b5d51}
+  .break .total{border-top:1px solid var(--line); margin-top:6px; padding-top:7px; font-weight:800}
+
+  /* ---------- breakeven ---------- */
+  .breakeven{margin-top:12px; padding:16px}
+  .be-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap}
+  .be-head .k{font-size:14px; font-weight:800; letter-spacing:-.3px}
+  .be-head .k span{display:block; font-size:11.5px; font-weight:500; color:#7a8798; margin-top:2px}
+  .be-value{font-size:26px; font-weight:800; letter-spacing:-.8px; font-variant-numeric:tabular-nums; color:var(--brand)}
+  .be-bar{position:relative; height:12px; border-radius:999px; background:#e6ecf4; margin:16px 0 6px; overflow:hidden}
+  .be-bar .fill{position:absolute; inset:0 auto 0 0; width:0%; background:linear-gradient(90deg,#0f7a6c,#7fd1c0); border-radius:999px}
+  .be-mark{position:absolute; top:-4px; bottom:-4px; width:2px; background:#0b3b5c}
+  .be-mark::after{content:""; position:absolute; top:-3px; left:-4px; width:10px; height:10px; border-radius:50%; background:#0b3b5c}
+  .be-legend{display:flex; justify-content:space-between; font-size:11.5px; color:#7a8798}
+  .be-note{font-size:12.5px; color:var(--ink-soft); margin:12px 0 0; line-height:1.65}
+  .be-note b{color:var(--ink)}
+
+  /* ---------- table ---------- */
+  details.monthly{margin-top:12px; padding:0; overflow:hidden}
+  details.monthly > summary{
+    cursor:pointer; list-style:none; padding:14px 16px; font-size:14px; font-weight:800; letter-spacing:-.3px;
+    display:flex; align-items:center; justify-content:space-between; gap:8px;
+  }
+  details.monthly > summary::-webkit-details-marker{display:none}
+  details.monthly > summary .caret{font-size:12px; color:#7a8798; font-weight:600}
+  details.monthly[open] > summary{border-bottom:1px solid var(--line)}
+  .table-wrap{overflow-x:auto; padding:6px 8px 12px}
+  table.mtable{width:100%; border-collapse:collapse; font-size:13px; font-variant-numeric:tabular-nums}
+  table.mtable th, table.mtable td{padding:7px 8px; border-bottom:1px solid #eef2f7; text-align:right; white-space:nowrap}
+  table.mtable th{font-size:11.5px; color:#7a8798; font-weight:700; text-align:right; border-bottom:1px solid var(--line)}
+  table.mtable th:first-child, table.mtable td:first-child{text-align:left}
+  table.mtable tfoot td{font-weight:800; border-bottom:none; border-top:1px solid var(--line); padding-top:9px}
+  table.mtable td.pos{color:#0b5d51}
+  .tcap{font-size:11.5px; color:#7a8798; padding:0 8px 4px}
+
+  .footnote{font-size:12px; color:#7a8798; margin-top:14px; line-height:1.7}
+  .footnote b{color:var(--ink-soft)}
+  .note-box{margin-top:12px; border:1px solid var(--line); background:#f9fbfe; border-radius:10px; padding:12px 14px; font-size:12.5px; color:var(--ink-soft); line-height:1.7}
+  .note-box b{color:var(--ink)}
+
+  h2.sect{font-size:17px; letter-spacing:-.4px; margin:28px 0 10px; word-break:keep-all}
+  .faq{display:grid; gap:10px}
+  .faq details{background:#fff; border:1px solid var(--line); border-radius:12px; padding:0}
+  .faq summary{cursor:pointer; padding:13px 15px; font-size:14px; font-weight:700; letter-spacing:-.2px}
+  .faq .a{padding:0 15px 14px; font-size:13.5px; color:var(--ink-soft); word-break:keep-all}
+  .faq .a p{margin:0}
+
+  /* ---------- partner CTA ---------- */
+  .partner-cta{margin-top:14px; border:1px solid #ffd8bf; background:linear-gradient(180deg,#fff7f1,#fff); border-radius:var(--radius); padding:16px; box-shadow:var(--shadow)}
+  .pc-head{display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap}
+  .pc-title{font-size:14.5px; font-weight:800; letter-spacing:-.3px}
+  .pc-sub{font-size:12.5px; color:var(--ink-soft); margin-top:3px}
+  .pc-btn{
+    appearance:none; display:inline-block; text-decoration:none; font-size:13.5px; font-weight:800; letter-spacing:-.2px;
+    color:#fff; background:linear-gradient(135deg,#ff6a3d,#f0402b); border-radius:10px; padding:12px 16px;
+    white-space:nowrap; box-shadow:0 4px 12px rgba(240,64,43,.22);
+  }
+  .pc-btn:hover{filter:brightness(1.05); text-decoration:none}
+  .pc-note{font-size:12px; color:#6b5142; margin:12px 0 0; line-height:1.65; border-top:1px dashed #f0dccd; padding-top:10px}
+
+  .crosslink{margin-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  @media (max-width:640px){ .crosslink{grid-template-columns:1fr} }
+  .crosslink a{
+    display:flex; flex-direction:column; gap:3px; background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:13px 15px; color:inherit; box-shadow:var(--shadow);
+  }
+  .crosslink a:hover{border-color:#bcd3e8; text-decoration:none}
+  .crosslink b{font-size:13.5px; letter-spacing:-.2px}
+  .crosslink span{font-size:12px; color:var(--ink-soft)}
+
+  /* ---------- footer ---------- */
+  footer.site{border-top:1px solid var(--line); background:#fff; padding:22px 0 30px; font-size:12.5px; color:var(--ink-soft)}
+  footer.site .wrap{display:flex; gap:14px; flex-wrap:wrap; justify-content:space-between; align-items:center}
+  footer.site nav{display:flex; gap:14px; flex-wrap:wrap}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="https://turtlepark88-lab.github.io/" title="최저가정보원 허브로 이동">
+      <span class="mark" aria-hidden="true">최</span>
+      <span class="name">최저가정보원
+        <span class="sub">일시불 vs 무이자 할부 계산기</span>
+      </span>
+      <span class="go">허브로 가기 ↗</span>
+    </a>
+    <p class="tagline">일시불로 깎아주는 돈과, 무이자로 돌려 납부하는 동안 남은 돈이 버는 이자. 둘 중 <b>내 통장에 남는 돈</b>이 많은 쪽을 계산합니다.</p>
+    <nav class="pagenav" aria-label="사이트 이동">
+      <a href="https://turtlepark88-lab.github.io/price-calc/">실구매가·유지비 계산기</a>
+      <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">블로그</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h1 class="page">일시불 할인 vs 무이자 할부, 어느 쪽이 얼마 더 유리할까?</h1>
+  <p class="intro">무이자 할부는 이자가 0원이지만, <strong>일시불 할인·포인트를 포기하고</strong> 갚는 동안 돈을 묶어 두는 비용이 있습니다. 반대로 일시불은 할인을 받는 대신 목돈이 즉시 빠져나갑니다. 아래에 조건을 넣으면 <strong>차액(원)</strong>과 <strong>손익분기 할인율(%)</strong>로 결론을 내줍니다.</p>
+
+  <div class="presets" role="group" aria-label="빠른 예시">
+    <button class="chip" data-preset="appliance" aria-pressed="false">가전 150만 원 · 12개월</button>
+    <button class="chip" data-preset="laptop" aria-pressed="false">노트북 200만 원 · 12개월</button>
+    <button class="chip" data-preset="living" aria-pressed="false">생활가전 50만 원 · 6개월</button>
+    <button class="chip" data-preset="phone" aria-pressed="false">스마트폰 120만 원 · 24개월</button>
+  </div>
+
+  <div class="grid2" style="align-items:start">
+
+    <!-- ============ 입력 ============ -->
+    <article class="card form">
+      <h2>결제 조건 입력</h2>
+
+      <p class="group">상품 가격</p>
+      <div class="field">
+        <label for="price">상품 가격<span class="hint">카드 결제 기준 금액</span></label>
+        <div class="inputwrap"><input class="num" id="price" inputmode="numeric" value="1,500,000" aria-label="상품 가격"><span class="unit-tail">원</span></div>
+      </div>
+
+      <p class="group">일시불로 낼 때</p>
+      <div class="field">
+        <label for="discRate">일시불 할인율<span class="hint">즉시할인·카드 할인 %</span></label>
+        <div class="inputwrap"><input class="num" id="discRate" inputmode="decimal" value="5"><span class="unit-tail">%</span></div>
+      </div>
+      <div class="field">
+        <label for="discExtra">추가 포인트·청구할인<span class="hint">일시불 결제에만 붙는 혜택</span></label>
+        <div class="inputwrap"><input class="num" id="discExtra" inputmode="numeric" value="0"><span class="unit-tail">원</span></div>
+      </div>
+
+      <p class="group">무이자 할부로 낼 때</p>
+      <div class="field">
+        <label for="months">할부 개월 수<span class="hint">2~24개월 무이자 조건</span></label>
+        <div class="inputwrap">
+          <select class="unit" id="months" aria-label="할부 개월 수">
+            <option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+            <option>7</option><option>8</option><option>9</option><option>10</option><option>11</option>
+            <option selected>12</option><option>13</option><option>14</option><option>15</option><option>16</option>
+            <option>17</option><option>18</option><option>19</option><option>20</option><option>21</option>
+            <option>22</option><option>23</option><option>24</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="payTiming">납부 시점<span class="hint">카드 청구는 보통 매월 말</span></label>
+        <div class="inputwrap">
+          <select class="unit" id="payTiming" aria-label="납부 시점">
+            <option value="end" selected>매월 말 납부</option>
+            <option value="begin">매월 초 납부</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="group">자금 운용 조건</p>
+      <div class="field">
+        <label for="annualRate">운용 연 이율<span class="hint">파킹통장·CMA 연 2.5~3.5%</span></label>
+        <div class="inputwrap"><input class="num" id="annualRate" inputmode="decimal" value="3.0"><span class="unit-tail">%</span></div>
+      </div>
+      <div class="check">
+        <input type="checkbox" id="taxOn" checked>
+        <label for="taxOn">이자소득세 15.4% 반영
+          <span class="hint">소득세 14% + 지방소득세 1.4%. 비과세·세금우대면 해제</span>
+        </label>
+      </div>
+
+      <div class="resetrow"><button class="mini" id="resetAll">입력 초기화</button></div>
+    </article>
+
+    <!-- ============ 결과 ============ -->
+    <div>
+      <div class="verdict" id="verdict" role="status" aria-live="polite"></div>
+
+      <div class="grid2">
+        <article class="card rescard" id="cardLump">
+          <div class="rc-head"><span class="rc-name">일시불</span><span class="flag" id="flagLump" hidden>더 유리</span></div>
+          <div class="final" id="finalLump">0<small>원</small></div>
+          <div class="sublabel">실부담액 (할인 반영)</div>
+          <div class="break" id="breakLump"></div>
+        </article>
+
+        <article class="card rescard" id="cardInst">
+          <div class="rc-head"><span class="rc-name">무이자 할부</span><span class="flag" id="flagInst" hidden>더 유리</span></div>
+          <div class="final" id="finalInst">0<small>원</small></div>
+          <div class="sublabel">실질 비용 (운용이자 차감)</div>
+          <div class="break" id="breakInst"></div>
+        </article>
+      </div>
+
+      <article class="card breakeven">
+        <div class="be-head">
+          <div class="k">손익분기 일시불 할인율<span>이 할인율보다 높으면 일시불, 낮으면 무이자 할부</span></div>
+          <div class="be-value" id="beValue">0.00%</div>
+        </div>
+        <div class="be-bar" aria-hidden="true">
+          <div class="fill" id="beFill"></div>
+          <div class="be-mark" id="beMark" style="left:0%"></div>
+        </div>
+        <div class="be-legend"><span>0%</span><span>현재 입력 할인율</span><span>10%</span></div>
+        <p class="be-note" id="beNote"></p>
+      </article>
+
+      <details class="monthly" id="monthlyBox">
+        <summary>월별 납입·이자 상세 보기 <span class="caret">▾</span></summary>
+        <div class="tcap" id="mCap"></div>
+        <div class="table-wrap">
+          <table class="mtable">
+            <thead>
+              <tr><th scope="col">회차</th><th scope="col">납입액</th><th scope="col">납입 전 잔액</th><th scope="col">세후 운용이자</th></tr>
+            </thead>
+            <tbody id="mBody"></tbody>
+            <tfoot>
+              <tr><td>합계</td><td id="mPay">0원</td><td>—</td><td id="mInt" class="pos">0원</td></tr>
+            </tfoot>
+          </table>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <p class="footnote" id="method"></p>
+
+  <div class="partner-cta">
+    <div class="pc-head">
+      <div>
+        <div class="pc-title">할부 조건은 카드사·판매처마다 다릅니다</div>
+        <div class="pc-sub">같은 제품이라도 무이자 개월 수와 즉시할인 금액이 다릅니다. 쿠팡에서 현재 조건을 확인해 보세요.</div>
+      </div>
+      <a class="pc-btn" id="pcLink" href="https://link.coupang.com/a/jfHMYIhkvA" target="_blank" rel="noopener sponsored">쿠팡에서 최신 가격·할부 조건 보기 ↗</a>
+    </div>
+    <p class="pc-note">이 페이지에는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받는 링크가 포함되어 있습니다. 링크를 통해 구매해도 실제 결제 금액은 달라지지 않습니다.</p>
+  </div>
+
+  <div class="crosslink">
+    <a href="https://turtlepark88-lab.github.io/price-calc/">
+      <b>가전·생활 실구매가 &amp; 유지비 계산기 →</b>
+      <span>카드 청구할인·적립·배송비를 반영한 판매처별 실구매가와 1·3년 총소유비용</span>
+    </a>
+    <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">
+      <b>최저가정보원 특가 비교 블로그 →</b>
+      <span>쿠팡·오늘의집·네이버 판매처별 실제 결제가와 사기 전 확인할 조건</span>
+    </a>
+  </div>
+
+  <h2 class="sect">자주 묻는 질문</h2>
+  <div class="faq">
+    <details>
+      <summary>무이자 할부는 무조건 이득인가요?</summary>
+      <div class="a"><p>이자는 0원이지만 공짜는 아닙니다. 일시불로 내면 받을 수 있는 할인·포인트를 포기하고, 할부금을 매달 갚는 동안 남은 돈으로 버는 운용이자만큼만 이득입니다. 상품가 100만 원·12개월·연 3%라면 세후 운용이자는 약 1만 4천 원으로, 일시불 할인이 2%(2만 원)만 돼도 일시불이 더 유리합니다.</p></div>
+    </details>
+    <details>
+      <summary>손익분기 할인율은 어떻게 계산하나요?</summary>
+      <div class="a"><p>손익분기 할인율(%) = (할부 기간 동안의 세후 운용이자 − 추가 포인트·청구할인) ÷ 상품가격 × 100 입니다. 실제 일시불 할인율이 이 값보다 높으면 일시불, 낮으면 무이자 할부가 유리합니다.</p></div>
+    </details>
+    <details>
+      <summary>계산에 이자소득세를 넣어야 하나요?</summary>
+      <div class="a"><p>파킹통장·CMA 이자는 이자소득세 15.4%(소득세 14% + 지방소득세 1.4%)가 원천징수됩니다. 세후 이자로 비교해야 실제 통장에 남는 돈이 맞습니다. 비과세·세금우대 상품이면 체크를 해제해 세전 기준으로 보세요.</p></div>
+    </details>
+  </div>
+
+  <div class="note-box">
+    <b>이 계산이 맞지 않는 경우</b> — 부분 무이자(1~3개월만 무이자)나 유이자 할부, 카드사가 할부 수수료를 붙이는 조건에는 이 계산을 쓰면 안 됩니다. 또 무이자 할부는 카드 한도·신용공여를 차지하므로, 한도가 빠듯하면 다른 결제가 막힐 수 있습니다. 할부 개월 수가 길수록 카드사 무이자 행사 조건(5만 원 이상, 특정 카드·기간)을 확인하세요.
+  </div>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>© 2026 최저가정보원 · 본 계산기는 참고용이며 실제 청구 금액·이자율은 카드사·금융사 약관이 우선합니다.</div>
+    <nav>
+      <a href="https://turtlepark88-lab.github.io/">허브</a>
+      <a href="https://turtlepark88-lab.github.io/price-calc/">1호 계산기</a>
+      <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">블로그</a>
+      <a href="https://goldmoneytree-us.blogspot.com/p/blog-page.html" target="_blank" rel="noopener">개인정보처리방침</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var won = function(n){ return Math.round(n).toLocaleString('ko-KR'); };
+  var num = function(v){ var s = String(v||'').replace(/[^0-9.]/g,''); var n = parseFloat(s); return isFinite(n) ? n : 0; };
+  var pct = function(n){ return (Math.round(n*100)/100).toFixed(2); };
+
+  var TAX = 0.154;
+
+  /* ---------- 입력 서식 ---------- */
+  function bindWon(el){
+    if(!el) return;
+    el.addEventListener('input', function(){
+      var raw = el.value.replace(/[^0-9]/g,'');
+      el.value = raw ? Number(raw).toLocaleString('ko-KR') : '';
+      scheduleRecalc();
+    });
+  }
+  function bindDecimal(el){
+    if(!el) return;
+    el.addEventListener('input', function(){
+      var raw = el.value.replace(/[^0-9.]/g,'');
+      var parts = raw.split('.');
+      raw = parts.shift() + (parts.length ? '.' + parts.join('').slice(0,2) : '');
+      el.value = raw;
+      scheduleRecalc();
+    });
+  }
+
+  /* ---------- 계산 ---------- */
+  function readInputs(){
+    var P = num($('price').value);
+    var d = Math.max(0, Math.min(100, num($('discRate').value)));
+    var extra = num($('discExtra').value);
+    var N = parseInt($('months').value, 10) || 12;
+    var annual = Math.max(0, num($('annualRate').value));
+    var timing = $('payTiming').value;
+    var taxOn = $('taxOn').checked;
+
+    var rMonth = annual / 100 / 12;
+    var monthly = P / N;
+
+    // 이자 = 매월 (납입 전 잔액 × 월이율)의 합계, 월 단위 단리
+    var iPretax = (timing === 'begin')
+      ? P * rMonth * (N - 1) / 2
+      : P * rMonth * (N + 1) / 2;
+    var tax = taxOn ? iPretax * TAX : 0;
+    var iNet = iPretax - tax;
+
+    var lump = Math.max(0, P * (1 - d / 100) - extra);
+    var inst = Math.max(0, P - iNet);
+
+    return { P:P, d:d, extra:extra, N:N, annual:annual, timing:timing, taxOn:taxOn,
+             rMonth:rMonth, monthly:monthly, iPretax:iPretax, tax:tax, iNet:iNet,
+             lump:lump, inst:inst };
+  }
+
+  function renderMonthTable(m){
+    var rows = [];
+    var totalInt = 0;
+    for(var k = 1; k <= m.N; k++){
+      // 매월 말 납부: k번째 달 동안 잔액 = 상품가 − (k−1)×월납입액
+      // 매월 초 납부: k번째 달 동안 잔액 = 상품가 − k×월납입액
+      var bal = (m.timing === 'begin') ? m.P - m.monthly * k : m.P - m.monthly * (k - 1);
+      if(bal < 0) bal = 0;
+      var interest = bal * m.rMonth * (m.taxOn ? (1 - TAX) : 1);
+      totalInt += interest;
+      rows.push('<tr><td>' + k + '회</td><td>' + won(m.monthly) + '원</td><td>' + won(bal) +
+                '원</td><td class="pos">' + won(interest) + '원</td></tr>');
+    }
+    $('mBody').innerHTML = rows.join('');
+    $('mPay').textContent = won(m.monthly * m.N) + '원';
+    $('mInt').textContent = won(totalInt) + '원';
+    $('mCap').textContent = (m.timing === 'begin' ? '매월 초 납부' : '매월 말 납부') +
+      ' · 월이율 ' + pct(m.rMonth * 100) + '% · ' + (m.taxOn ? '세후(15.4% 공제)' : '세전') + ' 기준';
+  }
+
+  function render(){
+    var m = readInputs();
+
+    /* --- 결론 --- */
+    var diff = m.inst - m.lump;         // 양수면 일시불이 유리
+    var v = $('verdict');
+    var flagL = $('flagLump'), flagI = $('flagInst');
+    $('cardLump').classList.remove('win');
+    $('cardInst').classList.remove('win');
+    flagL.hidden = true; flagI.hidden = true;
+
+    var gapPct = m.P > 0 ? Math.abs(diff) / m.P * 100 : 0;
+
+    if(m.P <= 0){
+      v.className = 'verdict tie';
+      v.innerHTML = '<span class="big">상품 가격을 입력해 주세요</span>' +
+        '<span class="note">가격을 넣으면 일시불·할부 실질 부담과 차액이 계산됩니다.</span>';
+    } else if(Math.abs(diff) < 1){
+      v.className = 'verdict tie';
+      v.innerHTML = '<span class="big">두 방법의 실질 부담이 거의 같습니다</span>' +
+        '<span class="note">일시불 ' + won(m.lump) + '원 · 할부 ' + won(m.inst) + '원 · 차액 ' + won(Math.abs(diff)) + '원</span>';
+    } else if(diff > 0){
+      v.className = 'verdict';
+      v.innerHTML = '<span class="big">일시불이 <span class="amount">' + won(diff) + '원</span> 더 유리합니다</span>' +
+        '<span class="note">일시불 실부담 ' + won(m.lump) + '원 · 무이자 할부 실질 ' + won(m.inst) +
+        '원 · 차액은 상품가의 ' + pct(gapPct) + '%</span>';
+      $('cardLump').classList.add('win');
+      flagL.hidden = false;
+    } else {
+      v.className = 'verdict';
+      v.innerHTML = '<span class="big">무이자 할부가 <span class="amount">' + won(-diff) + '원</span> 더 유리합니다</span>' +
+        '<span class="note">일시불 실부담 ' + won(m.lump) + '원 · 무이자 할부 실질 ' + won(m.inst) +
+        '원 · 차액은 상품가의 ' + pct(gapPct) + '%</span>';
+      $('cardInst').classList.add('win');
+      flagI.hidden = false;
+    }
+
+    /* --- 일시불 카드 --- */
+    $('finalLump').innerHTML = won(m.lump) + '<small>원</small>';
+    $('breakLump').innerHTML =
+      '<div><span class="k">상품 가격</span><span>' + won(m.P) + '원</span></div>' +
+      '<div><span class="k">− 일시불 할인 (' + pct(m.d) + '%)</span><span class="minus">' +
+        (m.P * m.d / 100 ? '−' + won(m.P * m.d / 100) + '원' : '0원') + '</span></div>' +
+      '<div><span class="k">− 추가 포인트·청구할인</span><span class="minus">' +
+        (m.extra ? '−' + won(m.extra) + '원' : '0원') + '</span></div>' +
+      '<div class="total"><span class="k">실부담액</span><span>' + won(m.lump) + '원</span></div>';
+
+    /* --- 할부 카드 --- */
+    $('finalInst').innerHTML = won(m.inst) + '<small>원</small>';
+    $('breakInst').innerHTML =
+      '<div><span class="k">총 납입액 (' + m.N + '개월 × ' + won(m.monthly) + '원)</span><span>' + won(m.P) + '원</span></div>' +
+      '<div><span class="k">+ 운용이자 (세전)</span><span class="plus">' + (m.iPretax ? '+' + won(m.iPretax) + '원' : '0원') + '</span></div>' +
+      '<div><span class="k">− 이자소득세 15.4%' + (m.taxOn ? '' : ' (미반영)') + '</span><span class="minus">' +
+        (m.tax ? '−' + won(m.tax) + '원' : '0원') + '</span></div>' +
+      '<div class="total"><span class="k">실질 비용</span><span>' + won(m.inst) + '원</span></div>';
+
+    /* --- 손익분기 --- */
+    var beRaw = m.P > 0 ? (m.iNet - m.extra) / m.P * 100 : 0;
+    var be = Math.max(0, beRaw);
+    $('beValue').textContent = pct(be) + '%';
+
+    var scaleMax = Math.max(10, Math.ceil(Math.max(be, m.d) / 5) * 5);
+    var bePctW = Math.min(100, be / scaleMax * 100);
+    $('beFill').style.width = bePctW.toFixed(1) + '%';
+    $('beMark').style.left = Math.min(100, m.d / scaleMax * 100).toFixed(1) + '%';
+
+    var note;
+    if(m.P <= 0){
+      note = '상품 가격을 입력하면 손익분기 할인율이 계산됩니다.';
+    } else if(beRaw <= 0){
+      note = '운용이자(' + won(m.iNet) + '원)보다 추가 포인트·청구할인(' + won(m.extra) +
+        '원)이 커서, <b>할인율 0%에서도 일시불이 유리</b>합니다.';
+    } else {
+      var diffP = m.d - be;
+      note = '일시불 할인율이 <b>' + pct(be) + '%</b>보다 높으면 일시불, 낮으면 무이자 할부가 유리합니다. ' +
+        '현재 입력한 <b>' + pct(m.d) + '%</b>는 손익분기보다 ' + pct(Math.abs(diffP)) + '%p ' +
+        (diffP >= 0 ? '높아 일시불 쪽' : '낮아 할부 쪽') + '입니다. ' +
+        '무이자 할부의 실질 할인 효과는 ' + pct(m.P > 0 ? m.iNet / m.P * 100 : 0) + '%입니다.';
+    }
+    $('beNote').innerHTML = note;
+
+    renderMonthTable(m);
+
+    /* --- 계산 방식 --- */
+    $('method').innerHTML = '<b>계산 방식</b> — ① 일시불 실부담액 = 상품가 × (1 − 할인율/100) − 추가 할인. ' +
+      '② 무이자 할부 실질 비용 = 상품가 − 할부 기간 세후 운용이자 합계. 운용이자는 ' +
+      (m.timing === 'begin' ? '매월 초' : '매월 말') + ' 납부 기준으로 매월 납입 전 잔액 × 월이율(연이율 ÷ 12)을 더한 값(월 단위 단리)이며, ' +
+      (m.taxOn ? '이자소득세 15.4%를 공제한 세후 금액' : '세전 금액') + '입니다. ' +
+      '잔액 합계는 ' + (m.timing === 'begin' ? '상품가 × (개월 − 1) ÷ 2' : '상품가 × (개월 + 1) ÷ 2') + '로 계산했습니다. ' +
+      '③ 손익분기 할인율 = (세후 운용이자 − 추가 할인) ÷ 상품가 × 100. 카드 포인트를 현금처럼 쓰지 못하거나, 할부 수수료가 붙는 조건이면 결과가 달라집니다.';
+  }
+
+  /* ---------- 재계산 예약 ---------- */
+  var pending = false;
+  function scheduleRecalc(){
+    if(pending) return;
+    pending = true;
+    requestAnimationFrame(function(){ pending = false; render(); });
+  }
+
+  /* ---------- 프리셋 ---------- */
+  var PRESETS = {
+    appliance: { price:'1,500,000', months:'12', disc:'5', extra:'0' },
+    laptop:    { price:'2,000,000', months:'12', disc:'3', extra:'50,000' },
+    living:    { price:'500,000',   months:'6',  disc:'5', extra:'10,000' },
+    phone:     { price:'1,200,000', months:'24', disc:'2', extra:'0' }
+  };
+  function clearChips(){
+    document.querySelectorAll('.chip').forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+  }
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var p = PRESETS[chip.dataset.preset];
+      if(!p) return;
+      $('price').value = p.price;
+      $('months').value = p.months;
+      $('discRate').value = p.disc;
+      $('discExtra').value = p.extra;
+      clearChips();
+      chip.setAttribute('aria-pressed','true');
+      render();
+    });
+  });
+
+  /* ---------- 초기화 ---------- */
+  $('resetAll').addEventListener('click', function(){
+    $('price').value = '1,500,000';
+    $('discRate').value = '5';
+    $('discExtra').value = '0';
+    $('months').value = '12';
+    $('payTiming').value = 'end';
+    $('annualRate').value = '3.0';
+    $('taxOn').checked = true;
+    clearChips();
+    render();
+  });
+
+  /* ---------- 이벤트 연결 ---------- */
+  bindWon($('price'));
+  bindWon($('discExtra'));
+  bindDecimal($('discRate'));
+  bindDecimal($('annualRate'));
+  ['months','payTiming','taxOn'].forEach(function(id){
+    $(id).addEventListener('change', render);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
