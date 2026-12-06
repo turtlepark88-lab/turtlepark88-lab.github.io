@@ -551,6 +551,11 @@
   var $ = function(id){ return document.getElementById(id); };
   var won = function(n){ return Math.round(n).toLocaleString('ko-KR'); };
   var man = function(n){ return Math.round(n/10000).toLocaleString('ko-KR'); };
+  var compact = function(n){
+    if(!n) return '0원';
+    if(n >= 10000 && n % 10000 === 0) return man(n) + '만원';
+    return won(n) + '원';
+  };
   var num = function(v){ var s = String(v||'').replace(/[^0-9.]/g,''); var n = parseFloat(s); return isFinite(n) ? n : 0; };
   var pct = function(n){
     var r = Math.round(n*10)/10;
@@ -788,8 +793,8 @@
       var order = m.psApplied < C.PS_CAP
         ? '연금저축 600만원까지 먼저 채우고, 남는 금액은 IRP로 넣으면 한도를 다 씁니다.'
         : '연금저축은 한도(600만원)를 채웠으니 남은 금액은 IRP로 넣어야 인정됩니다.';
-      t1 = '<p>연금계좌 공제 대상 납입액은 지금 <b>' + won(m.penApplied) + '원</b>입니다. 합산 한도 900만원까지 <b>' + won(penLeft) +
-        '원</b>이 비어 있고, 12월 31일까지 채우면 세액공제 <b>' + won(addCredit) + '원</b>이 늘어 예상 환급액이 <b>' +
+      t1 = '<p>연금계좌 공제 대상 납입액은 지금 <b>' + compact(m.penApplied) + '</b>입니다. 합산 한도 900만원까지 <b>' + compact(penLeft) +
+        '</b>이 비어 있고, 12월 31일까지 채우면 세액공제 <b>' + won(addCredit) + '원</b>이 늘어 예상 환급액이 <b>' +
         won(m.total + addCredit) + '원</b>이 됩니다. ' + order + '</p>' +
         '<div class="calc">남은 한도 ' + won(penLeft) + '원 × ' + (m.sal <= C.SPLIT ? '16.5%' : '13.2%') + ' = ' + won(addCredit) + '원</div>';
     } else {
