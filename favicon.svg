@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="최저가정보원">
+  <rect width="64" height="64" rx="14" fill="#0b3b5c"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 40.5 32 52l12-11.5"/>
+    <path d="M32 13v36"/>
+    <path d="M19 24h26"/>
+  </g>
+</svg>

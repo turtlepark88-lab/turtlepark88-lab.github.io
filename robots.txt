@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://turtlepark88-lab.github.io/sitemap.xml

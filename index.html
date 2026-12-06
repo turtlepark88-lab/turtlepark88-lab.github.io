@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b3b5c">
+<meta name="naver-site-verification" content="bf1b91b73c58696ee2d9d691189e646d1da23a75" />
+<title>최저가정보원 | 가전·생활 특가 &amp; 계산기 허브</title>
+<meta name="description" content="가전·생활용품을 사기 전에 확인할 곳을 한 페이지에 모았습니다. 카드 할인·배송비까지 반영한 실구매가와 전기요금·소모품비를 계산하는 무료 계산기, 판매처별 최저가를 표로 비교한 특가 아카이브.">
+<meta name="keywords" content="최저가정보원, 실구매가 계산기, 가전 유지비 계산, 특가 비교, 최저가 비교, 쿠팡 최저가, 오늘의집 최저가, 네이버 최저가, 총소유비용">
+<meta name="author" content="최저가정보원">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://turtlepark88-lab.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="최저가정보원">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="최저가정보원 | 가전·생활 특가 &amp; 계산기 허브">
+<meta property="og:description" content="실구매가·유지비 계산기와 판매처별 최저가 비교 아카이브를 한 곳에서. 가입 없이 무료.">
+<meta property="og:url" content="https://turtlepark88-lab.github.io/">
+<meta property="og:image" content="https://turtlepark88-lab.github.io/price-calc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="최저가정보원 | 가전·생활 특가 &amp; 계산기 허브">
+<meta name="twitter:description" content="실구매가·유지비 계산기와 판매처별 최저가 비교 아카이브를 한 곳에서.">
+<meta name="twitter:image" content="https://turtlepark88-lab.github.io/price-calc/og.png">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "최저가정보원",
+  "alternateName": "최저가정보원 허브",
+  "url": "https://turtlepark88-lab.github.io/",
+  "inLanguage": "ko",
+  "description": "가전·생활용품의 실구매가와 유지비를 계산하는 무료 도구와, 판매처별 최저가를 비교한 특가 아카이브를 모은 허브.",
+  "publisher": { "@type": "Organization", "name": "최저가정보원" },
+  "hasPart": [
+    {
+      "@type": "WebApplication",
+      "name": "가전·생활 실구매가 & 유지비 계산기",
+      "url": "https://turtlepark88-lab.github.io/price-calc/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+    },
+    {
+      "@type": "Blog",
+      "name": "최저가정보원 특가 비교 블로그",
+      "url": "https://goldmoneytree-us.blogspot.com/"
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#101b2d;
+    --ink-soft:#4b5b70;
+    --line:#dde4ee;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --brand:#0b3b5c;
+    --brand-2:#0f7a6c;
+    --accent:#1f6feb;
+    --win:#0f7a6c;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(16,27,45,.06), 0 8px 24px rgba(16,27,45,.06);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:28px 18px 40px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  header.top{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+  .mark{
+    width:44px;height:44px;flex:0 0 44px;border-radius:12px;
+    background:var(--brand);color:#fff;display:grid;place-items:center;
+    font-weight:800;font-size:15px;letter-spacing:-.4px;
+  }
+  .brandline{display:flex;flex-direction:column;line-height:1.3}
+  .brandline b{font-size:17px;letter-spacing:-.3px}
+  .brandline span{font-size:12.5px;color:var(--ink-soft)}
+
+  h1{
+    font-size:26px;line-height:1.4;letter-spacing:-.6px;
+    margin:22px 0 10px;word-break:keep-all;
+  }
+  p.lead{margin:0 0 24px;color:var(--ink-soft);font-size:15px;word-break:keep-all}
+
+  .cards{display:grid;gap:14px;grid-template-columns:1fr}
+  @media (min-width:640px){ .cards{grid-template-columns:1fr 1fr} }
+
+  a.card{
+    display:flex;flex-direction:column;gap:8px;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 18px 18px;box-shadow:var(--shadow);color:inherit;
+    transition:transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+  }
+  a.card:hover{transform:translateY(-2px);border-color:#c6d4e6;text-decoration:none}
+  a.card:focus-visible{outline:3px solid rgba(31,111,235,.35);outline-offset:2px}
+
+  .card-head{display:flex;align-items:center;gap:9px}
+  .ico{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;flex:0 0 34px}
+  .ico.calc{background:#e8f6f1;color:var(--brand-2)}
+  .ico.blog{background:#eaf1fd;color:var(--accent)}
+  .ico svg{width:19px;height:19px;display:block}
+  .badge{
+    margin-left:auto;font-size:11.5px;font-weight:700;letter-spacing:-.1px;
+    padding:3px 8px;border-radius:999px;white-space:nowrap;
+  }
+  .badge.free{background:#e8f6f1;color:var(--win,#0f7a6c)}
+  .badge.daily{background:#eef2f9;color:#3d5470}
+  .card h2{font-size:17px;margin:2px 0 0;letter-spacing:-.35px;word-break:keep-all}
+  .card p{margin:0;font-size:14px;color:var(--ink-soft);word-break:keep-all}
+  .card .go{
+    margin-top:auto;padding-top:12px;font-size:13.5px;font-weight:700;color:var(--brand-2);
+    display:inline-flex;align-items:center;gap:5px;
+  }
+  a.card:hover .go{text-decoration:underline}
+
+  section.sub{margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  section.sub h3{margin:0 0 10px;font-size:13px;color:var(--ink-soft);font-weight:700;letter-spacing:.2px}
+  ul.links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  ul.links li{font-size:14px}
+  ul.links li span{color:var(--ink-soft);font-size:13px}
+
+  footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:12.5px}
+  footer p{margin:0 0 6px}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="mark" aria-hidden="true">최저가</div>
+    <div class="brandline">
+      <b>최저가정보원</b>
+      <span>가전·생활 특가 &amp; 계산기 허브</span>
+    </div>
+  </header>
+
+  <h1>사기 전에, 실제로 내는 돈부터 계산하세요</h1>
+  <p class="lead">
+    표시 가격이 가장 싼 곳이 결제 금액이 가장 싼 곳은 아닙니다. 카드 청구할인과 적립, 배송비, 설치비를 넣고 비교하고,
+    사고 나서 드는 전기요금과 소모품비까지 더해 판단할 수 있도록 두 가지 도구를 만들었습니다.
+  </p>
+
+  <div class="cards">
+
+    <a class="card" href="https://turtlepark88-lab.github.io/price-calc/">
+      <div class="card-head">
+        <span class="ico calc" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="2.5" width="16" height="19" rx="2.5"/>
+            <path d="M8 7h8"/>
+            <path d="M8 12h.01M12 12h.01M16 12h.01M8 16.5h.01M12 16.5h.01M16 16.5h.01"/>
+          </svg>
+        </span>
+        <span class="badge free">무료 도구</span>
+      </div>
+      <h2>가전·생활 실구매가 &amp; 유지비 계산기</h2>
+      <p>판매처 A·B의 카드 청구할인·적립·배송비를 반영한 실구매가와, 전기요금·소모품비를 포함한 1년·3년 총소유비용을 계산합니다. 음식물처리기·건조기·공기청정기·제습기 프리셋 제공.</p>
+      <span class="go">계산기 열기 →</span>
+    </a>
+
+    <a class="card" href="https://goldmoneytree-us.blogspot.com/">
+      <div class="card-head">
+        <span class="ico blog" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3.5 10.5v3a2 2 0 0 0 2 2h2l4.5 3.5v-14L7.5 8.5h-2a2 2 0 0 0-2 2Z"/>
+            <path d="M17 8.5a5 5 0 0 1 0 7"/>
+            <path d="M19.5 6a8.5 8.5 0 0 1 0 12"/>
+          </svg>
+        </span>
+        <span class="badge daily">비교 아카이브</span>
+      </div>
+      <h2>최저가정보원 특가 비교 블로그</h2>
+      <p>같은 제품을 쿠팡·오늘의집·네이버 등 판매처별 실제 결제가로 나눠 표로 비교하고, 모델 차이와 사기 전에 확인할 조건을 함께 정리합니다.</p>
+      <span class="go">블로그 보기 →</span>
+    </a>
+
+  </div>
+
+  <section class="sub">
+    <h3>사이트 정보</h3>
+    <ul class="links">
+      <li>
+        <a href="https://goldmoneytree-us.blogspot.com/p/blog-page.html">개인정보처리방침</a>
+        <span>— 수집 항목과 이용 범위 안내</span>
+      </li>
+      <li>
+        <a href="https://turtlepark88-lab.github.io/sitemap.xml">사이트맵</a>
+        <span>— 전체 페이지 목록</span>
+      </li>
+      <li>
+        <a href="https://turtlepark88-lab.github.io/price-calc/">계산기 바로가기</a>
+        <span>— 가입·로그인 없이 사용</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>최저가정보원은 가격 비교와 계산을 돕는 정보 사이트입니다. 표시된 가격·재고·혜택은 각 판매처의 고지가 우선하며, 시점에 따라 달라질 수 있습니다.</p>
+    <p>© 2026 최저가정보원</p>
+  </footer>
+
+</div>
+</body>
+</html>
