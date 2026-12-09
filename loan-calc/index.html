@@ -997,7 +997,7 @@
     $('t2Sub').innerHTML = (m.savedInt >= 0
       ? '총 이자 <b>' + won(m.savedInt) + '원</b> 절감'
       : '총 이자 <b>' + won(Math.abs(m.savedInt)) + '원</b> 증가') +
-      ' − 부대비용 <b>' + won(m.costs) + '원</b> · 비교 기간 ' + m.n + '개월';
+      ' · 부대비용 <b>' + won(m.costs) + '원</b> · 비교 기간 ' + m.n + '개월';
     $('t2BdNote').textContent = '월 상환액은 첫 달 기준';
     $('t2Now').textContent = m.oldRate.toFixed(2) + '% → ' + m.newRate.toFixed(2) + '% · ' + m.n + '개월';
 
