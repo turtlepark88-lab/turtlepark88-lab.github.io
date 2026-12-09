@@ -1241,6 +1241,7 @@
   for(var b=0;b<chips2.length;b++){
     (function(el){ el.addEventListener('click', function(){ applyT2(el.getAttribute('data-t2preset'), el); }); })(chips2[b]);
   }
+  var rate1 = document.querySelectorAll('[data-t1rate]');
   var fee1 = document.querySelectorAll('[data-t1fee]');
   for(var c=0;c<rate1.length;c++){
     (function(el){
