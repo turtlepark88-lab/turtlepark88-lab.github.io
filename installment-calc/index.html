@@ -312,7 +312,7 @@
   .blogbox .bb-all{font-size:12px; font-weight:800; color:var(--brand-2); white-space:nowrap}
   .blogbox .bb-all:hover{text-decoration:underline}
   .blogbox ul{list-style:none; margin:11px 0 0; padding:0; display:grid; gap:8px}
-  @media (min-width:761px){ .blogbox ul{grid-template-columns:repeat(2,1fr)} .blogbox li:only-child{grid-column:1 / -1} }
+  @media (min-width:761px){ .blogbox ul{grid-template-columns:repeat(2,1fr)} .blogbox li:only-child, .blogbox li:last-child:nth-child(odd){grid-column:1 / -1} }
   .blogbox li a{display:flex; flex-direction:column; gap:3px; height:100%; border:1px solid #e6eef5; background:#fff; border-radius:10px; padding:10px 12px; color:inherit}
   .blogbox li a:hover, .blogbox li a:focus-visible{border-color:#bcd3e8; text-decoration:none}
   .blogbox li b{font-size:12.5px; letter-spacing:-.2px; color:var(--ink); line-height:1.45; word-break:keep-all}
