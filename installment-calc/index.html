@@ -304,6 +304,19 @@
   .copybtn:hover{background:#f2f7fb; border-color:#bcd3e8}
   .copybtn.copied{background:var(--win-bg); border-color:#8fd3c0; color:#0b5d51}
   .copyhint{font-size:11.5px; color:#7a8798}
+  /* ---------- 티스토리 비교 글 연결 ---------- */
+  .blogbox{margin-top:16px; border:1px solid var(--line); background:linear-gradient(180deg,#f6faf9,#fff); border-radius:var(--radius); padding:14px 16px; box-shadow:var(--shadow)}
+  .blogbox .bb-head{display:flex; align-items:center; gap:10px; justify-content:space-between; flex-wrap:wrap}
+  .blogbox .bb-title{font-size:13.5px; font-weight:800; letter-spacing:-.3px; color:var(--brand); display:flex; align-items:center; gap:7px}
+  .blogbox .bb-title::before{content:""; width:4px; height:14px; border-radius:2px; background:var(--brand-2)}
+  .blogbox .bb-all{font-size:12px; font-weight:800; color:var(--brand-2); white-space:nowrap}
+  .blogbox .bb-all:hover{text-decoration:underline}
+  .blogbox ul{list-style:none; margin:11px 0 0; padding:0; display:grid; gap:8px}
+  @media (min-width:761px){ .blogbox ul{grid-template-columns:repeat(2,1fr)} .blogbox li:only-child{grid-column:1 / -1} }
+  .blogbox li a{display:flex; flex-direction:column; gap:3px; height:100%; border:1px solid #e6eef5; background:#fff; border-radius:10px; padding:10px 12px; color:inherit}
+  .blogbox li a:hover, .blogbox li a:focus-visible{border-color:#bcd3e8; text-decoration:none}
+  .blogbox li b{font-size:12.5px; letter-spacing:-.2px; color:var(--ink); line-height:1.45; word-break:keep-all}
+  .blogbox li span{font-size:11.5px; color:#7a8798; line-height:1.55; word-break:keep-all}
 </style>
 </head>
 <body>
@@ -465,6 +478,18 @@
   </div>
 
   <p class="footnote" id="method"></p>
+
+  <nav class="blogbox" aria-label="티스토리 비교 글">
+    <div class="bb-head">
+      <span class="bb-title">할부 손익·가전 유지비 비교 글</span>
+      <a class="bb-all" href="https://mystory20808.tistory.com" target="_blank" rel="noopener">최저가정보원 블로그 전체 보기 →</a>
+    </div>
+    <ul>
+    <li><a href="https://mystory20808.tistory.com/4" target="_blank" rel="noopener"><b>무이자 할부 vs 일시불, 뭐가 이득일까</b><span>손익분기 할인율 1.37% 계산법</span></a></li>
+    <li><a href="https://mystory20808.tistory.com/8" target="_blank" rel="noopener"><b>미니건조기 4kg vs 5kg 차이</b><span>위닉스 HS4E400 vs 미닉스 MNMD-200G, 전기세·3년 유지비</span></a></li>
+    <li><a href="https://mystory20808.tistory.com/9" target="_blank" rel="noopener"><b>쿠쿠 T8700 vs 블루스카이</b><span>20만원대 공기청정기 3년 총비용 비교</span></a></li>
+    </ul>
+  </nav>
 
   <div class="partner-cta">
     <div class="pc-head">

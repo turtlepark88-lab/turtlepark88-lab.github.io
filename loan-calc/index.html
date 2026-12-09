@@ -323,6 +323,19 @@
   footer.site .wrap{display:flex; gap:14px; flex-wrap:wrap; justify-content:space-between; align-items:center}
   footer.site nav{display:flex; gap:14px; flex-wrap:wrap}
   .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  /* ---------- 티스토리 비교 글 연결 ---------- */
+  .blogbox{margin-top:16px; border:1px solid var(--line); background:linear-gradient(180deg,#f6faf9,#fff); border-radius:var(--radius); padding:14px 16px; box-shadow:var(--shadow)}
+  .blogbox .bb-head{display:flex; align-items:center; gap:10px; justify-content:space-between; flex-wrap:wrap}
+  .blogbox .bb-title{font-size:13.5px; font-weight:800; letter-spacing:-.3px; color:var(--brand); display:flex; align-items:center; gap:7px}
+  .blogbox .bb-title::before{content:""; width:4px; height:14px; border-radius:2px; background:var(--brand-2)}
+  .blogbox .bb-all{font-size:12px; font-weight:800; color:var(--brand-2); white-space:nowrap}
+  .blogbox .bb-all:hover{text-decoration:underline}
+  .blogbox ul{list-style:none; margin:11px 0 0; padding:0; display:grid; gap:8px}
+  @media (min-width:761px){ .blogbox ul{grid-template-columns:repeat(2,1fr)} .blogbox li:only-child{grid-column:1 / -1} }
+  .blogbox li a{display:flex; flex-direction:column; gap:3px; height:100%; border:1px solid #e6eef5; background:#fff; border-radius:10px; padding:10px 12px; color:inherit}
+  .blogbox li a:hover, .blogbox li a:focus-visible{border-color:#bcd3e8; text-decoration:none}
+  .blogbox li b{font-size:12.5px; letter-spacing:-.2px; color:var(--ink); line-height:1.45; word-break:keep-all}
+  .blogbox li span{font-size:11.5px; color:#7a8798; line-height:1.55; word-break:keep-all}
 </style>
 </head>
 <body>
@@ -499,6 +512,16 @@
 
     <p class="footnote" id="t1Method"></p>
 
+    <nav class="blogbox" aria-label="티스토리 비교 글">
+      <div class="bb-head">
+        <span class="bb-title">생활비·대출 확인에 도움 되는 자료</span>
+        <a class="bb-all" href="https://mystory20808.tistory.com" target="_blank" rel="noopener">최저가정보원 블로그 전체 보기 →</a>
+      </div>
+      <ul>
+          <li><a href="https://turtlepark88-lab.github.io/" target="_blank" rel="noopener"><b>계산기 허브 · 1~4호 모음</b><span>실구매가·할부·연말정산·전월세 대출 계산기를 한 화면에서</span></a></li>
+      </ul>
+    </nav>
+
     <h2 class="sect">전월세 전환율, 지금 상한은 연 5.25%입니다</h2>
     <div class="guide">
       <p>주택임대차보호법 제7조의2는 <b>연 10%</b>와 <b>한국은행 기준금리 + 시행령 가산율 2.0%포인트</b> 가운데 낮은 비율을 상한으로 정합니다. 2026년 11월 26일 기준금리가 3.00%에서 3.25%로 오르면서 상한은 <b>연 5.25%</b>가 됐습니다(종전 5.0%).</p>
@@ -646,6 +669,16 @@
     </div>
 
     <p class="footnote" id="t2Method"></p>
+
+    <nav class="blogbox" aria-label="티스토리 비교 글">
+      <div class="bb-head">
+        <span class="bb-title">생활비·대출 확인에 도움 되는 자료</span>
+        <a class="bb-all" href="https://mystory20808.tistory.com" target="_blank" rel="noopener">최저가정보원 블로그 전체 보기 →</a>
+      </div>
+      <ul>
+        <li><a href="https://turtlepark88-lab.github.io/" target="_blank" rel="noopener"><b>계산기 허브 · 1~4호 모음</b><span>실구매가·할부·연말정산·전월세 대출 계산기를 한 화면에서</span></a></li>
+      </ul>
+    </nav>
 
     <h2 class="sect">기금대출 vs 대형은행, 2026년 12월 금리</h2>
     <div class="table-wrap">
