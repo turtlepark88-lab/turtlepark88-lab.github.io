@@ -178,6 +178,12 @@
   }
   .chip:hover{border-color:#bcd3e8; color:var(--brand)}
   .chip[aria-pressed="true"]{background:var(--brand); border-color:var(--brand); color:#fff}
+  .preset-note{font-size:11.5px; color:#7a8798; margin:-6px 0 13px; line-height:1.65; word-break:keep-all}
+  .preset-note a{font-weight:700; border-bottom:1px dotted #9db7cf}
+  table.mtable.req th, table.mtable.req td{white-space:normal; vertical-align:top; min-width:118px; line-height:1.6}
+  table.mtable.req td:first-child{min-width:128px}
+  table.mtable.req td span.n{display:block; margin-top:3px; font-size:11px; color:#8a97a8; font-weight:500; line-height:1.5}
+  table.mtable.req td:first-child span.n{color:#9aa7b8; font-weight:700; letter-spacing:.2px}
 
   /* ---------- layout / cards ---------- */
   .grid2{display:grid; grid-template-columns:1fr 1fr; gap:16px}
@@ -206,6 +212,7 @@
   .field.wide{grid-template-columns:1fr}
   .field.wide .inputwrap{margin-top:4px}
   .ratepick{display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:2px 0 10px}
+  .ratepick.four{grid-template-columns:1fr 1fr}
   .ratepick button{
     appearance:none; font:inherit; font-size:11.5px; font-weight:700; cursor:pointer; line-height:1.35;
     border:1px solid var(--line); background:#fff; color:var(--ink-soft); border-radius:9px; padding:8px 6px; text-align:left;
@@ -359,6 +366,8 @@
       <button class="chip" data-t1preset="bank" aria-pressed="false">보증금 2억 → 1억 (시중은행 대출)</button>
     </div>
 
+    <p class="preset-note">‘기금 버팀목·신생아 특례’ 금리는 자격을 통과했을 때의 값입니다. <a href="#fundReq" data-jump="fundReq">②탭의 기금대출 자격 요건 ↓</a>에서 소득·순자산·보증금 상한을 먼저 확인하세요.</p>
+
     <div class="grid2" style="align-items:start">
 
       <article class="card form">
@@ -399,6 +408,18 @@
           <div class="inputwrap"><input class="num" id="t1Rate" inputmode="decimal" value="4.63" aria-label="전세대출 금리"><span class="unit-tail">%</span></div>
         </div>
 
+        <p class="group">보증료 <span class="tag" id="t1FeeTag">대출금 기준 월 반영</span></p>
+        <div class="ratepick four" role="group" aria-label="보증료율 빠른 선택">
+          <button type="button" data-t1fee="0" aria-pressed="true"><b>미포함 0%</b><span>금리만 비교</span></button>
+          <button type="button" data-t1fee="0.06" aria-pressed="false"><b>HF 0.06%</b><span>보증금 1억 이하</span></button>
+          <button type="button" data-t1fee="0.10" aria-pressed="false"><b>HF 0.10%</b><span>보증금 2~3억</span></button>
+          <button type="button" data-t1fee="0.128" aria-pressed="false"><b>HUG 0.128%</b><span>반환 0.097 + 대출 0.031</span></button>
+        </div>
+        <div class="field">
+          <label for="t1Fee">보증료율<span class="hint" id="t1FeeHint">HF는 임차보증금 구간별 0.06~0.20%, HUG는 반환 0.097~0.211% + 대출특약 0.031%</span></label>
+          <div class="inputwrap"><input class="num" id="t1Fee" inputmode="decimal" value="0" aria-label="보증료율"><span class="unit-tail">%</span></div>
+        </div>
+
         <p class="group">전환율 <span class="tag" id="t1LegalTag">법정 상한 5.25%</span></p>
         <div class="field">
           <label for="t1Market">시장 전환율<span class="hint">2026.8 전국 아파트 평균 5.4%</span></label>
@@ -427,10 +448,10 @@
             <span class="hint">무주택 세대주·총급여 8,000만원 이하 요건 충족 시</span>
           </label>
         </div>
-        <div class="field" style="margin-top:10px">
+        <div class="field wide" style="margin-top:10px">
           <label for="t1Salary">총급여 구간</label>
           <div class="inputwrap">
-            <select class="unit" id="t1Salary" aria-label="총급여 구간" style="text-align:left">
+            <select class="sel" id="t1Salary" aria-label="총급여 구간">
               <option value="17" selected>5,500만 이하 17%</option>
               <option value="15">8,000만 이하 15%</option>
               <option value="0">8,000만 초과</option>
@@ -450,8 +471,8 @@
           <div class="rv" id="t1Diff">0<small>원</small></div>
           <div class="rsub" id="t1Sub"></div>
           <div class="mini-grid">
-            <div><span>전세 유지</span><b id="t1CostA">0원</b><em>대출이자 + 기회비용</em></div>
-            <div><span>반전세</span><b id="t1CostB">0원</b><em>월세 + 이자 + 기회비용 − 공제</em></div>
+            <div><span>전세 유지</span><b id="t1CostA">0원</b><em>이자 + 보증료 + 기회비용</em></div>
+            <div><span>반전세</span><b id="t1CostB">0원</b><em>월세 + 이자 + 보증료 + 기회비용 − 공제</em></div>
           </div>
         </div>
 
@@ -512,6 +533,8 @@
       <button class="chip" data-t2preset="bank" aria-pressed="false">고금리 6.5% → 저금리 4.5%</button>
       <button class="chip" data-t2preset="jeonse" aria-pressed="false">은행 전세 4.63% → 버팀목 3.10%</button>
     </div>
+
+    <p class="preset-note">‘신생아 특례’ 칩은 금리만 바꿉니다. <a href="#fundReq" data-jump="fundReq">기금대출 자격 요건</a>에서 소득·순자산·보증금 상한도 함께 보세요.</p>
 
     <div class="grid2" style="align-items:start">
 
@@ -641,6 +664,28 @@
       </table>
     </div>
     <p class="footnote">금리·한도는 2026년 12월 9일 확인 기준입니다. 기금 금리는 국토교통부 고시 변동금리(버팀목 2026.10.19, 신생아 특례 2026.11.26), 은행 금리는 한국은행 2026년 10월 신규취급액 가중평균입니다. 우대금리·심사 결과에 따라 실제 적용 금리는 달라집니다.</p>
+
+    <h2 class="sect" id="fundReq">기금대출 자격 요건 한눈에 보기</h2>
+    <div class="guide">
+      <p>금리만 보고 기금 상품을 고르면 <b>소득·순자산·집값</b>에서 막힙니다. 아래 네 줄 중 내 가구가 통과하는 줄이 실제로 신청할 수 있는 상품입니다. 신청 전에 ① 부부합산 소득 → ② 순자산 → ③ 보증금·주택가격 → ④ 한도 순서로 내려가며 확인하세요.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="mtable req">
+        <thead>
+          <tr><th>상품</th><th>부부합산 연소득</th><th>순자산</th><th>보증금·주택가격 상한</th><th>대출 한도</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>버팀목 전세자금<span class="n">전세자금</span></td><td>5,000만원 이하<span class="n">2자녀 6,000만·신혼 7,500만</span></td><td>3.45억원 이하<span class="n">2026년 기준</span></td><td>보증금 수도권 3억·그 외 2억<span class="n">신혼·2자녀 4억·3억</span></td><td>수도권 1.2억·그 외 8,000만<span class="n">신혼·2자녀 2.5억·1.6억<br>보증금의 70%(신혼·2자녀 80%)</span></td></tr>
+          <tr><td>신생아 특례 버팀목<span class="n">전세자금</span></td><td>1.3억원 이하<span class="n">맞벌이 2억(각자 1.3억 이하)</span></td><td>3.45억원 이하<span class="n">2026년 기준</span></td><td>보증금 수도권 5억·그 외 4억</td><td>2.4억원<span class="n">보증금의 80%</span></td></tr>
+          <tr><td>디딤돌<span class="n">구입자금</span></td><td>6,000만원 이하<span class="n">생애최초·2자녀 7,000만<br>신혼 8,500만</span></td><td>5.11억원 이하<span class="n">2026년 기준</span></td><td>집값 5억원 이하<span class="n">신혼·2자녀 6억</span></td><td>2억원<span class="n">생애최초 2.4억·신혼·2자녀 3.2억<br>LTV 70%·DTI 60%</span></td></tr>
+          <tr><td>신생아 특례 디딤돌<span class="n">구입자금</span></td><td>1.3억원 이하<span class="n">맞벌이 2억(각자 1.3억 이하)</span></td><td>5.11억원 이하<span class="n">2026년 기준</span></td><td>집값 9억원 이하</td><td>4억원<span class="n">LTV 70%·DTI 60%</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note-box">
+      <b>표에 없는 공통 요건</b> — ① 세대주를 포함한 세대원 전원 무주택(분양권·입주권도 주택으로 봄) ② 기금대출·은행 전세자금·주담대 중복 이용 불가 ③ 신생아 특례는 대출접수일 기준 2년 내 출산·입양(2023.1.1 이후 출생아, 태아 제외) ④ 디딤돌은 매매계약 후 소유권이전등기 전, 등기 후에는 3개월 이내 신청 ⑤ 버팀목·신생아 특례 버팀목은 잔금일·전입일 중 빠른 날부터 3개월 이내 신청. 요건을 하나라도 넘기면 금리를 따질 단계가 아니므로, 은행 상담 전에 이 표부터 대조해 보세요.
+    </div>
+    <p class="footnote">출처·기준 시점(2026-12-09 확인) — 주택도시기금 상품안내(버팀목 전세자금 2026-10-19 고시·디딤돌 2026-11-23 확인·신생아 특례 2026-11-26 고시), KB국민은행·NH농협은행 기금대출 상품공시. 순자산 기준은 통계청 가계금융복지조사 소득 3분위(전세)·4분위(구입) 평균값으로 매년 바뀝니다.</p>
 
     <h2 class="sect">대환 전에 확인할 것</h2>
     <div class="guide">
@@ -808,6 +853,7 @@
     var newDep = num($('t1NewDep').value);
     var loanRaw = num($('t1Loan').value);
     var loanRate = num($('t1Rate').value);
+    var feeRate = num($('t1Fee').value);
     var marketRate = num($('t1Market').value);
     var depRate = num($('t1DepRate').value);
     var which = $('t1Which').value;
@@ -828,26 +874,28 @@
     var depAfterTax = depRate * (1 - C.DEP_TAX);
 
     var intA = loanA * loanRate/100/12;
+    var feeA = loanA * feeRate/100/12;
     var oppA = ownCapital * depAfterTax/100/12;
-    var costA = intA + oppA;
+    var costA = intA + feeA + oppA;
 
     var intB = loanB * loanRate/100/12;
+    var feeB = loanB * feeRate/100/12;
     var oppB = ownCapital * depAfterTax/100/12;
     var rentYear = rent*12;
     var creditYear = creditOn ? Math.min(rentYear, C.RENT_CAP) * creditRate/100 : 0;
     var creditMonth = creditYear/12;
-    var costB = rent + intB + oppB - creditMonth;
+    var costB = rent + intB + feeB + oppB - creditMonth;
 
     var diff = costA - costB;   // +면 반전세 유리
 
     return {
-      jeonse:jeonse, newDep:newDep, loanRaw:loanRaw, loanRate:loanRate, use:use,
+      jeonse:jeonse, newDep:newDep, loanRaw:loanRaw, loanRate:loanRate, feeRate:feeRate, use:use,
       marketRate:marketRate, depRate:depRate, depAfterTax:depAfterTax,
       converted:converted, monthlyLegal:monthlyLegal, monthlyMarket:monthlyMarket,
       rent:rent, which:which, ownCapital:ownCapital,
       loanA:loanA, loanB:loanB, equityA:ownCapital, equityB:ownCapital,
-      intA:intA, oppA:oppA, costA:costA,
-      intB:intB, oppB:oppB, creditMonth:creditMonth, creditYear:creditYear,
+      intA:intA, feeA:feeA, oppA:oppA, costA:costA,
+      intB:intB, feeB:feeB, oppB:oppB, creditMonth:creditMonth, creditYear:creditYear,
       creditRate:creditRate, creditOn:creditOn,
       costB:costB, diff:diff
     };
@@ -883,6 +931,7 @@
 
     var rows = '';
     rows += '<tr><td>전세대출 이자<span class="sub">대출 ' + won(m.loanA) + '원 × ' + m.loanRate.toFixed(2) + '%</span></td><td>' + won(m.intA) + '</td><td>' + won(m.intB) + '</td></tr>';
+    rows += '<tr><td>보증료<span class="sub">' + (m.feeRate > 0 ? '연 ' + m.feeRate.toFixed(3).replace(/0+$/,'').replace(/\.$/,'') + '% · 대출금 ' + won(m.loanA) + '원 / ' + won(m.loanB) + '원' : '미포함 (0%) · HF 0.06~0.20%, HUG 0.128%') + '</span></td><td class="' + (m.feeA > 0 ? '' : 'zero') + '">' + (m.feeA > 0 ? won(m.feeA) : '—') + '</td><td class="' + (m.feeB > 0 ? '' : 'zero') + '">' + (m.feeB > 0 ? won(m.feeB) : '—') + '</td></tr>';
     rows += '<tr><td>보증금 기회비용<span class="sub">세후 ' + m.depAfterTax.toFixed(2) + '% · 자기자본 ' + won(m.ownCapital) + '원(두 경우 동일)</span></td><td>' + won(m.oppA) + '</td><td>' + won(m.oppB) + '</td></tr>';
     rows += '<tr><td>월세<span class="sub">' + (m.which === 'legal' ? '법정 상한' : '시장') + ' ' + (m.which === 'legal' ? legalRate.toFixed(2) : m.marketRate) + '% · 전환금액 ' + won(m.converted) + '원</span></td><td class="zero">—</td><td>' + won(m.rent) + '</td></tr>';
     rows += '<tr><td>월세 세액공제<span class="sub">' + (m.creditOn ? '총급여 구간 ' + m.creditRate + '% · 연 ' + won(m.creditYear) + '원' : '반영 안 함') + '</span></td><td class="zero">—</td><td class="' + (m.creditMonth > 0 ? 'plus' : 'zero') + '">' + (m.creditMonth > 0 ? '−' + won(m.creditMonth) : '—') + '</td></tr>';
@@ -901,7 +950,9 @@
       } else {
         rateTxt = '<b>시중은행 전세대출 평균(' + bankRate + '%)과 같은 금리</b>입니다.';
       }
-      rateTxt += ' 보증료(HF 연 0.06~0.20%)는 별도입니다.';
+      rateTxt += (m.feeRate > 0)
+        ? ' 보증료 연 ' + m.feeRate + '%는 대출금 기준 월 ' + won(m.feeA) + '원으로 위 합계에 포함했습니다.'
+        : ' 보증료(HF 연 0.06~0.20%)는 별도입니다. 위 보증료 칸에 요율을 넣으면 합계에 반영됩니다.';
     } else {
       rateTxt = '대출금액이 0원이면 이자 비교가 표시되지 않습니다.';
     }
@@ -918,7 +969,7 @@
     $('t1Warn').hidden = !warn;
     $('t1Warn').innerHTML = warn;
 
-    $('t1Method').innerHTML = '<b>계산 방식</b> — 월세 = 전환금액(전세 보증금 − 반전세 보증금) × 전환율 ÷ 12. 법정 상한 = min(10%, 한국은행 기준금리 ' + C.BASE_RATE + '% + 2.0%p) = ' + legalRate.toFixed(2) + '%. 보증금 기회비용 = 자기자본(전세 보증금 − 전세대출) × 예금금리 × (1 − 15.4%) ÷ 12로, 두 경우의 자기자본이 같아 같은 값이 들어갑니다. 전세대출 이자는 만기일시상환(이자만 납부) 가정이고, 줄어든 보증금은 대출 상환에 먼저 쓴다고 봅니다. 월세 세액공제 = min(연 월세, 1,000만원) × 공제율 ÷ 12.';
+    $('t1Method').innerHTML = '<b>계산 방식</b> — 월세 = 전환금액(전세 보증금 − 반전세 보증금) × 전환율 ÷ 12. 법정 상한 = min(10%, 한국은행 기준금리 ' + C.BASE_RATE + '% + 2.0%p) = ' + legalRate.toFixed(2) + '%. 보증금 기회비용 = 자기자본(전세 보증금 − 전세대출) × 예금금리 × (1 − 15.4%) ÷ 12로, 두 경우의 자기자본이 같아 같은 값이 들어갑니다. 전세대출 이자는 만기일시상환(이자만 납부) 가정이고, 줄어든 보증금은 대출 상환에 먼저 쓴다고 봅니다. 보증료 = 각 경우의 대출금 × 보증료율 ÷ 12로, HF는 임차보증금 구간별 기준요율(1억 이하 0.06%~5억 초과 0.20%), HUG는 반환보증 0.097~0.211%에 대출특약 0.031%를 더한 요율을 넣습니다. 실제 보증료는 보증금액·보증기간·우대에 따라 달라집니다. 월세 세액공제 = min(연 월세, 1,000만원) × 공제율 ÷ 12.';
 
     t1 = m;
   }
@@ -1059,9 +1110,10 @@
       lines.push('[전월세 전환 실질 주거비] ' + new Date().toLocaleDateString('ko-KR'));
       lines.push('전세 보증금 ' + won(m.jeonse) + '원 → 반전세 보증금 ' + won(m.newDep) + '원 (전환 ' + won(m.converted) + '원)');
       lines.push('전환율: 법정 상한 ' + legalRate.toFixed(2) + '% / 시장 ' + m.marketRate + '% → 월세 ' + won(m.rent) + '원');
-      lines.push('전세대출 ' + won(m.loanRaw) + '원 @ ' + m.loanRate + '%');
-      lines.push('전세 유지 월 비용: ' + won(m.costA) + '원 (이자 ' + won(m.intA) + ' + 기회비용 ' + won(m.oppA) + ')');
-      lines.push('반전세 월 비용: ' + won(m.costB) + '원 (월세 ' + won(m.rent) + ' + 이자 ' + won(m.intB) + ' + 기회비용 ' + won(m.oppB) + ' − 공제 ' + won(m.creditMonth) + ')');
+      lines.push('전세대출 ' + won(m.loanRaw) + '원 @ ' + m.loanRate + '% · 보증료 ' + (m.feeRate > 0 ? '연 ' + m.feeRate + '%' : '미포함'));
+      lines.push('보증료 월: 전세 ' + won(m.feeA) + '원 · 반전세 ' + won(m.feeB) + '원 (대출금 기준)');
+      lines.push('전세 유지 월 비용: ' + won(m.costA) + '원 (이자 ' + won(m.intA) + ' + 보증료 ' + won(m.feeA) + ' + 기회비용 ' + won(m.oppA) + ')');
+      lines.push('반전세 월 비용: ' + won(m.costB) + '원 (월세 ' + won(m.rent) + ' + 이자 ' + won(m.intB) + ' + 보증료 ' + won(m.feeB) + ' + 기회비용 ' + won(m.oppB) + ' − 공제 ' + won(m.creditMonth) + ')');
       lines.push(m.diff >= 0 ? '결론: 반전세가 월 ' + won(Math.abs(m.diff)) + '원, 연 ' + won(Math.abs(m.diff)*12) + '원 유리' : '결론: 전세 유지가 월 ' + won(Math.abs(m.diff)) + '원, 연 ' + won(Math.abs(m.diff)*12) + '원 유리');
       lines.push('출처: 최저가정보원 전월세·대출 계산기 https://turtlepark88-lab.github.io/loan-calc/');
     } else {
@@ -1122,6 +1174,7 @@
     $('t1NewDep').value = won(p.newDep);
     $('t1Loan').value = won(p.loan);
     $('t1Rate').value = p.rate.toFixed(2);
+    $('t1Fee').value = '0';
     $('t1Market').value = p.market.toFixed(1);
     $('t1DepRate').value = p.dep.toFixed(2);
     $('t1Salary').value = p.salary;
@@ -1129,6 +1182,7 @@
     $('t1Use').value = 'repay';
     $('t1CreditOn').checked = true;
     setChip('[data-t1rate]', document.querySelector('[data-t1rate="direct"]'));
+    setChip('[data-t1fee]', document.querySelector('[data-t1fee="0"]'));
     setChip('[data-t1preset]', el);
     render1(); setTab(1);
   }
@@ -1157,7 +1211,7 @@
   }
 
   /* ---------- 이벤트 ---------- */
-  var t1Ids = ['t1Jeonse','t1NewDep','t1Loan','t1Rate','t1Market','t1DepRate','t1Salary','t1Which','t1Use','t1CreditOn'];
+  var t1Ids = ['t1Jeonse','t1NewDep','t1Loan','t1Rate','t1Fee','t1Market','t1DepRate','t1Salary','t1Which','t1Use','t1CreditOn'];
   for(var i=0;i<t1Ids.length;i++){
     (function(id){
       var el = $(id);
@@ -1187,7 +1241,7 @@
   for(var b=0;b<chips2.length;b++){
     (function(el){ el.addEventListener('click', function(){ applyT2(el.getAttribute('data-t2preset'), el); }); })(chips2[b]);
   }
-  var rate1 = document.querySelectorAll('[data-t1rate]');
+  var fee1 = document.querySelectorAll('[data-t1fee]');
   for(var c=0;c<rate1.length;c++){
     (function(el){
       el.addEventListener('click', function(){
@@ -1198,6 +1252,15 @@
         render1();
       });
     })(rate1[c]);
+  }
+  for(var c2=0;c2<fee1.length;c2++){
+    (function(el){
+      el.addEventListener('click', function(){
+        $('t1Fee').value = el.getAttribute('data-t1fee');
+        for(var d=0;d<fee1.length;d++) fee1[d].setAttribute('aria-pressed', fee1[d] === el ? 'true' : 'false');
+        render1();
+      });
+    })(fee1[c2]);
   }
   var rate2 = document.querySelectorAll('[data-t2rate]');
   for(var e=0;e<rate2.length;e++){
@@ -1215,17 +1278,31 @@
   $('tabBtn1').addEventListener('click', function(){ setTab(1); });
   $('tabBtn2').addEventListener('click', function(){ setTab(2); });
 
+  var jumps = document.querySelectorAll('[data-jump]');
+  for(var q=0;q<jumps.length;q++){
+    (function(el){
+      el.addEventListener('click', function(ev){
+        ev.preventDefault();
+        setTab(2);
+        var target = $(el.getAttribute('data-jump'));
+        if(target && target.scrollIntoView) target.scrollIntoView({ behavior:'smooth', block:'start' });
+      });
+    })(jumps[q]);
+  }
+
   $('t1Reset').addEventListener('click', function(){
     $('t1Jeonse').value = '300,000,000';
     $('t1NewDep').value = '200,000,000';
     $('t1Loan').value = '200,000,000';
     $('t1Rate').value = '4.63';
+    $('t1Fee').value = '0';
     $('t1Market').value = '5.4';
     $('t1DepRate').value = '3.56';
     $('t1Salary').value = '17';
     $('t1Which').value = 'market';
     $('t1Use').value = 'repay';
     $('t1CreditOn').checked = true;
+    setChip('[data-t1fee]', document.querySelector('[data-t1fee="0"]'));
     setChip('[data-t1preset]', null);
     render1();
   });
