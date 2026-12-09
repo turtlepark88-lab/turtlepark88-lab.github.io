@@ -1,6 +1,6 @@
-# 최저가정보원 허브
+# 돈되는노트 허브
 
-`https://turtlepark88-lab.github.io/` — 최저가정보원의 루트 허브 정적 페이지입니다.
+`https://turtlepark88-lab.github.io/` — 돈되는노트의 루트 허브 정적 페이지입니다.
 
 ## 구성
 
@@ -16,7 +16,7 @@
 
 - 1호: 가전·생활 실구매가 & 유지비 계산기 — https://turtlepark88-lab.github.io/price-calc/
 - 2호: 일시불 vs 무이자 할부 계산기 — https://turtlepark88-lab.github.io/installment-calc/
-- 최저가정보원 특가 비교 블로그 — https://goldmoneytree-us.blogspot.com/
+- 돈되는노트 특가 비교 블로그 — https://goldmoneytree-us.blogspot.com/
 - 개인정보처리방침 — https://goldmoneytree-us.blogspot.com/p/blog-page.html
 
 ## 배포
