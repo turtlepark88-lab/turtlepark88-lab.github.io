@@ -882,7 +882,7 @@
     $('t1CostB').textContent = won(m.costB) + '원';
 
     var rows = '';
-    rows += '<tr><td>전세대출 이자<span class="sub">대출 ' + won(m.loanA) + '원 × ' + m.loanRate + '%</span></td><td>' + won(m.intA) + '</td><td>' + won(m.intB) + '</td></tr>';
+    rows += '<tr><td>전세대출 이자<span class="sub">대출 ' + won(m.loanA) + '원 × ' + m.loanRate.toFixed(2) + '%</span></td><td>' + won(m.intA) + '</td><td>' + won(m.intB) + '</td></tr>';
     rows += '<tr><td>보증금 기회비용<span class="sub">세후 ' + m.depAfterTax.toFixed(2) + '% · 자기자본 ' + won(m.ownCapital) + '원(두 경우 동일)</span></td><td>' + won(m.oppA) + '</td><td>' + won(m.oppB) + '</td></tr>';
     rows += '<tr><td>월세<span class="sub">' + (m.which === 'legal' ? '법정 상한' : '시장') + ' ' + (m.which === 'legal' ? legalRate.toFixed(2) : m.marketRate) + '% · 전환금액 ' + won(m.converted) + '원</span></td><td class="zero">—</td><td>' + won(m.rent) + '</td></tr>';
     rows += '<tr><td>월세 세액공제<span class="sub">' + (m.creditOn ? '총급여 구간 ' + m.creditRate + '% · 연 ' + won(m.creditYear) + '원' : '반영 안 함') + '</span></td><td class="zero">—</td><td class="' + (m.creditMonth > 0 ? 'plus' : 'zero') + '">' + (m.creditMonth > 0 ? '−' + won(m.creditMonth) : '—') + '</td></tr>';
@@ -895,9 +895,9 @@
     var rateTxt = '';
     if(m.loanA > 0){
       if(gap > 0){
-        rateTxt = '<b>시중은행 전세대출(' + bankRate + '%)과 비교</b> — 지금 금리 ' + m.loanRate + '%로는 같은 대출 ' + won(m.loanA) + '원에 월 이자가 <b>' + won(gap) + '원 적습니다</b>(연 ' + won(gap*12) + '원). 반대로 지금이 시중은행 금리라면 기금 요건을 확인해 볼 여지가 있습니다.';
+        rateTxt = '<b>시중은행 전세대출(' + bankRate + '%)과 비교</b> — 지금 금리 ' + m.loanRate.toFixed(2) + '%로는 같은 대출 ' + won(m.loanA) + '원에 월 이자가 <b>' + won(gap) + '원 적습니다</b>(연 ' + won(gap*12) + '원). 반대로 지금이 시중은행 금리라면 기금 요건을 확인해 볼 여지가 있습니다.';
       } else if(gap < 0){
-        rateTxt = '<b>시중은행 전세대출(' + bankRate + '%)과 비교</b> — 지금 금리 ' + m.loanRate + '%는 시중은행 평균보다 ' + Math.abs(bankRate - m.loanRate).toFixed(2) + '%p 높아, 같은 대출에 월 <b>' + won(Math.abs(gap)) + '원 더</b> 냅니다(연 ' + won(Math.abs(gap)*12) + '원).';
+        rateTxt = '<b>시중은행 전세대출(' + bankRate + '%)과 비교</b> — 지금 금리 ' + m.loanRate.toFixed(2) + '%는 시중은행 평균보다 ' + Math.abs(bankRate - m.loanRate).toFixed(2) + '%p 높아, 같은 대출에 월 <b>' + won(Math.abs(gap)) + '원 더</b> 냅니다(연 ' + won(Math.abs(gap)*12) + '원).';
       } else {
         rateTxt = '<b>시중은행 전세대출 평균(' + bankRate + '%)과 같은 금리</b>입니다.';
       }
@@ -992,10 +992,10 @@
 
     $('t2Sub').innerHTML = '총 이자 <b>' + won(m.savedInt) + '원</b> 절감 − 부대비용 <b>' + won(m.costs) + '원</b> · 비교 기간 ' + m.n + '개월';
     $('t2BdNote').textContent = '월 상환액은 첫 달 기준';
-    $('t2Now').textContent = m.oldRate + '% → ' + m.newRate + '% · ' + m.n + '개월';
+    $('t2Now').textContent = m.oldRate.toFixed(2) + '% → ' + m.newRate.toFixed(2) + '% · ' + m.n + '개월';
 
     var rows = '';
-    rows += '<tr><td class="k">금리</td><td>' + m.oldRate + '%</td><td>' + m.newRate + '%</td><td class="plus">−' + (m.oldRate-m.newRate).toFixed(2) + '%p</td></tr>';
+    rows += '<tr><td class="k">금리</td><td>' + m.oldRate.toFixed(2) + '%</td><td>' + m.newRate.toFixed(2) + '%</td><td class="plus">−' + (m.oldRate-m.newRate).toFixed(2) + '%p</td></tr>';
     rows += '<tr><td class="k">월 상환액<span class="sub">' + methodName(m.oldMethod) + ' / ' + methodName(m.newMethod) + '</span></td><td>' + won(m.oldFirst) + '</td><td>' + won(m.newFirst) + '</td><td class="plus">−' + won(m.monthDiff) + '</td></tr>';
     rows += '<tr><td class="k">총 이자<span class="sub">' + m.n + '개월</span></td><td>' + won(m.oldInt) + '</td><td>' + won(m.newInt) + '</td><td class="plus">−' + won(m.savedInt) + '</td></tr>';
     rows += '<tr><td class="k">총 상환액<span class="sub">원금 + 이자</span></td><td>' + won(m.oldTotal) + '</td><td>' + won(m.newTotal) + '</td><td class="plus">−' + won(m.oldTotal-m.newTotal) + '</td></tr>';
@@ -1121,7 +1121,7 @@
     $('t1Which').value = p.which;
     $('t1Use').value = 'repay';
     $('t1CreditOn').checked = true;
-    setChip('[data-t1rate]', null);
+    setChip('[data-t1rate]', document.querySelector('[data-t1rate="direct"]'));
     setChip('[data-t1preset]', el);
     render1(); setTab(1);
   }
@@ -1136,7 +1136,7 @@
     $('t2Extra').value = won(p.extra);
     $('t2OldMethod').value = p.om;
     $('t2NewMethod').value = p.nm;
-    setChip('[data-t2rate]', null);
+    setChip('[data-t2rate]', document.querySelector('[data-t2rate="direct"]'));
     setChip('[data-t2preset]', el);
     render2(); setTab(2);
   }
@@ -1187,8 +1187,7 @@
         var k = el.getAttribute('data-t1rate');
         var map = { butmok:3.10, newborn:2.10, bank:4.63 };
         if(map[k]) $('t1Rate').value = map[k].toFixed(2);
-        setChip('[data-t1rate]', k === 'direct' ? el : el);
-        if(k !== 'direct'){ for(var d=0;d<rate1.length;d++) rate1[d].setAttribute('aria-pressed', rate1[d] === el ? 'true' : 'false'); }
+        for(var d=0;d<rate1.length;d++) rate1[d].setAttribute('aria-pressed', rate1[d] === el ? 'true' : 'false');
         render1();
       });
     })(rate1[c]);
