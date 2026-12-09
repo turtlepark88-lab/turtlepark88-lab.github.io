@@ -971,6 +971,10 @@
   }
 
   function methodName(v){ return v === 'pi' ? '원리금균등' : (v === 'pp' ? '원금균등' : '만기일시'); }
+  function diffTxt(v, dec){
+    var abs = dec ? Math.abs(v).toFixed(dec) : won(Math.abs(v));
+    return (v >= 0 ? '−' : '+') + abs;
+  }
 
   function render2(){
     var m = calc2();
@@ -990,21 +994,24 @@
     $('t2MonthDiff').textContent = (m.monthDiff >= 0 ? '−' : '+') + won(Math.abs(m.monthDiff)) + '원';
     $('t2MonthNote').textContent = methodName(m.oldMethod) + ' → ' + methodName(m.newMethod);
 
-    $('t2Sub').innerHTML = '총 이자 <b>' + won(m.savedInt) + '원</b> 절감 − 부대비용 <b>' + won(m.costs) + '원</b> · 비교 기간 ' + m.n + '개월';
+    $('t2Sub').innerHTML = (m.savedInt >= 0
+      ? '총 이자 <b>' + won(m.savedInt) + '원</b> 절감'
+      : '총 이자 <b>' + won(Math.abs(m.savedInt)) + '원</b> 증가') +
+      ' − 부대비용 <b>' + won(m.costs) + '원</b> · 비교 기간 ' + m.n + '개월';
     $('t2BdNote').textContent = '월 상환액은 첫 달 기준';
     $('t2Now').textContent = m.oldRate.toFixed(2) + '% → ' + m.newRate.toFixed(2) + '% · ' + m.n + '개월';
 
     var rows = '';
-    rows += '<tr><td class="k">금리</td><td>' + m.oldRate.toFixed(2) + '%</td><td>' + m.newRate.toFixed(2) + '%</td><td class="plus">−' + (m.oldRate-m.newRate).toFixed(2) + '%p</td></tr>';
-    rows += '<tr><td class="k">월 상환액<span class="sub">' + methodName(m.oldMethod) + ' / ' + methodName(m.newMethod) + '</span></td><td>' + won(m.oldFirst) + '</td><td>' + won(m.newFirst) + '</td><td class="plus">−' + won(m.monthDiff) + '</td></tr>';
-    rows += '<tr><td class="k">총 이자<span class="sub">' + m.n + '개월</span></td><td>' + won(m.oldInt) + '</td><td>' + won(m.newInt) + '</td><td class="plus">−' + won(m.savedInt) + '</td></tr>';
-    rows += '<tr><td class="k">총 상환액<span class="sub">원금 + 이자</span></td><td>' + won(m.oldTotal) + '</td><td>' + won(m.newTotal) + '</td><td class="plus">−' + won(m.oldTotal-m.newTotal) + '</td></tr>';
+    rows += '<tr><td class="k">금리</td><td>' + m.oldRate.toFixed(2) + '%</td><td>' + m.newRate.toFixed(2) + '%</td><td class="plus">' + diffTxt(m.oldRate-m.newRate, 2) + '%p</td></tr>';
+    rows += '<tr><td class="k">월 상환액<span class="sub">' + methodName(m.oldMethod) + ' / ' + methodName(m.newMethod) + '</span></td><td>' + won(m.oldFirst) + '</td><td>' + won(m.newFirst) + '</td><td class="plus">' + diffTxt(m.monthDiff) + '</td></tr>';
+    rows += '<tr><td class="k">총 이자<span class="sub">' + m.n + '개월</span></td><td>' + won(m.oldInt) + '</td><td>' + won(m.newInt) + '</td><td class="plus">' + diffTxt(m.savedInt) + '</td></tr>';
+    rows += '<tr><td class="k">총 상환액<span class="sub">원금 + 이자</span></td><td>' + won(m.oldTotal) + '</td><td>' + won(m.newTotal) + '</td><td class="plus">' + diffTxt(m.oldTotal-m.newTotal) + '</td></tr>';
     rows += '<tr><td class="k">중도상환수수료<span class="sub">' + m.prepayRate + '% × 남은 ' + (m.remainRatio*100).toFixed(0) + '% (경과 ' + m.elapsed + '개월)</span></td><td class="zero">—</td><td colspan="2">' + won(m.prepayFee) + '</td></tr>';
     rows += '<tr><td class="k">인지세(차주 50%)<span class="sub">' + (m.stampOn ? '총 ' + won(m.stampTotal) + '원' : '반영 안 함') + '</span></td><td class="zero">—</td><td colspan="2">' + won(m.stampShare) + '</td></tr>';
     rows += '<tr><td class="k">기타 부대비용</td><td class="zero">—</td><td colspan="2">' + won(m.extra) + '</td></tr>';
     $('t2Body').innerHTML = rows;
     $('t2CostNote').textContent = '부대비용 합계 ' + won(m.costs) + '원';
-    $('t2NetCell').textContent = won(m.net) + '원';
+    $('t2NetCell').textContent = (m.net < 0 ? '−' : '') + won(Math.abs(m.net)) + '원';
     $('t2NetCell').className = m.net >= 0 ? 'plus' : 'minus';
 
     var note = '';
@@ -1062,9 +1069,9 @@
       lines.push('[대출 갈아타기 실익] ' + new Date().toLocaleDateString('ko-KR'));
       lines.push('잔액 ' + won(x.P) + '원 · ' + x.oldRate + '%(' + methodName(x.oldMethod) + ') → ' + x.newRate + '%(' + methodName(x.newMethod) + ') · ' + x.n + '개월');
       lines.push('월 상환액: ' + won(x.oldFirst) + '원 → ' + won(x.newFirst) + '원 (차이 ' + won(x.monthDiff) + '원)');
-      lines.push('총 이자: ' + won(x.oldInt) + '원 → ' + won(x.newInt) + '원 (절감 ' + won(x.savedInt) + '원)');
+      lines.push('총 이자: ' + won(x.oldInt) + '원 → ' + won(x.newInt) + '원 (' + (x.savedInt >= 0 ? '절감 ' : '증가 ') + won(Math.abs(x.savedInt)) + '원)');
       lines.push('부대비용: 중도상환 ' + won(x.prepayFee) + ' + 인지세 ' + won(x.stampShare) + ' + 기타 ' + won(x.extra) + ' = ' + won(x.costs) + '원');
-      lines.push('순이익: ' + won(x.net) + '원 · 손익분기 ' + (x.costs === 0 ? '즉시' : (x.breakEven > 0 ? x.breakEven + '개월' : x.n + '개월 초과')));
+      lines.push('순이익: ' + (x.net < 0 ? '−' : '') + won(Math.abs(x.net)) + '원 · 손익분기 ' + (x.costs === 0 ? '즉시' : (x.breakEven > 0 ? x.breakEven + '개월' : x.n + '개월 초과')));
       lines.push('출처: 최저가정보원 전월세·대출 계산기 https://turtlepark88-lab.github.io/loan-calc/');
     }
     var text = lines.join('\n');
