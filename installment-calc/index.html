@@ -712,7 +712,7 @@
     if(m.iNet > 0) subParts.push('운용이자');
     if(m.cb > 0) subParts.push('청구할인·캐시백');
     $('subInst').textContent = subParts.length
-      ? '실질 비용 (' + subParts.join(' · ') + ' 차감)'
+      ? '실질 비용 (' + subParts.join('·') + ' 차감)'
       : '실질 비용 (실제 납입액 기준)';
     $('breakInst').innerHTML =
       (m.prepay > 0
