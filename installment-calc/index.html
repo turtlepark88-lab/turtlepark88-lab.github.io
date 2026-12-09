@@ -441,7 +441,7 @@
         <article class="card rescard" id="cardInst">
           <div class="rc-head"><span class="rc-name">무이자 할부</span><span class="flag" id="flagInst" hidden>더 유리</span></div>
           <div class="final" id="finalInst">0<small>원</small></div>
-          <div class="sublabel">실질 비용 (운용이자 차감)</div>
+          <div class="sublabel" id="subInst">실질 비용 (운용이자 차감)</div>
           <div class="break" id="breakInst"></div>
         </article>
       </div>
@@ -708,6 +708,12 @@
 
     /* --- 할부 카드 --- */
     $('finalInst').innerHTML = won(m.inst) + '<small>원</small>';
+    var subParts = [];
+    if(m.iNet > 0) subParts.push('운용이자');
+    if(m.cb > 0) subParts.push('청구할인·캐시백');
+    $('subInst').textContent = subParts.length
+      ? '실질 비용 (' + subParts.join(' · ') + ' 차감)'
+      : '실질 비용 (실제 납입액 기준)';
     $('breakInst').innerHTML =
       (m.prepay > 0
         ? '<div><span class="k">선납 ' + won(m.prepay) + '원 + 할부 ' + won(m.principal) + '원 (' + m.N + '개월 × ' + won(m.monthly) + '원)</span><span>' + won(m.P) + '원</span></div>'
