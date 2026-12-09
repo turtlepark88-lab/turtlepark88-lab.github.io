@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b3b5c">
 <title>일시불 vs 무이자 할부 계산기 | 최저가정보원</title>
-<meta name="description" content="일시불 할인율과 무이자 할부 개월 수를 넣으면 어느 쪽이 얼마 더 유리한지, 손익분기 할인율이 몇 %인지 바로 계산합니다. 자금 운용 이율(파킹통장·CMA)과 이자소득세 15.4%까지 반영한 무료 계산기.">
-<meta name="keywords" content="일시불 할부 계산기, 무이자 할부 계산, 일시불 할인 비교, 할부 vs 일시불, 손익분기 할인율, 파킹통장 이자, 카드 할부 계산기, 무이자 할부 이득">
+<meta name="description" content="일시불 할인율과 무이자 할부 개월 수를 넣으면 어느 쪽이 얼마 더 유리한지, 손익분기 할인율이 몇 %인지 바로 계산합니다. 자금 운용 이율(파킹통장·CMA)과 이자소득세 15.4%까지 반영한 무료 계산기. 일부 선납금·카드 청구할인·캐시백까지 반영합니다.">
+<meta name="keywords" content="일시불 할부 계산기, 무이자 할부 계산, 일시불 할인 비교, 할부 vs 일시불, 손익분기 할인율, 파킹통장 이자, 카드 할부 계산기, 무이자 할부 이득, 일부 선납 할부, 카드 청구할인 할부, 부분 무이자 계산">
 <meta name="author" content="최저가정보원">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://turtlepark88-lab.github.io/installment-calc/">
@@ -40,7 +40,7 @@
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "All",
   "inLanguage": "ko",
-  "description": "일시불 할인율·추가 할인과 무이자 할부 개월 수, 자금 운용 이율(이자소득세 15.4% 반영)을 입력하면 어느 쪽이 얼마 더 유리한지와 손익분기 할인율을 계산하는 무료 계산기.",
+  "description": "일시불 할인율·추가 할인과 무이자 할부 개월 수, 일부 선납금, 카드 청구할인·캐시백, 자금 운용 이율(이자소득세 15.4% 반영)을 입력하면 어느 쪽이 얼마 더 유리한지와 손익분기 할인율을 계산하는 무료 계산기.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
   "publisher": { "@type": "Organization", "name": "최저가정보원", "url": "https://goldmoneytree-us.blogspot.com/" }
 }
@@ -73,6 +73,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "파킹통장·CMA 이자는 이자소득세 15.4%(소득세 14% + 지방소득세 1.4%)가 원천징수됩니다. 세후 이자로 비교해야 실제 통장에 남는 돈이 맞습니다. 비과세·세금우대 상품이면 체크를 해제해 세전 기준으로 보세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "일부는 일시불로 내고 나머지만 무이자 할부로 내도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "됩니다. 일부 선납금 칸에 계약할 때 낼 금액을 넣으면 그 돈은 할부 원금에서 빠지고, 남은 잔액만 무이자 할부로 나뉩니다. 운용이자는 할부 잔액에만 붙으므로 선납금이 클수록 이자 이득은 줄고 매달 나가는 돈도 줄어듭니다. 월별 납입표 상단에 선납 회차와 잔액 기준 회차가 구분해 표시되고, 카드 청구할인·캐시백은 결제 총액 기준으로 일시불·할부 양쪽에 똑같이 반영됩니다."
       }
     }
   ]
@@ -129,6 +137,7 @@
     background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22);
   }
   header.site nav.pagenav a:hover{background:rgba(255,255,255,.2); text-decoration:none}
+  header.site nav.pagenav a[aria-current="page"]{background:#fff; color:var(--brand); border-color:#fff}
   @media (max-width:640px){
     .brand .name{font-size:16px}
     .brand .go{display:none}
@@ -284,6 +293,17 @@
   footer.site .wrap{display:flex; gap:14px; flex-wrap:wrap; justify-content:space-between; align-items:center}
   footer.site nav{display:flex; gap:14px; flex-wrap:wrap}
   .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+  /* ---------- copy result ---------- */
+  .copyrow{display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin:0 0 10px}
+  .copybtn{
+    appearance:none; font:inherit; font-size:12.5px; font-weight:800; cursor:pointer; letter-spacing:-.2px;
+    border:1px solid #cfd9e6; background:#fff; color:var(--brand); border-radius:9px; padding:8px 12px;
+    display:inline-flex; align-items:center; gap:6px;
+  }
+  .copybtn:hover{background:#f2f7fb; border-color:#bcd3e8}
+  .copybtn.copied{background:var(--win-bg); border-color:#8fd3c0; color:#0b5d51}
+  .copyhint{font-size:11.5px; color:#7a8798}
 </style>
 </head>
 <body>
@@ -299,7 +319,10 @@
     </a>
     <p class="tagline">일시불로 깎아주는 돈과, 무이자로 돌려 납부하는 동안 남은 돈이 버는 이자. 둘 중 <b>내 통장에 남는 돈</b>이 많은 쪽을 계산합니다.</p>
     <nav class="pagenav" aria-label="사이트 이동">
-      <a href="https://turtlepark88-lab.github.io/price-calc/">실구매가·유지비 계산기</a>
+      <a href="https://turtlepark88-lab.github.io/price-calc/">1호 실구매가·유지비</a>
+      <a href="https://turtlepark88-lab.github.io/installment-calc/" aria-current="page">2호 일시불 vs 할부</a>
+      <a href="https://turtlepark88-lab.github.io/tax-calc/">3호 연말정산 절세</a>
+      <a href="https://turtlepark88-lab.github.io/loan-calc/">4호 전월세·대출</a>
       <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">블로그</a>
     </nav>
   </div>
@@ -308,13 +331,14 @@
 <main class="wrap">
 
   <h1 class="page">일시불 할인 vs 무이자 할부, 어느 쪽이 얼마 더 유리할까?</h1>
-  <p class="intro">무이자 할부는 이자가 0원이지만, <strong>일시불 할인·포인트를 포기하고</strong> 갚는 동안 돈을 묶어 두는 비용이 있습니다. 반대로 일시불은 할인을 받는 대신 목돈이 즉시 빠져나갑니다. 아래에 조건을 넣으면 <strong>차액(원)</strong>과 <strong>손익분기 할인율(%)</strong>로 결론을 내줍니다.</p>
+  <p class="intro">무이자 할부는 이자가 0원이지만, <strong>일시불 할인·포인트를 포기하고</strong> 갚는 동안 돈을 묶어 두는 비용이 있습니다. 반대로 일시불은 할인을 받는 대신 목돈이 즉시 빠져나갑니다. <strong>일부 선납금</strong>과 <strong>카드 청구할인·캐시백 %</strong>를 넣으면 선납분을 뺀 잔액만 할부로 돌린 조건까지 계산해 <strong>차액(원)</strong>과 <strong>손익분기 할인율(%)</strong>로 결론을 내줍니다.</p>
 
   <div class="presets" role="group" aria-label="빠른 예시">
     <button class="chip" data-preset="appliance" aria-pressed="false">가전 150만 원 · 12개월</button>
     <button class="chip" data-preset="laptop" aria-pressed="false">노트북 200만 원 · 12개월</button>
     <button class="chip" data-preset="living" aria-pressed="false">생활가전 50만 원 · 6개월</button>
     <button class="chip" data-preset="phone" aria-pressed="false">스마트폰 120만 원 · 24개월</button>
+    <button class="chip" data-preset="mixed" aria-pressed="false">선납 50만 + 150만 할부 · 12개월</button>
   </div>
 
   <div class="grid2" style="align-items:start">
@@ -327,6 +351,14 @@
       <div class="field">
         <label for="price">상품 가격<span class="hint">카드 결제 기준 금액</span></label>
         <div class="inputwrap"><input class="num" id="price" inputmode="numeric" value="1,500,000" aria-label="상품 가격"><span class="unit-tail">원</span></div>
+      </div>
+      <div class="field">
+        <label for="prepay">일부 선납금<span class="hint">계약 시 일시불 · 할부 원금에서 제외</span></label>
+        <div class="inputwrap"><input class="num" id="prepay" inputmode="numeric" value="0" aria-label="일부 선납금"><span class="unit-tail">원</span></div>
+      </div>
+      <div class="field">
+        <label for="cashback">카드 청구할인·캐시백<span class="hint">결제금액의 % · 일시불·할부 모두 적용</span></label>
+        <div class="inputwrap"><input class="num" id="cashback" inputmode="decimal" value="0" aria-label="카드 청구할인·캐시백"><span class="unit-tail">%</span></div>
       </div>
 
       <p class="group">일시불로 낼 때</p>
@@ -380,6 +412,10 @@
     <!-- ============ 결과 ============ -->
     <div>
       <div class="verdict" id="verdict" role="status" aria-live="polite"></div>
+      <div class="copyrow">
+        <button class="copybtn" id="copyResult" type="button">계산 결과 복사</button>
+        <span class="copyhint" id="copyHint"></span>
+      </div>
 
       <div class="grid2">
         <article class="card rescard" id="cardLump">
@@ -446,6 +482,14 @@
       <b>가전·생활 실구매가 &amp; 유지비 계산기 →</b>
       <span>카드 청구할인·적립·배송비를 반영한 판매처별 실구매가와 1·3년 총소유비용</span>
     </a>
+    <a href="https://turtlepark88-lab.github.io/tax-calc/">
+      <b>연말정산 절세 계산기 →</b>
+      <span>연금계좌·고향사랑기부·월세·카드·전세자금대출 공제로 돌려받는 돈</span>
+    </a>
+    <a href="https://turtlepark88-lab.github.io/loan-calc/">
+      <b>전월세 전환·대출 갈아타기 계산기 →</b>
+      <span>반전세 월세와 전세대출 이자, 기금·은행 대환의 월 상환액과 손익분기 개월</span>
+    </a>
     <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">
       <b>최저가정보원 특가 비교 블로그 →</b>
       <span>쿠팡·오늘의집·네이버 판매처별 실제 결제가와 사기 전 확인할 조건</span>
@@ -466,6 +510,10 @@
       <summary>계산에 이자소득세를 넣어야 하나요?</summary>
       <div class="a"><p>파킹통장·CMA 이자는 이자소득세 15.4%(소득세 14% + 지방소득세 1.4%)가 원천징수됩니다. 세후 이자로 비교해야 실제 통장에 남는 돈이 맞습니다. 비과세·세금우대 상품이면 체크를 해제해 세전 기준으로 보세요.</p></div>
     </details>
+    <details>
+      <summary>일부는 일시불로 내고 나머지만 무이자 할부로 내도 되나요?</summary>
+      <div class="a"><p>됩니다. 일부 선납금 칸에 계약할 때 낼 금액을 넣으면 그 돈은 할부 원금에서 빠지고, 남은 잔액만 무이자 할부로 나뉩니다. 운용이자는 할부 잔액에만 붙으므로 선납금이 클수록 이자 이득은 줄고 매달 나가는 돈도 줄어듭니다. 월별 납입표 상단에 선납 회차와 잔액 기준 회차가 구분해 표시되고, 카드 청구할인·캐시백은 결제 총액 기준으로 일시불·할부 양쪽에 똑같이 반영됩니다.</p></div>
+    </details>
   </div>
 
   <div class="note-box">
@@ -480,6 +528,8 @@
     <nav>
       <a href="https://turtlepark88-lab.github.io/">허브</a>
       <a href="https://turtlepark88-lab.github.io/price-calc/">1호 계산기</a>
+      <a href="https://turtlepark88-lab.github.io/tax-calc/">3호 계산기</a>
+      <a href="https://turtlepark88-lab.github.io/loan-calc/">4호 계산기</a>
       <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">블로그</a>
       <a href="https://goldmoneytree-us.blogspot.com/p/blog-page.html" target="_blank" rel="noopener">개인정보처리방침</a>
     </nav>
@@ -525,32 +575,43 @@
     var annual = Math.max(0, num($('annualRate').value));
     var timing = $('payTiming').value;
     var taxOn = $('taxOn').checked;
+    var cb = Math.max(0, Math.min(50, num($('cashback').value)));
+    var D = Math.max(0, Math.min(P, num($('prepay').value)));
 
     var rMonth = annual / 100 / 12;
-    var monthly = P / N;
+    var cMul = 1 - cb / 100;
+    var B = Math.max(0, P - D);          // 할부 원금 = 상품가 − 일부 선납금
+    var monthly = N > 0 ? B / N : B;
 
-    // 이자 = 매월 (납입 전 잔액 × 월이율)의 합계, 월 단위 단리
+    // 이자 = 매월 (납입 전 잔액 × 월이율)의 합계, 월 단위 단리 (잔액 기준)
     var iPretax = (timing === 'begin')
-      ? P * rMonth * (N - 1) / 2
-      : P * rMonth * (N + 1) / 2;
+      ? B * rMonth * (N - 1) / 2
+      : B * rMonth * (N + 1) / 2;
     var tax = taxOn ? iPretax * TAX : 0;
     var iNet = iPretax - tax;
 
-    var lump = Math.max(0, P * (1 - d / 100) - extra);
-    var inst = Math.max(0, P - iNet);
+    var lumpBase = Math.max(0, P * (1 - d / 100) - extra);
+    var cbLump = lumpBase * cb / 100;
+    var lump = lumpBase - cbLump;
+    var cbInst = P * cb / 100;
+    var inst = Math.max(0, P - iNet - cbInst);
 
     return { P:P, d:d, extra:extra, N:N, annual:annual, timing:timing, taxOn:taxOn,
              rMonth:rMonth, monthly:monthly, iPretax:iPretax, tax:tax, iNet:iNet,
-             lump:lump, inst:inst };
+             lump:lump, lumpBase:lumpBase, inst:inst,
+             prepay:D, principal:B, cb:cb, cMul:cMul, cbLump:cbLump, cbInst:cbInst };
   }
 
   function renderMonthTable(m){
     var rows = [];
     var totalInt = 0;
+    if(m.prepay > 0){
+      rows.push('<tr><td>선납</td><td>' + won(m.prepay) + '원</td><td>—</td><td>—</td></tr>');
+    }
     for(var k = 1; k <= m.N; k++){
-      // 매월 말 납부: k번째 달 동안 잔액 = 상품가 − (k−1)×월납입액
-      // 매월 초 납부: k번째 달 동안 잔액 = 상품가 − k×월납입액
-      var bal = (m.timing === 'begin') ? m.P - m.monthly * k : m.P - m.monthly * (k - 1);
+      // 매월 말 납부: k번째 달 동안 잔액 = 할부 원금 − (k−1)×월납입액
+      // 매월 초 납부: k번째 달 동안 잔액 = 할부 원금 − k×월납입액
+      var bal = (m.timing === 'begin') ? m.principal - m.monthly * k : m.principal - m.monthly * (k - 1);
       if(bal < 0) bal = 0;
       var interest = bal * m.rMonth * (m.taxOn ? (1 - TAX) : 1);
       totalInt += interest;
@@ -558,9 +619,10 @@
                 '원</td><td class="pos">' + won(interest) + '원</td></tr>');
     }
     $('mBody').innerHTML = rows.join('');
-    $('mPay').textContent = won(m.monthly * m.N) + '원';
+    $('mPay').textContent = won(m.prepay + m.monthly * m.N) + '원';
     $('mInt').textContent = won(totalInt) + '원';
-    $('mCap').textContent = (m.timing === 'begin' ? '매월 초 납부' : '매월 말 납부') +
+    $('mCap').textContent = (m.prepay > 0 ? '선납 ' + won(m.prepay) + '원 + 잔액 ' + won(m.principal) + '원 ' + m.N + '개월 · ' : '') +
+      (m.timing === 'begin' ? '매월 초 납부' : '매월 말 납부') +
       ' · 월이율 ' + pct(m.rMonth * 100) + '% · ' + (m.taxOn ? '세후(15.4% 공제)' : '세전') + ' 기준';
   }
 
@@ -576,6 +638,13 @@
     flagL.hidden = true; flagI.hidden = true;
 
     var gapPct = m.P > 0 ? Math.abs(diff) / m.P * 100 : 0;
+    var splitNote = '';
+    if(m.prepay > 0 && m.P > 0){
+      splitNote = ' · 선납 ' + won(m.prepay) + '원 + 잔액 ' + won(m.principal) + '원 ' + m.N + '개월';
+    }
+    if(m.cb > 0 && m.P > 0){
+      splitNote += ' · 카드 청구할인 ' + pct(m.cb) + '% 반영';
+    }
 
     if(m.P <= 0){
       v.className = 'verdict tie';
@@ -584,19 +653,19 @@
     } else if(Math.abs(diff) < 1){
       v.className = 'verdict tie';
       v.innerHTML = '<span class="big">두 방법의 실질 부담이 거의 같습니다</span>' +
-        '<span class="note">일시불 ' + won(m.lump) + '원 · 할부 ' + won(m.inst) + '원 · 차액 ' + won(Math.abs(diff)) + '원</span>';
+        '<span class="note">일시불 ' + won(m.lump) + '원 · 할부 ' + won(m.inst) + '원 · 차액 ' + won(Math.abs(diff)) + '원' + splitNote + '</span>';
     } else if(diff > 0){
       v.className = 'verdict';
       v.innerHTML = '<span class="big">일시불이 <span class="amount">' + won(diff) + '원</span> 더 유리합니다</span>' +
         '<span class="note">일시불 실부담 ' + won(m.lump) + '원 · 무이자 할부 실질 ' + won(m.inst) +
-        '원 · 차액은 상품가의 ' + pct(gapPct) + '%</span>';
+        '원 · 차액은 상품가의 ' + pct(gapPct) + '%' + splitNote + '</span>';
       $('cardLump').classList.add('win');
       flagL.hidden = false;
     } else {
       v.className = 'verdict';
       v.innerHTML = '<span class="big">무이자 할부가 <span class="amount">' + won(-diff) + '원</span> 더 유리합니다</span>' +
         '<span class="note">일시불 실부담 ' + won(m.lump) + '원 · 무이자 할부 실질 ' + won(m.inst) +
-        '원 · 차액은 상품가의 ' + pct(gapPct) + '%</span>';
+        '원 · 차액은 상품가의 ' + pct(gapPct) + '%' + splitNote + '</span>';
       $('cardInst').classList.add('win');
       flagI.hidden = false;
     }
@@ -609,19 +678,23 @@
         (m.P * m.d / 100 ? '−' + won(m.P * m.d / 100) + '원' : '0원') + '</span></div>' +
       '<div><span class="k">− 추가 포인트·청구할인</span><span class="minus">' +
         (m.extra ? '−' + won(m.extra) + '원' : '0원') + '</span></div>' +
+      (m.cb > 0 ? '<div><span class="k">− 카드 청구할인·캐시백 (' + pct(m.cb) + '%)</span><span class="minus">−' + won(m.cbLump) + '원</span></div>' : '') +
       '<div class="total"><span class="k">실부담액</span><span>' + won(m.lump) + '원</span></div>';
 
     /* --- 할부 카드 --- */
     $('finalInst').innerHTML = won(m.inst) + '<small>원</small>';
     $('breakInst').innerHTML =
-      '<div><span class="k">총 납입액 (' + m.N + '개월 × ' + won(m.monthly) + '원)</span><span>' + won(m.P) + '원</span></div>' +
+      (m.prepay > 0
+        ? '<div><span class="k">선납 ' + won(m.prepay) + '원 + 할부 ' + won(m.principal) + '원 (' + m.N + '개월 × ' + won(m.monthly) + '원)</span><span>' + won(m.P) + '원</span></div>'
+        : '<div><span class="k">총 납입액 (' + m.N + '개월 × ' + won(m.monthly) + '원)</span><span>' + won(m.P) + '원</span></div>') +
       '<div><span class="k">+ 운용이자 (세전)</span><span class="plus">' + (m.iPretax ? '+' + won(m.iPretax) + '원' : '0원') + '</span></div>' +
       '<div><span class="k">− 이자소득세 15.4%' + (m.taxOn ? '' : ' (미반영)') + '</span><span class="minus">' +
         (m.tax ? '−' + won(m.tax) + '원' : '0원') + '</span></div>' +
+      (m.cb > 0 ? '<div><span class="k">− 카드 청구할인·캐시백 (' + pct(m.cb) + '%)</span><span class="minus">−' + won(m.cbInst) + '원</span></div>' : '') +
       '<div class="total"><span class="k">실질 비용</span><span>' + won(m.inst) + '원</span></div>';
 
     /* --- 손익분기 --- */
-    var beRaw = m.P > 0 ? (m.iNet - m.extra) / m.P * 100 : 0;
+    var beRaw = (m.P > 0 && m.cMul > 0) ? (m.iNet - m.extra * m.cMul) / (m.P * m.cMul) * 100 : 0;
     var be = Math.max(0, beRaw);
     $('beValue').textContent = pct(be) + '%';
 
@@ -650,12 +723,14 @@
     renderMonthTable(m);
 
     /* --- 계산 방식 --- */
-    $('method').innerHTML = '<b>계산 방식</b> — ① 일시불 실부담액 = 상품가 × (1 − 할인율/100) − 추가 할인. ' +
-      '② 무이자 할부 실질 비용 = 상품가 − 할부 기간 세후 운용이자 합계. 운용이자는 ' +
+    $('method').innerHTML = '<b>계산 방식</b> — ① 일시불 실부담액 = (상품가 × (1 − 할인율/100) − 추가 포인트·청구할인) × (1 − 카드 청구할인/100). ' +
+      '② 무이자 할부 실질 비용 = 상품가 − 할부 기간 세후 운용이자 − 카드 청구할인(상품가 × %). 운용이자는 ' +
       (m.timing === 'begin' ? '매월 초' : '매월 말') + ' 납부 기준으로 매월 납입 전 잔액 × 월이율(연이율 ÷ 12)을 더한 값(월 단위 단리)이며, ' +
       (m.taxOn ? '이자소득세 15.4%를 공제한 세후 금액' : '세전 금액') + '입니다. ' +
-      '잔액 합계는 ' + (m.timing === 'begin' ? '상품가 × (개월 − 1) ÷ 2' : '상품가 × (개월 + 1) ÷ 2') + '로 계산했습니다. ' +
-      '③ 손익분기 할인율 = (세후 운용이자 − 추가 할인) ÷ 상품가 × 100. 카드 포인트를 현금처럼 쓰지 못하거나, 할부 수수료가 붙는 조건이면 결과가 달라집니다.';
+      '잔액 합계는 할부 원금 × ' + (m.timing === 'begin' ? '(개월 − 1) ÷ 2' : '(개월 + 1) ÷ 2') + '로 계산했습니다. ' +
+      '③ 일부 선납금은 계약 시 납부액으로 보고 할부 원금(상품가 − 선납금)에서 제외했으며, 운용이자는 잔액에만 붙습니다. ' +
+      '④ 카드 청구할인·캐시백은 결제금액 기준 %로, 일시불은 할인 후 결제액, 할부는 총 결제액에 적용해 각각 뺐습니다. ' +
+      '⑤ 손익분기 할인율 = (세후 운용이자 − 추가 할인 × (1 − 청구할인율)) ÷ (상품가 × (1 − 청구할인율)) × 100. 카드 포인트를 현금처럼 쓰지 못하거나, 할부 수수료가 붙거나, 청구할인이 할부 결제에서 제외되는 조건이면 결과가 달라집니다.';
   }
 
   /* ---------- 재계산 예약 ---------- */
@@ -668,10 +743,11 @@
 
   /* ---------- 프리셋 ---------- */
   var PRESETS = {
-    appliance: { price:'1,500,000', months:'12', disc:'5', extra:'0' },
-    laptop:    { price:'2,000,000', months:'12', disc:'3', extra:'50,000' },
-    living:    { price:'500,000',   months:'6',  disc:'5', extra:'10,000' },
-    phone:     { price:'1,200,000', months:'24', disc:'2', extra:'0' }
+    appliance: { price:'1,500,000', months:'12', disc:'5', extra:'0',      prepay:'0',      cashback:'0' },
+    laptop:    { price:'2,000,000', months:'12', disc:'3', extra:'50,000', prepay:'0',      cashback:'0' },
+    living:    { price:'500,000',   months:'6',  disc:'5', extra:'10,000', prepay:'0',      cashback:'0' },
+    phone:     { price:'1,200,000', months:'24', disc:'2', extra:'0',      prepay:'0',      cashback:'0' },
+    mixed:     { price:'2,000,000', months:'12', disc:'3', extra:'0',      prepay:'500,000', cashback:'2' }
   };
   function clearChips(){
     document.querySelectorAll('.chip').forEach(function(c){ c.setAttribute('aria-pressed','false'); });
@@ -684,15 +760,80 @@
       $('months').value = p.months;
       $('discRate').value = p.disc;
       $('discExtra').value = p.extra;
+      $('prepay').value = p.prepay;
+      $('cashback').value = p.cashback;
       clearChips();
       chip.setAttribute('aria-pressed','true');
       render();
     });
   });
 
+  /* ---------- 결과 복사 ---------- */
+  function copyFallback(text, done){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.left = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }catch(e){
+      var h = $('copyHint');
+      if(h) h.textContent = '이 브라우저에서는 자동 복사가 막혔습니다. 값을 길게 눌러 복사하세요.';
+    }
+  }
+  function copyText(text, btn){
+    var label = btn.getAttribute('data-label') || btn.textContent;
+    btn.setAttribute('data-label', label);
+    var done = function(){
+      btn.textContent = '복사됨 ✓';
+      btn.classList.add('copied');
+      var h = $('copyHint');
+      if(h) h.textContent = '클립보드에 복사했습니다.';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function(){
+        btn.textContent = label;
+        btn.classList.remove('copied');
+        if(h) h.textContent = '';
+      }, 2000);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ copyFallback(text, done); });
+    } else {
+      copyFallback(text, done);
+    }
+  }
+  function resultText(){
+    var m = readInputs();
+    var diff = m.inst - m.lump;
+    var out = ['[일시불 vs 무이자 할부] 상품가 ' + won(m.P) + '원 · ' + m.N + '개월 무이자'];
+    if(m.prepay > 0) out.push('선납 ' + won(m.prepay) + '원 + 잔액 ' + won(m.principal) + '원 할부 (월 ' + won(m.monthly) + '원)');
+    if(m.cb > 0) out.push('카드 청구할인·캐시백 ' + pct(m.cb) + '% 반영');
+    out.push('일시불 실부담 ' + won(m.lump) + '원 · 무이자 할부 실질 ' + won(m.inst) + '원');
+    if(m.P <= 0){
+      out.push('상품 가격을 입력하면 비교가 됩니다.');
+    } else if(Math.abs(diff) < 1){
+      out.push('결과: 두 방법의 실질 부담이 거의 같습니다');
+    } else {
+      out.push('결과: ' + (diff > 0 ? '일시불' : '무이자 할부') + '이 ' + won(Math.abs(diff)) + '원 유리');
+    }
+    out.push('손익분기 일시불 할인율 ' + $('beValue').textContent);
+    out.push('출처: https://turtlepark88-lab.github.io/installment-calc/');
+    return out.join('\n');
+  }
+  $('copyResult').addEventListener('click', function(){ copyText(resultText(), this); });
+
   /* ---------- 초기화 ---------- */
   $('resetAll').addEventListener('click', function(){
     $('price').value = '1,500,000';
+    $('prepay').value = '0';
+    $('cashback').value = '0';
     $('discRate').value = '5';
     $('discExtra').value = '0';
     $('months').value = '12';
@@ -705,6 +846,8 @@
 
   /* ---------- 이벤트 연결 ---------- */
   bindWon($('price'));
+  bindWon($('prepay'));
+  bindDecimal($('cashback'));
   bindWon($('discExtra'));
   bindDecimal($('discRate'));
   bindDecimal($('annualRate'));
