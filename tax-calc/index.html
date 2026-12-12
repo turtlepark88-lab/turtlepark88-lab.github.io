@@ -170,6 +170,7 @@
 
   /* ---------- layout / cards ---------- */
   .grid2{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+  .grid2 > *{min-width:0}
   @media (max-width:760px){ .grid2{grid-template-columns:1fr} }
   .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
   .form{padding:16px}
@@ -1238,7 +1239,7 @@
 
     $('insMore').textContent = won(moreM * 12) + '원';
     $('insMoreSub').textContent = '월 ' + won(moreM) + '원 · 본인부담 ' + won(a.sum) + '→' + won(b.sum) + '원' +
-      (eiPlan > 0 ? ' (정부안 포함 시 +' + won((moreM + eiPlan) * 12) + '원)' : '');
+      (eiPlan > 0 ? ' (정부안 확정 시 연 +' + won((moreM + eiPlan) * 12) + '원)' : '');
 
     $('insBack').textContent = won(m.total) + '원';
     $('insBackSub').textContent = '세액공제 ' + won(m.creditSum) + ' + 카드 ' + won(m.cardSaving) + ' + 주택자금 ' + won(m.housingSaving);
