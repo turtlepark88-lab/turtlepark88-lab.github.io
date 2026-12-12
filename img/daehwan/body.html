@@ -1,0 +1,187 @@
+<div style="font-family:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.75;color:#1b2333;font-size:16px;word-break:keep-all">
+
+<p style="font-size:13px;color:#66707f;margin:0 0 14px">작성 기준일 2026년 12월 12일 · 돈되는노트 · 수치는 금융위원회 보도자료와 은행연합회 공시(2026년 기준연도)로 확인</p>
+
+<div style="background:#f4f8f6;border:1px solid #cfe3da;border-left:5px solid #0f7a6c;border-radius:10px;padding:16px 18px;margin:0 0 22px">
+  <p style="margin:0 0 8px;font-weight:800;color:#0f7a6c;font-size:15px">결론부터 3줄</p>
+  <p style="margin:0 0 6px">1. 2026년 공시 기준 중도상환수수료율은 주택담보대출 0.55~0.95%, 신용대출 0~0.20%입니다. 2025년 개편 전(1.4%대)과 비교해 갈아타기 비용 자체가 3분의 1 이하로 줄었습니다.</p>
+  <p style="margin:0 0 6px">2. 3억 원을 24개월 쓰다가 5.00%에서 3.45%로 갈아타면 비용은 82만 5,000원, 월 이자 절감은 24만 7,686원입니다. <strong>4개월이면 본전</strong>입니다.</p>
+  <p style="margin:0">3. 반대로 금리차가 0.3%p도 안 되면 본전까지 17개월 이상 걸립니다. <strong>4개월이라는 기준선은 금리차 1.2%p 이상일 때만 성립</strong>합니다.</p>
+</div>
+
+<p style="margin:0 0 18px">2027년에 대출을 갈아탈 계획이라면 먼저 확인할 숫자는 금리가 아니라 <strong>내 약정서의 중도상환수수료율</strong>입니다. 같은 3억 원, 같은 시점에 갚아도 계약을 언제 맺었느냐에 따라 수수료가 0원에서 280만 원까지 벌어집니다. 이 글은 2027년 요율이 공시되기 전에 지금 계산할 수 있는 기준과, 4개월 손익분기를 손으로 검산하는 방법을 정리한 것입니다.</p>
+
+<h3 style="font-size:15px;color:#66707f;margin:0 0 6px;font-weight:700">이 글에서 알 수 있는 것</h3>
+<ul style="margin:0 0 24px;padding-left:20px">
+  <li>2026년 은행별 중도상환수수료율 공시값과 계산식</li>
+  <li>3억 원·240개월 기준 4개월 손익분기 계산 과정(중간 계산 전부)</li>
+  <li>인지세 0원/7만 원/15만 원이 갈리는 경계값 5가지</li>
+  <li>2027년에 달라지는 것 3가지와, 갈아타면 안 되는 조건</li>
+</ul>
+
+<h2 style="font-size:21px;margin:34px 0 10px;letter-spacing:-.5px">2026년 공시 요율: 주담대 0.55~0.95%, 신용대출 0~0.20%</h2>
+<p style="margin:0 0 10px">중도상환수수료는 원칙적으로 부과가 금지되고, <strong>대출일부터 3년 이내에 상환할 때만</strong> 예외적으로 부과할 수 있습니다(금융소비자보호법 제20조제1항제4호나목). 2024년 7월 감독규정 개정으로 금융회사는 <strong>①자금운용 차질에 따른 기회비용 ②인지세·감정평가수수료·모집수수료 같은 행정·모집비용</strong>, 이 두 가지 실비용 범위 안에서만 받을 수 있게 됐고 2025년 1월 13일부터 적용됐습니다. 요율은 해마다 다시 산정해 협회에 공시합니다.</p>
+<p style="margin:0 0 12px">아래는 은행연합회 소비자포털의 <strong>2026년 기준연도 공시</strong> 가운데 가계대출 값입니다(부동산·동산 담보 / 신용).</p>
+
+<table style="border-collapse:collapse;width:100%;font-size:14px;margin:0 0 8px">
+  <thead>
+    <tr style="background:#eef2f7">
+      <th style="border:1px solid #d3dae4;padding:8px 6px;text-align:left">은행</th>
+      <th style="border:1px solid #d3dae4;padding:8px 6px">주담대 고정</th>
+      <th style="border:1px solid #d3dae4;padding:8px 6px">주담대 변동</th>
+      <th style="border:1px solid #d3dae4;padding:8px 6px">신용 고정</th>
+      <th style="border:1px solid #d3dae4;padding:8px 6px">신용 변동</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px">KB국민</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.75%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center;font-weight:700">0.55%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.18%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.11%</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px">신한</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.59%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.69%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.17%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.13%</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px">우리</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.71%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center;color:#b03a2e">0.95%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.03%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.03%</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px">하나</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.65%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.78%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.20%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.05%</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px">NH농협</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.63%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center;color:#b03a2e">0.93%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.01%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.01%</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px">IBK기업</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.74%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.61%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.02%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.02%</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px">Sh수협</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.62%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.62%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.13%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.13%</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px">한국산업</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.04%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.04%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px">카카오뱅크</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center;font-weight:700;color:#0f7a6c">0.00%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center;font-weight:700;color:#0f7a6c">0.00%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px">케이뱅크</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.58%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px">토스뱅크</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.55%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.47%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td></tr>
+  </tbody>
+</table>
+<p style="font-size:12.5px;color:#66707f;margin:0 0 22px">출처: 전국은행연합회 소비자포털 「대출관련 중도상환수수료율」 2026년 기준연도 공시(2026-12-12 조회). NH농협은 2026.1.13부터, 우리는 2026.1.1부터, 케이뱅크는 2026.1.21부터, 토스뱅크는 2026.10.27부터 적용된 값입니다. 개별 상품·약정에 따라 다르므로 내 약정서가 우선합니다.</p>
+
+<p style="margin:0 0 10px"><strong>계산식은 은행연합회가 공시한 그대로</strong>입니다.</p>
+<p style="margin:0 0 10px;padding:12px 14px;background:#f7f9fc;border:1px dashed #c8d2e0;border-radius:8px;font-size:15px">중도상환수수료 = 중도상환금액 × 수수료율 × (대출잔여일수 ÷ 대출기간)</p>
+<p style="margin:0 0 22px">여기서 대출기간은 최초 실행일부터 만기일까지지만, <strong>수수료 부과기간(3년)보다 길면 3년을 대출기간으로 봅니다.</strong> 만기 30년 주담대도 분모는 1,095일이라는 뜻입니다. 그래서 갚는 시점이 3년에 가까울수록 수수료가 줄고, 36개월이 지나면 0원이 됩니다.</p>
+
+<h2 style="font-size:21px;margin:34px 0 10px;letter-spacing:-.5px">3억 원으로 직접 계산: 수수료 70만 원 + 인지세 7만 5,000원</h2>
+<p style="margin:0 0 12px">쇼츠에서 다룬 사례를 그대로 펼쳐 보겠습니다. <strong>잔액 3억 원, 만기 240개월, 기존 금리 5.00%, 신규 3.45%, 실행 후 24개월 경과, 약정 수수료율 0.70%</strong>입니다.</p>
+
+<table style="border-collapse:collapse;width:100%;font-size:14px;margin:0 0 8px">
+  <thead><tr style="background:#eef2f7"><th style="border:1px solid #d3dae4;padding:8px 6px;text-align:left">항목</th><th style="border:1px solid #d3dae4;padding:8px 6px">계산</th><th style="border:1px solid #d3dae4;padding:8px 6px">금액</th></tr></thead>
+  <tbody>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px">중도상환수수료</td><td style="border:1px solid #d3dae4;padding:7px 6px">3억 × 0.70% × (12 ÷ 36)</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">700,000원</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px">인지세(차주 50%)</td><td style="border:1px solid #d3dae4;padding:7px 6px">3억 구간 15만 원의 절반</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">75,000원</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px">근저당 말소(법무사 포함)</td><td style="border:1px solid #d3dae4;padding:7px 6px">실무 4만~6만 원</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">50,000원</td></tr>
+    <tr style="background:#eef7f3;font-weight:800"><td style="border:1px solid #d3dae4;padding:8px 6px">갈아타기 총비용</td><td style="border:1px solid #d3dae4;padding:8px 6px">—</td><td style="border:1px solid #d3dae4;padding:8px 6px;text-align:right">825,000원</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px">월 상환액(기존 5.00%)</td><td style="border:1px solid #d3dae4;padding:7px 6px">원리금균등 240개월</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">1,979,867원</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px">월 상환액(신규 3.45%)</td><td style="border:1px solid #d3dae4;padding:7px 6px">원리금균등 240개월</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">1,732,181원</td></tr>
+    <tr style="background:#eef7f3;font-weight:800"><td style="border:1px solid #d3dae4;padding:8px 6px">매달 줄어드는 돈</td><td style="border:1px solid #d3dae4;padding:8px 6px">1,979,867 − 1,732,181</td><td style="border:1px solid #d3dae4;padding:8px 6px;text-align:right">247,686원</td></tr>
+  </tbody>
+</table>
+<p style="font-size:12.5px;color:#66707f;margin:0 0 20px">원리금균등 월 상환액 = P × r ÷ (1 − (1+r)^−n), r = 연금리 ÷ 12. 20년 총이자는 1억 7,516만 8,132원에서 1억 1,572만 3,477원으로 5,944만 4,656원 줄어듭니다.</p>
+
+<p style="margin:0 0 12px">여기서 <strong>82만 5,000원 ÷ 24만 7,686원 = 3.33개월</strong>. 누적으로 처음 비용을 넘어서는 달이 4개월째입니다. 이게 이 글 제목의 4개월입니다. 쇼츠에서 70만 원과 7만 5,000원만 더한 3.13개월로 계산한 것과 결론은 같습니다.</p>
+
+<p style="margin:0 0 8px"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigDb9ON7hzItIUscX64jY4R3elyeE3CiA82MER7d_YRJNO3uC-7EfHy88o2tes427VDqC6Eg58rTv_OGClKAtgp6jn0NLzxNivmkVfYy6bM9y1qMV8aMuFC7cRgKKx2LOEACH_sXLm1foH0MhRyb0K9KlKB2A9aSc8HdBl_y2rPDKkRksDd62MUb5VA63B/s1600/chart1-fee-by-month.png" alt="3억원 중도상환수수료를 경과 개월별로 비교한 선그래프" style="max-width:100%;height:auto;border-radius:8px" /></p>
+<p style="font-size:12.5px;color:#66707f;margin:0 0 20px">남은 개월이 36개월에서 0으로 줄 때 수수료도 정비례로 줄어듭니다. 12개월 시점에 0.55% 요율이면 3억 × 0.55% × (24÷36) = 110만 원입니다.</p>
+
+<p style="margin:0 0 22px"><strong>같은 3억, 같은 시점에 갚아도 계약 시점에 따라 이렇게 갈립니다.</strong> 24개월 경과(잔여 12개월) 기준입니다.</p>
+<table style="border-collapse:collapse;width:100%;font-size:14px;margin:0 0 8px">
+  <thead><tr style="background:#eef2f7"><th style="border:1px solid #d3dae4;padding:8px 6px;text-align:left">내 약정 수수료율</th><th style="border:1px solid #d3dae4;padding:8px 6px">어디서 나온 값인가</th><th style="border:1px solid #d3dae4;padding:8px 6px">3억 기준 수수료</th></tr></thead>
+  <tbody>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.00%</td><td style="border:1px solid #d3dae4;padding:7px 6px">카카오뱅크·케이뱅크(고정) 2026 공시</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">0원</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.55%</td><td style="border:1px solid #d3dae4;padding:7px 6px">KB국민 주담대 변동 2026 공시</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">550,000원</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.70%</td><td style="border:1px solid #d3dae4;padding:7px 6px">이 글 기준 사례</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">700,000원</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.93%</td><td style="border:1px solid #d3dae4;padding:7px 6px">NH농협 주담대 변동 2026 공시</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">930,000원</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">1.40%</td><td style="border:1px solid #d3dae4;padding:7px 6px">2025.1.12 이전 체결된 대출(개편 전 요율)</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">1,400,000원</td></tr>
+  </tbody>
+</table>
+<p style="font-size:12.5px;color:#66707f;margin:0 0 24px">1.40%는 KB국민은행이 안내하는 2025.1.12 이전 체결분 부동산담보 고정금리 요율입니다. 개편은 <strong>소급 적용되지 않아서</strong>, 그 전에 받은 대출은 갈아탈 때 옛 요율을 그대로 냅니다.</p>
+
+<h2 style="font-size:21px;margin:34px 0 10px;letter-spacing:-.5px">4개월 계산법: 세 단계면 끝납니다</h2>
+<ol style="margin:0 0 14px;padding-left:22px">
+  <li style="margin-bottom:6px"><strong>1단계 — 내 수수료율을 약정서에서 찾습니다.</strong> 은행 앱의 대출 상세가 아니라 <em>약정서</em>에 적힌 요율입니다. 요율은 신규·대환 약정 시점에 고정되고 이후 금리나 담보가 바뀌어도 유지됩니다.</li>
+  <li style="margin-bottom:6px"><strong>2단계 — 비용을 전부 더합니다.</strong> 수수료 + 인지세(차주 몫) + 근저당 말소 + 해당되면 국민주택채권 매입 손실까지. 이 글 사례는 82만 5,000원입니다.</li>
+  <li><strong>3단계 — 비용 ÷ 월 절감액.</strong> 원리금균등이면 월 상환액 차이, 원금균등이면 첫 달 절감액으로 나누고 누적 기준으로 다시 확인합니다. 올림한 값이 손익분기 개월입니다.</li>
+</ol>
+
+<p style="margin:0 0 8px"><img src="https://turtlepark88-lab.github.io/img/daehwan/chart2-breakeven.png" alt="금리 인하 폭별 손익분기 개월 막대그래프" style="max-width:100%;height:auto;border-radius:8px" /></p>
+<p style="font-size:12.5px;color:#66707f;margin:0 0 18px">3억 원·240개월·24개월 경과·요율 0.70% 기준. 금리차가 커질수록 본전 시점이 급격히 앞당겨지고, 1.2%p 아래로 내려가면 5개월을 넘어섭니다.</p>
+
+<table style="border-collapse:collapse;width:100%;font-size:14px;margin:0 0 8px">
+  <thead><tr style="background:#eef2f7"><th style="border:1px solid #d3dae4;padding:8px 6px">금리차</th><th style="border:1px solid #d3dae4;padding:8px 6px">월 절감액</th><th style="border:1px solid #d3dae4;padding:8px 6px">손익분기</th><th style="border:1px solid #d3dae4;padding:8px 6px">20년 순이득</th></tr></thead>
+  <tbody>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.20%p</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">32,995원</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center;color:#b03a2e;font-weight:700">26개월</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">709만 원</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">0.50%p</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">81,919원</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">11개월</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">1,884만 원</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">1.00%p</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">161,926원</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:center">6개월</td><td style="border:1px solid #d3dae4;padding:7px 6px;text-align:right">3,804만 원</td></tr>
+    <tr style="background:#eef7f3;font-weight:800"><td style="border:1px solid #d3dae4;padding:8px 6px;text-align:center">1.55%p</td><td style="border:1px solid #d3dae4;padding:8px 6px;text-align:right">247,686원</td><td style="border:1px solid #d3dae4;padding:8px 6px;text-align:center">4개월</td><td style="border:1px solid #d3dae4;padding:8px 6px;text-align:right">5,861만 9,656원</td></tr>
+  </tbody>
+</table>
+<p style="font-size:12.5px;color:#66707f;margin:0 0 24px">20년 순이득 = 240개월 누적 절감액 − 갈아타기 총비용 82만 5,000원.</p>
+
+<h2 style="font-size:21px;margin:34px 0 10px;letter-spacing:-.5px">경계값 5가지: 여기서 계산이 뒤집힙니다</h2>
+<table style="border-collapse:collapse;width:100%;font-size:14px;margin:0 0 8px">
+  <thead><tr style="background:#eef2f7"><th style="border:1px solid #d3dae4;padding:8px 6px;text-align:left">갈리는 지점</th><th style="border:1px solid #d3dae4;padding:8px 6px;text-align:left">결과</th></tr></thead>
+  <tbody>
+    <tr><td style="border:1px solid #d3dae4;padding:8px 6px">대출금 5,000만 원 이하</td><td style="border:1px solid #d3dae4;padding:8px 6px">인지세 <strong>0원</strong>(인지세법 제6조제8호). 5,000만 원을 1원이라도 넘기면 7만 원 구간</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:8px 6px">정확히 1억 원 / 1억 1원</td><td style="border:1px solid #d3dae4;padding:8px 6px">1억 원은 7만 원(차주 3만 5,000원), 1억 1원은 15만 원(차주 7만 5,000원). <strong>6만 5,000원 차이</strong></td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:8px 6px">실행일부터 36개월 경과</td><td style="border:1px solid #d3dae4;padding:8px 6px">수수료 <strong>0원</strong>(금소법 제20조제1항제4호나목). 다만 갈아타는 순간 <strong>새 계약·새 3년</strong>이 시작됩니다</td></tr>
+    <tr style="background:#fafbfd"><td style="border:1px solid #d3dae4;padding:8px 6px">실행 직후 vs 1개월 뒤</td><td style="border:1px solid #d3dae4;padding:8px 6px">0.55% 요율에서 165만 원 vs 160만 4,167원. <strong>한 달만 늦춰도 4만 5,833원</strong> 줄어듭니다</td></tr>
+    <tr><td style="border:1px solid #d3dae4;padding:8px 6px">금리차 0.3%p 미만</td><td style="border:1px solid #d3dae4;padding:8px 6px">손익분기 17개월 이상. 3년 안에 또 갈아탈 가능성이 있다면 <strong>이득이 사라집니다</strong></td></tr>
+  </tbody>
+</table>
+<p style="font-size:12.5px;color:#66707f;margin:0 0 24px">인지세는 대출거래약정서 표준약관이 차주와 은행이 각 50%씩 부담하도록 정하고 있습니다. 구간 세액은 인지세법 제3조제1항(5,000만 원 초과~1억 원 이하 7만 원, 1억 원 초과~10억 원 이하 15만 원, 10억 원 초과 35만 원)입니다.</p>
+
+<h2 style="font-size:21px;margin:34px 0 10px;letter-spacing:-.5px">2027년에 달라지는 것 3가지</h2>
+<p style="margin:0 0 10px"><strong>① 2027년 요율은 2027년 1월에 공시됩니다.</strong> 금융회사는 중도상환 시 발생하는 실비용을 매년 다시 산정해 협회에 공시합니다. 2026년 12월 12일 현재 은행연합회 공시의 기준연도는 2024·2025·2026년뿐이고, 2027년 값은 아직 없습니다. 2027년 초에 계약할 예정이라면 공시가 뜬 뒤 요율을 확인하는 편이 정확합니다. 지금 받은 대출의 요율은 나중에 공시가 바뀌어도 그대로 유지됩니다.</p>
+<p style="margin:0 0 10px"><strong>② 상호금융권도 같은 잣대가 됩니다.</strong> 농협·수협·산림조합은 금융소비자보호법 적용 대상이 아니어서 2025년 개편에서 빠져 있었는데, 2025년 10월 22일 「상호금융업 감독규정」 개정으로 <strong>2026년 1월 1일 취급분부터</strong> 실비용 기준이 적용됐습니다. 담보대출은 1.1~2.0%에서 0.6~0.9%로, 신용대출은 0.9~1.7%에서 0.1~0.5%로 내려간 것으로 보도됐습니다. 2026년 이전에 받은 상호금융 대출은 여전히 옛 약정 요율입니다.</p>
+<p style="margin:0 0 24px"><strong>③ 한도 심사는 오히려 빡빡해질 수 있습니다.</strong> 대환은 법적으로 새 대출이라 DSR 심사를 처음부터 다시 받습니다. 3단계 스트레스 DSR(2025.7.1 시행)에서 수도권·규제지역 주담대는 스트레스 금리 3.0% 이상이 붙고, <strong>수도권·규제지역 밖 주담대에 50%만 적용하는 완화는 2026년 12월 31일까지</strong>입니다(금융위원회 공고 제2026-362호). 연장 여부가 발표되지 않으면 2027년 1월부터는 지방 주담대도 스트레스 금리가 그대로 붙어 한도가 줄어들 수 있습니다.</p>
+
+<h2 style="font-size:21px;margin:34px 0 10px;letter-spacing:-.5px">갈아타기 전에 확인할 '사고 나서 걸릴 부분'</h2>
+<table style="border-collapse:collapse;width:100%;font-size:14px;margin:0 0 8px">
+  <thead><tr style="background:#fdf3f1"><th style="border:1px solid #e5c9c3;padding:8px 6px;text-align:left">위험</th><th style="border:1px solid #e5c9c3;padding:8px 6px;text-align:left">실제로 생기는 일</th></tr></thead>
+  <tbody>
+    <tr><td style="border:1px solid #e5c9c3;padding:8px 6px">한도가 모자라 대환이 성립하지 않음</td><td style="border:1px solid #e5c9c3;padding:8px 6px">기존 3억인데 신규 한도가 2억 7,000만 원이면 3,000만 원을 자기자금으로 갚아야 합니다. 금리가 낮아도 이 돈이 없으면 실행 불가</td></tr>
+    <tr style="background:#fdf8f7"><td style="border:1px solid #e5c9c3;padding:8px 6px">3년 부과기간이 다시 시작</td><td style="border:1px solid #e5c9c3;padding:8px 6px">수수료 0원이던 대출을 갈아타면 새 계약에 새 3년이 붙습니다. 1년 뒤 또 갈아탈 계획이면 그때 수수료가 새로 발생</td></tr>
+    <tr><td style="border:1px solid #e5c9c3;padding:8px 6px">국민주택채권 매입 손실</td><td style="border:1px solid #e5c9c3;padding:8px 6px">새 근저당을 설정하면 저당권 설정자가 채권을 매입해야 합니다(주택도시기금법 시행규칙 제7조제2항). 즉시 매도하면 할인율만큼 손실</td></tr>
+    <tr style="background:#fdf8f7"><td style="border:1px solid #e5c9c3;padding:8px 6px">변동금리로 옮기고 금리 상승</td><td style="border:1px solid #e5c9c3;padding:8px 6px">6개월마다 기준금리가 바뀝니다. 1.55%p 차이를 만들려고 변동금리로 갔다가 1년 뒤 1%p 오르면 절감액이 사라집니다</td></tr>
+    <tr><td style="border:1px solid #e5c9c3;padding:8px 6px">중도상환수수료를 흥정 대상으로 착각</td><td style="border:1px solid #e5c9c3;padding:8px 6px">2025년 개편 이후 실비용 밖 항목을 더하면 불공정영업행위입니다. 다만 요율 자체는 회사별 공시값이라 은행이 임의로 깎아 주는 구조가 아닙니다</td></tr>
+  </tbody>
+</table>
+<p style="font-size:12.5px;color:#66707f;margin:0 0 24px">대환은 신규 대출이라 기존 대출의 우대금리·거래실적 조건이 사라질 수 있습니다. 실제 금리는 신규 심사 결과로 정해지므로, 갈아타기 전에 <strong>신규 금리 승인서</strong>를 먼저 받아 두는 편이 안전합니다.</p>
+
+<h2 style="font-size:21px;margin:34px 0 10px;letter-spacing:-.5px">이런 분은 갈아타고, 이런 분은 두는 게 낫습니다</h2>
+<p style="margin:0 0 8px"><strong>갈아타는 게 유리한 경우</strong></p>
+<ul style="margin:0 0 12px;padding-left:20px">
+  <li>금리차 1.2%p 이상이고, 앞으로 2년 이상 그 대출을 유지할 계획</li>
+  <li>대출 실행 3년이 지나 수수료가 0원이거나, 0.55% 이하 저요율 구간</li>
+  <li>신규 한도가 기존 잔액 이상으로 나와 자기자금을 더 넣지 않아도 되는 경우</li>
+</ul>
+<p style="margin:0 0 8px"><strong>그대로 두는 게 나은 경우</strong></p>
+<ul style="margin:0 0 22px;padding-left:20px">
+  <li>금리차 0.3%p 미만 — 본전 17개월 이상, 그 사이 또 갈아탈 가능성이 큼</li>
+  <li>3년 부과기간이 6개월도 안 남았고 요율이 1%대 — 조금 기다리면 0원</li>
+  <li>1~2년 안에 집을 팔 계획 — 근저당 말소·설정 비용과 채권 매입 손실이 이득을 잡아먹음</li>
+</ul>
+
+<p style="margin:0 0 18px;padding:14px 16px;background:#f4f8f6;border-radius:10px">내 숫자로 바로 확인하고 싶다면 <a href="https://turtlepark88-lab.github.io/loan-calc/" style="color:#0f7a6c;font-weight:700">전월세 전환·대출 갈아타기 계산기</a>에서 잔액·기존 금리·신규 금리·경과 개월·수수료율을 넣어 보세요. 상환방식 3가지, 중도상환수수료, 인지세, 손익분기 개월이 한 화면에 나옵니다. 1분 30초 요약은 <a href="https://youtube.com/shorts/MZZ5N7LM62M" style="color:#0f7a6c;font-weight:700">쇼츠 '3억 대출 갈아타기, 4개월은 손해입니다'</a>로 보실 수 있습니다.</p>
+
+<h2 style="font-size:21px;margin:34px 0 10px;letter-spacing:-.5px">자주 묻는 질문 3가지</h2>
+<p style="margin:0 0 6px"><strong>Q. 대출 받은 지 3년이 지났는데 수수료를 요구받았습니다.</strong><br />금소법 제20조제1항제4호나목상 3년이 지나면 부과 근거가 없습니다. 약정서상 부과기간이 3년보다 짧게 정해졌다면 그 기간이 지나도 0원입니다. 상환 전에 은행 앱이나 창구에서 조회한 금액과 약정서를 함께 확인하세요.</p>
+<p style="margin:0 0 6px"><strong>Q. 같은 은행인데 왜 작년보다 요율이 올랐나요?</strong><br />요율은 실비용을 매년 재산정해 공시합니다. 2025년 금리 인하기에 조기상환이 몰리면서 은행의 이자 기회비용이 커졌고, 2026년 공시에서 KB국민 고정형은 0.58%에서 0.75%, 우리 변동형은 0.73%에서 0.95%로 올랐습니다. 반대로 카카오뱅크·케이뱅크(고정)는 0%를 유지합니다.</p>
+<p style="margin:0 0 20px"><strong>Q. 2027년에 요율이 오르면 지금 갈아타는 게 유리한가요?</strong><br />내 대출의 요율은 약정 시점 값으로 고정되므로, 지금 갈아타면 지금 공시된 요율이 3년간 적용됩니다. 다만 요율 인상 폭은 0.1~0.3%p 수준이고, 금리차·한도·부대비용이 손익을 더 크게 흔듭니다. 요율만 보고 일정을 앞당기지는 마세요.</p>
+
+<p style="font-size:12.5px;color:#66707f;margin:0 0 18px;border-top:1px solid #e3e8ef;padding-top:14px">
+※ 이 글의 금액은 위에 적은 가정(잔액·금리·개월·요율)으로 계산한 예시이며, 실제 수수료는 약정서와 상환 시점 조회값이 기준입니다. 요율·인지세·부대비용은 시점과 상품에 따라 달라지므로 계약 전 은행 공시와 약정서를 확인하세요.
+</p>
+
+<p style="font-size:13.5px;margin:0 0 6px;font-weight:800">원문·출처</p>
+<ul style="font-size:12.8px;color:#44506a;margin:0 0 0;padding-left:20px">
+  <li>금융위원회 보도자료 「1월 13일(월) 신규 대출부터 중도상환수수료율이 인하됩니다」(2025.1.9) — <a href="https://www.fsc.go.kr/no010101/83833" style="color:#1f6feb">fsc.go.kr/no010101/83833</a></li>
+  <li>금융위원회 주요정책문답 「신규 대출부터 중도상환수수료율 인하 관련 Q&amp;A」(2025.1.9) — <a href="https://fsc.go.kr/po020201/83840" style="color:#1f6feb">fsc.go.kr/po020201/83840</a></li>
+  <li>금융위원회 「내년부터 상호금융권도 중도상환수수료가 인하됩니다」(2025.10.22) — <a href="https://www.fsc.go.kr/po010106/85455" style="color:#1f6feb">fsc.go.kr/po010106/85455</a></li>
+  <li>금융위원회 「2026년 새해부터 달라지는 금융제도」(2025.12.30) — <a href="https://www.fsc.go.kr/no010101/85970" style="color:#1f6feb">fsc.go.kr/no010101/85970</a></li>
+  <li>전국은행연합회 소비자포털 「대출관련 중도상환수수료율」 2026년 공시 — <a href="https://portal.kfb.or.kr/compare/commission_loan_search.php" style="color:#1f6feb">portal.kfb.or.kr/compare/commission_loan_search.php</a></li>
+  <li>금융소비자 보호에 관한 법률 제20조 — <a href="https://www.law.go.kr/법령/금융소비자보호에관한법률/제20조" style="color:#1f6feb">law.go.kr</a> / 같은 법 감독규정 제14조 — <a href="https://www.law.go.kr/법령/금융소비자보호에관한감독규정/제14조" style="color:#1f6feb">law.go.kr</a></li>
+  <li>인지세법 제3조·제6조 — <a href="https://www.law.go.kr/법령/인지세법/제6조" style="color:#1f6feb">law.go.kr</a> / 주택도시기금법 시행규칙 제7조 — <a href="https://www.law.go.kr/법령/주택도시기금법시행규칙/제7조" style="color:#1f6feb">law.go.kr</a></li>
+  <li>금융위원회 3단계 스트레스 DSR 행정지도 변경시행(공고 제2026-362호, 유효기간 '26.7.1~'26.12.31)</li>
+</ul>
+
+<p style="font-size:13.5px;margin:22px 0 6px;font-weight:800">같이 보면 좋은 글</p>
+<ul style="font-size:13.5px;margin:0;padding-left:20px">
+  <li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-tax-saving-3.html" style="color:#1f6feb">2027년 연말정산, 31일 전 148만원 환급 3가지</a></li>
+  <li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-salary-take-home.html" style="color:#1f6feb">2027 연봉별 실수령액, 월급에서 빠지는 돈</a></li>
+  <li><a href="https://goldmoneytree-us.blogspot.com/2026/12/silson-5sedae-jeonhwan-dosu-4hoe.html" style="color:#1f6feb">5세대 실손보험, 도수치료 1년 4회 넘으면 손해</a></li>
+</ul>
+
+</div>
