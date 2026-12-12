@@ -280,6 +280,13 @@
   table.ins-table td.same{color:#8a97a8}
   table.ins-table .badge2{display:inline-block; font-size:10px; font-weight:800; color:#7a8798; background:#f1f4f9; border-radius:999px; padding:1px 6px; margin-left:4px}
   table.ins-table td .sub{display:block; font-size:10.5px; color:#8a97a8; font-weight:500; white-space:normal}
+  table.ins-table .rate-sub{display:none; font-size:10.5px; color:#8a97a8; font-weight:500; white-space:normal}
+  @media (max-width:700px){
+    table.ins-table{font-size:11.5px}
+    table.ins-table th, table.ins-table td{padding:7px 6px}
+    table.ins-table .col-rate{display:none}
+    table.ins-table .rate-sub{display:block}
+  }
   tfoot.ins-foot td{font-weight:800; background:#f9fbfe}
   p.ins-note{margin:11px 0 0; font-size:11.5px; color:#7a8798; line-height:1.75; word-break:keep-all}
   p.ins-note b{color:var(--ink-soft)}
@@ -539,11 +546,11 @@
     <div class="table-wrap" style="margin:0">
       <table class="mtable ins-table">
         <thead>
-          <tr><th scope="col">보험</th><th scope="col">2026년 요율</th><th scope="col">2027년 요율</th><th scope="col">2026 월</th><th scope="col">2027 월</th><th scope="col">월 차액</th></tr>
+          <tr><th scope="col">보험</th><th scope="col" class="col-rate">2026년 요율</th><th scope="col" class="col-rate">2027년 요율</th><th scope="col">2026 월</th><th scope="col">2027 월</th><th scope="col">월 차액</th></tr>
         </thead>
         <tbody id="insBody"></tbody>
         <tfoot class="ins-foot">
-          <tr><td>합계</td><td colspan="2" style="text-align:right" id="insFootState"></td><td id="insSum26">0원</td><td id="insSum27">0원</td><td id="insSumDiff">0원</td></tr>
+          <tr><td>합계</td><td colspan="2" class="col-rate" style="text-align:right" id="insFootState"></td><td id="insSum26">0원</td><td id="insSum27">0원</td><td id="insSumDiff">0원</td></tr>
         </tfoot>
       </table>
     </div>
@@ -1220,16 +1227,16 @@
     }
 
     var rows = [];
-    rows.push('<tr><td>국민연금<span class="badge2">법령 확정</span><span class="sub">기준소득월액 ' + won(a.npBase) + '원</span></td>' +
-      '<td>4.75%</td><td>5.00%</td><td class="num">' + won(a.np) + '</td><td class="num">' + won(b.np) + '</td>' + cell(npUpM, true) + '</tr>');
-    rows.push('<tr><td>건강보험<span class="badge2">동결</span></td><td>3.595%</td><td>3.595%</td>' +
+    rows.push('<tr><td>국민연금<span class="badge2">법령 확정</span><span class="sub">기준소득월액 ' + won(a.npBase) + '원</span><span class="rate-sub">4.75% → 5.00%</span></td>' +
+      '<td class="col-rate">4.75%</td><td class="col-rate">5.00%</td><td class="num">' + won(a.np) + '</td><td class="num">' + won(b.np) + '</td>' + cell(npUpM, true) + '</tr>');
+    rows.push('<tr><td>건강보험<span class="badge2">동결</span><span class="rate-sub">3.595% → 3.595%</span></td><td class="col-rate">3.595%</td><td class="col-rate">3.595%</td>' +
       '<td class="num">' + won(a.hi) + '</td><td class="num">' + won(b.hi) + '</td>' + cell(b.hi - a.hi, true) + '</tr>');
-    rows.push('<tr><td>장기요양<span class="badge2">인상 의결</span><span class="sub">건강보험료의 13.14%→13.90%</span></td>' +
-      '<td>13.14%</td><td>13.90%</td><td class="num">' + won(a.ltc) + '</td><td class="num">' + won(b.ltc) + '</td>' + cell(ltcUpM, true) + '</tr>');
-    rows.push('<tr><td>고용보험<span class="badge2">요율 동일 가정</span></td><td>0.9%</td><td>0.9%</td>' +
+    rows.push('<tr><td>장기요양<span class="badge2">인상 의결</span><span class="sub">건강보험료의 13.14%→13.90%</span><span class="rate-sub">건보료의 13.14% → 13.90%</span></td>' +
+      '<td class="col-rate">13.14%</td><td class="col-rate">13.90%</td><td class="num">' + won(a.ltc) + '</td><td class="num">' + won(b.ltc) + '</td>' + cell(ltcUpM, true) + '</tr>');
+    rows.push('<tr><td>고용보험<span class="badge2">요율 동일 가정</span><span class="rate-sub">0.9% → 0.9%</span></td><td class="col-rate">0.9%</td><td class="col-rate">0.9%</td>' +
       '<td class="num">' + won(a.ei) + '</td><td class="num">' + won(b.ei) + '</td>' + cell(b.ei - a.ei, true) + '</tr>');
     if(eiPlan > 0){
-      rows.push('<tr><td>고용보험 정부안<span class="badge2">미확정</span></td><td>0.9%</td><td>1.0%</td>' +
+      rows.push('<tr><td>고용보험 정부안<span class="badge2">미확정</span><span class="rate-sub">0.9% → 1.0%</span></td><td class="col-rate">0.9%</td><td class="col-rate">1.0%</td>' +
         '<td class="num">—</td><td class="num">' + won(a.ei + eiPlan) + '</td>' + cell(eiPlan, true) + '</tr>');
     }
     body.innerHTML = rows.join('');
