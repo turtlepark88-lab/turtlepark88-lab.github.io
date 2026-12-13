@@ -1,0 +1,236 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;white-space:nowrap;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-step{background:#f7f9fb;border-left:4px solid #22456b;border-radius:0 8px 8px 0;padding:12px 16px;margin:12px 0;font-size:15px;}
+.pc-step .no{font-weight:700;color:#16324f;display:block;margin:0 0 4px;}
+.pc-step p{margin:0 0 6px;}
+.pc-step p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check li{margin:0 0 8px;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 13일 작성 · 2027년 사용분(2028년 초 정산) 기준 · 작성 돈되는노트</p>
+<p>2026년 12월 2일 국회 본회의에서 대중교통 사용분의 40% 우대 소득공제를 없애는 조세특례제한법 개정안이 통과됐다. 찬성 167표, 반대 81표, 기권 10표. 버스와 지하철 요금에 붙던 40% 공제가 2027년 1월 1일 사용분부터 사라진다.</p>
+<p>여기까지만 보면 "교통비 공제가 없어진다"로 읽힌다. 정확히는 다르다. 교통비는 여전히 소득공제 대상이고, 40%라는 우대 배율만 빠져 신용카드 15%, 체크카드·현금영수증 30%라는 일반 배율로 계산된다. 실제로 없어지는 것은 <strong>공제율 25%포인트</strong>와 <strong>추가공제 한도 100만 원</strong>이다.</p>
+<p>이 글은 2026년 12월 13일까지 공개된 자료로 계산했다. 근거는 조세특례제한법 제126조의2 현행 조문, 국회 의안정보시스템 의안 2223419(2026년 12월 2일 원안가결, 12월 11일 정부 이송), 재정경제부 2026년 세제개편안(2026년 8월 3일), 소득세법 제55조 기본세율이다. 개정법은 12월 13일 기준 공포 전이고, 부칙 제1조의 시행일은 2027년 1월 1일이다.</p>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTJkfXx2VkPbLB3Ftc40HPl-KXZw6epVWSmEK_DIwcfJI5F4l2XYFtzl-LCfFIpIPykqbwUN4qalNKkLcdL519TPRjdgg5lwY4Z5HA4oWUg4A8RJCoOnI9HFMMHX9ayBZt6PrElwbA0A83ZJXLC29nFLeyd8cHnRYXedcxz6zgBgO4K74shYaiymiJJzLb/s1600/illust-cover-16x9.png" alt="겨울 아침 버스정류장에서 교통카드를 든 직장인과 하락 화살표, 카드와 동전 일러스트" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">사라지는 것은 교통비 공제 자체가 아니라 40%라는 우대 배율이다. 그림·도표는 돈되는노트 제작.</p>
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 한눈에 보기</p>
+<ol>
+<li>2027년 1월 1일 이후 쓴 대중교통비부터 40% 우대공제가 사라진다. 신용카드 15%, 체크카드·현금영수증 30%로 계산된다. <strong>2026년 12월 31일까지 쓴 금액은 2027년 1~2월 정산에서 40% 그대로</strong>다.</li>
+<li>월 교통비 10만 원(연 120만 원) 기준 공제액은 48만 원에서 신용카드 18만 원, 체크카드 36만 원으로 줄어든다. 한계세율 16.5% 기준으로 <strong>연 4만 9,500원</strong>이 더 나온다.</li>
+<li>교통비와 무관하게 <strong>추가공제 한도가 300만 원에서 200만 원으로</strong> 깎인다(총급여 7,000만 원 초과는 200만 원에서 100만 원). 전통시장을 많이 쓰는 사람은 교통비를 한 푼도 안 써도 공제 100만 원을 잃는다.</li>
+<li>보전 수단은 세금이 아니라 현금이다. 모두의카드(구 K-패스) 환급은 일반 20%, 청년 30%이고, 2027년 예산이 8,720억 원으로 늘었다. 버스·지하철만 탄다면 세제 혜택보다 환급이 클 수 있다.</li>
+</ol>
+</div>
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>12월 2일 국회에서 실제로 무엇이 의결됐고, 지금 어느 단계인지</li>
+<li>사라지는 것과 남는 것 — 조문 단위 비교표</li>
+<li>월 교통비별 공제액 감소와 세금 증가액 계산</li>
+<li>교통비를 안 써도 깎이는 100만 원의 정체</li>
+<li>KTX·고속버스 이용자가 이중으로 손해 보는 이유</li>
+<li>되찾는 세 가지 방법과 모두의카드 환급 계산</li>
+<li>총급여 3,000만·5,000만·8,000만 원 직장인 사례</li>
+<li>흔한 오해 세 가지와 12월에 해야 할 일</li>
+</ol>
+</div>
+<h2>2026년 12월 2일, 국회에서 무엇이 의결됐나</h2>
+<p>국회 의안정보시스템 기준 의안번호 2223419, 「조세특례제한법 일부개정법률안(대안)」이다. 재정경제기획위원회가 2026년 11월 30일 여러 의원 발의안을 하나로 모아 대안으로 의결했고, 국회법 제85조의3에 따라 세입예산안 부수 법률안으로 지정돼 12월 1일 본회의에 자동 부의됐다. 12월 2일 제439회 제14차 본회의에서 재석 258명 가운데 찬성 167, 반대 81, 기권 10으로 원안가결됐다. 가결선은 130표였다.</p>
+<p>정당별로는 더불어민주당 149명 찬성, 국민의힘 81명 반대, 조국혁신당 12명 찬성, 무소속 4명 찬성이다. 진보당·사회민주당·기본소득당은 기권했다. 이 법안은 12월 11일 정부로 이송됐고, 12월 13일 현재 공포 전이다. 헌법 제53조에 따라 이송 뒤 15일 안에 공포되며, 부칙 제1조가 시행일을 2027년 1월 1일로 정했다.</p>
+<p>이 법안의 본체는 지방 세제지원 확대와 중소기업 조세특례 정비다. 신용카드 소득공제는 그중 한 조항이다. 그래서 상세 기사들이 다루지 않았고, 신용카드 공제 조항이 실제로 어떤 문구로 바뀌었는지는 조문을 봐야 확인된다.</p>
+<h2>사라지는 것과 남는 것 — 조문 단위로 비교</h2>
+<p>현행 조세특례제한법 제126조의2 제2항은 사용처를 세 갈래로 나눈다. 전통시장 사용분 40%, 대중교통이용분 40%(2023년 1월 1일부터), 문화체육사용분 30%(총급여 7,000만 원 이하만). 개정법은 이 가운데 <strong>제2호 대중교통 40%를 삭제</strong>하고, 신용카드·체크카드·현금영수증 항목에서 대중교통을 빼 두던 문구도 지운다. 결과적으로 교통비는 결제수단별 기본공제율로만 계산된다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>항목</th><th>2026년 사용분까지</th><th>2027년 사용분부터</th></tr>
+<tr><td class="h">대중교통 공제율</td><td>결제수단 무관 40%</td><td class="warn">신용 15% · 체크·현금영수증 30%</td></tr>
+<tr><td class="h">대중교통 추가공제</td><td>대상에 포함</td><td class="warn">대상에서 제외</td></tr>
+<tr><td class="h">추가공제 대상</td><td>전통시장 · 대중교통 · 문화체육</td><td>전통시장 · 문화체육</td></tr>
+<tr><td class="h">추가한도<br><span class="sub">총급여 7,000만 원 이하</span></td><td>연 300만 원</td><td class="warn">연 200만 원</td></tr>
+<tr><td class="h">추가한도<br><span class="sub">총급여 7,000만 원 초과</span></td><td>연 200만 원</td><td class="warn">연 100만 원</td></tr>
+<tr><td class="h">문화체육 30%</td><td>총급여 7,000만 원 이하만</td><td class="ok">소득 요건 폐지</td></tr>
+<tr><td class="h">전통시장 40%</td><td>40%</td><td class="ok">40% 유지</td></tr>
+<tr><td class="h">기본한도</td><td>300만 · 250만 원<br><span class="sub">2026년 사용분부터 자녀 1명 350·275, 2명 이상 400·300</span></td><td class="ok">변동 없음</td></tr>
+<tr><td class="h">적용기한</td><td>2028년 12월 31일 사용분까지</td><td class="ok">변동 없음</td></tr>
+</table>
+</div>
+<p class="pc-cap">근거: 조세특례제한법 제126조의2 제2항·제10항·제11항(현행, 2026년 9월 18일 시행판)과 의안 2223419 대안 조문. 한도는 자녀등이 없을 때 기준.</p>
+<p>표에서 눈여겨볼 곳은 두 군데다. 첫째, 교통비가 공제 대상에서 빠지는 것이 아니라 <strong>배율만 낮아진다</strong>는 점. 둘째, 추가공제 <strong>한도 자체가 100만 원 줄어든다</strong>는 점이다. 두 번째가 이번 개정의 숨은 손실이다.</p>
+<h2>내 공제액은 얼마나 줄어드나</h2>
+<p>카드 소득공제는 연간 사용액이 총급여의 25%를 넘어야 그 초과분에 공제율을 곱한다. 총급여 5,000만 원이면 1,250만 원까지는 공제 대상이 아니다. 아래 계산은 이 문턱을 이미 넘겼고 기본·추가 한도가 남아 있다는 조건이다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>월 교통비</th><th>연 사용액</th><th>2026년 40%</th><th>2027년 신용 15%</th><th>2027년 체크 30%</th></tr>
+<tr><td class="h">5만 원</td><td>60만 원</td><td>24만 원</td><td class="warn">9만 원</td><td>18만 원</td></tr>
+<tr><td class="h">10만 원</td><td>120만 원</td><td>48만 원</td><td class="warn">18만 원</td><td>36만 원</td></tr>
+<tr><td class="h">15만 원</td><td>180만 원</td><td>72만 원</td><td class="warn">27만 원</td><td>54만 원</td></tr>
+<tr><td class="h">20만 원</td><td>240만 원</td><td>96만 원</td><td class="warn">36만 원</td><td>72만 원</td></tr>
+</table>
+</div>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgH3rRjsgBEjABOeEQhcM6hz-WeXgiofCjglp6td8uvpgJPuuXXsN_GfiBq8TsQwwqHdP31auu1n-x79P7wZy0_M_jTg8fFq7VXuByMYdUIM52c95wewlyQo9rkSUNcnXfrxjgceuvG3aXRDWM-yR1EH24DU94JLFUMf8-xfV4Wfmmu71Ad5itjkArFrB9p/s1600/chart-deduction-drop.png" alt="월 교통비별 2026년 40% 공제와 2027년 신용 15%·체크 30% 공제 비교 막대그래프" style="width:100%;height:auto;border-radius:10px;margin:8px 0 4px;">
+<p class="pc-cap">월 10만 원을 쓴다면 공제액이 48만 원에서 18만 원으로 줄어든다. 결제수단을 체크카드로 바꾸면 36만 원까지 되돌릴 수 있다.</p>
+<p>여기서 끝이 아니다. 공제액은 세금이 아니다. 공제액이 30만 원 줄면 과세표준이 30만 원 늘고, 거기에 본인 한계세율과 지방소득세 10%가 붙는다. 소득세법 제55조 기본세율 6%·15%·24% 구간에 지방소득세를 더하면 6.6%·16.5%·26.4%다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>결제수단</th><th>공제액 감소</th><th>6.6%</th><th>16.5%</th><th>26.4%</th></tr>
+<tr><td class="h">신용카드 · 월 5만</td><td>15만 원</td><td>1만 원</td><td>2만 5,000원</td><td>4만 원</td></tr>
+<tr><td class="h">신용카드 · 월 10만</td><td>30만 원</td><td>2만 원</td><td>4만 9,500원</td><td>7만 9,200원</td></tr>
+<tr><td class="h">신용카드 · 월 15만</td><td>45만 원</td><td>3만 원</td><td>7만 4,300원</td><td>11만 8,800원</td></tr>
+<tr><td class="h">신용카드 · 월 20만</td><td>60만 원</td><td>4만 원</td><td>9만 9,000원</td><td>15만 8,400원</td></tr>
+<tr><td class="h">체크카드 · 월 10만</td><td>12만 원</td><td>8,000원</td><td>1만 9,800원</td><td>3만 1,700원</td></tr>
+<tr><td class="h">체크카드 · 월 20만</td><td>24만 원</td><td>1만 5,800원</td><td>3만 9,600원</td><td>6만 3,400원</td></tr>
+</table>
+</div>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQ_AEJEzt4Ydoazz4ZD9P54PIwQzKIrT_a6NCx-9vMuH7d-vdKtcZDlcWrXMYcQpOpkY7tc37KCnrxEhruuyCB2NzHEcgcJawB-2ygcuoBsU9aLJQsTG5Naii33IN1nqxnV2QkkqqLi9ZkdNeb7plAv4ezCRPQYnzJDCtz8JBXCKeyjpJd6PB1TrPm-82R/s1600/chart-tax-diff.png" alt="신용카드로 교통비를 냈을 때 한계세율별 연간 세금 증가액 그래프" style="width:100%;height:auto;border-radius:10px;margin:8px 0 4px;">
+<p class="pc-cap">금액은 한계세율 6.6%·16.5%·26.4% 적용. 과세표준 구간이 6%·15%·24%인 사람 기준이고, 실제 결정세액은 다른 공제에 따라 달라진다.</p>
+<p>금액이 크지 않아 보인다. 월 10만 원을 신용카드로 내던 사람이 1년에 5만 원 안팎 더 내는 수준이다. 그런데 이 계산은 교통비만 본 것이고, 다음 두 가지가 빠져 있다.</p>
+<h2>교통비를 안 써도 깎이는 100만 원</h2>
+<p>추가공제는 기본한도를 다 채운 사람에게만 의미가 있다. 기본한도(300만·250만 원)를 넘는 공제액은 전통시장·대중교통·문화체육 사용분에서 나온 금액만큼 추가로 인정된다. 2027년 사용분부터 이 목록에서 대중교통이 빠지고, 한도도 100만 원씩 내려간다.</p>
+<p>문제는 한도가 항목별이 아니라 <strong>합계로 줄어드는 구조</strong>라는 점이다. 대중교통을 거의 타지 않고 전통시장에서만 연 800만 원을 쓰는 사람을 보자. 전통시장 40%면 320만 원이 공제 대상이지만, 2026년에는 추가한도 300만 원까지 인정돼 300만 원을 받는다. 2027년에는 한도가 200만 원이라 <strong>100만 원이 잘린다</strong>. 그 100만 원에 본인 세율이 붙으면 6만 6,000원(6.6%)에서 26만 4,000원(26.4%)이 더 나온다.</p>
+<div class="pc-case">
+<p class="who">전통시장 중심 소비자 — 교통비 0원인데 손해</p>
+<p>총급여 5,000만 원, 카드 사용액 2,000만 원(문턱 1,250만 원 초과), 그중 전통시장 800만 원. 기본한도 300만 원을 채운 뒤 추가공제로 2026년 300만 원, 2027년 200만 원.</p>
+<p>공제액 100만 원 감소 → 한계세율 16.5% 기준 <strong>세금 16만 5,000원 증가</strong>. 이 사람은 버스도 지하철도 타지 않는다.</p>
+</div>
+<p>반대 방향의 변화도 있다. 문화체육 30%의 총급여 7,000만 원 요건이 폐지돼, 총급여 7,000만 원을 넘는 사람도 도서·공연·영화·체육시설 이용액을 30% 공제받는다. 다만 그 구간의 추가한도가 200만 원에서 100만 원으로 줄어 실질 이득은 크지 않다.</p>
+<h2>KTX·고속버스 이용자는 왜 이중으로 손해인가</h2>
+<p>대중교통이용분은 「대중교통의 육성 및 이용촉진에 관한 법률」이 정한 대중교통수단, 즉 버스·도시철도·철도를 쓴 대가다. KTX와 SRT도 철도라서 <strong>소득공제 대상에는 들어간다</strong>. 한국경제가 "KTX 등 고속열차를 자주 이용하는 사람은 혜택 감소 폭이 더 커질 수 있다"고 쓴 이유다.</p>
+<p>그런데 정부가 대안으로 내놓은 모두의카드는 반대다. 시외·고속·공항버스와 KTX·SRT처럼 따로 표를 끊는 교통수단은 <strong>환급 대상에서 빠진다</strong>. 공제는 40%에서 15%로 깎이는데 현금 환급으로는 메울 수 없는 구조다. 출장이 잦아 KTX를 자주 타는 직장인은 이번 개정에서 가장 불리한 집단이다.</p>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiq0jhqxRxL0RwiLwqikKUjYLWKyNqDFApIDIyssoR93bvwQj3-Q0IvyYVJBpgwvRkXgXvxeBnTUPf823GjOVyEfr3sF6ETEp-ZgojKAiE8X5-Snl_c5qRwQxf_wwJLvTz3ZK-ieKBbNNC8jtzdwbnIt0Jh_dx2VQBgPbATe3oPZgxrovQONDqWmGAnijBl/s1600/illust-action.png" alt="교통패스 앱과 승차권, 영수증, 저금통, 환급 화살표 일러스트" style="width:100%;height:auto;border-radius:10px;margin:8px 0 4px;">
+<p class="pc-cap">보전 수단은 세제가 아니라 현금 환급이다. 단 버스·지하철 중심으로 설계돼 있다.</p>
+<h2>되찾는 세 가지 방법</h2>
+<div class="pc-step">
+<span class="no">① 2026년 12월 31일까지 쓴 금액은 40%로 남긴다</span>
+<p>부칙 제68조는 2027년 1월 1일 전에 사용한 금액에 대해 개정 전 공제율과 추가한도를 적용한다. 2027년 1~2월에 하는 2026년 귀속 연말정산에서 교통비 40%와 추가한도 300만·200만 원을 그대로 쓴다. 판정 기준은 정산 시점이 아니라 <strong>사용일</strong>이다.</p>
+</div>
+<div class="pc-step">
+<span class="no">② 교통비 결제수단을 체크카드·현금영수증으로 바꾼다</span>
+<p>공제율이 15%에서 30%로 두 배가 된다. 월 10만 원이면 공제액이 18만 원에서 36만 원으로, 사라진 30만 원 가운데 18만 원을 되찾는다. 다만 카드 실적·포인트·할인 혜택이 신용카드에 몰려 있다면 그 가치와 비교해야 한다. 실적 구간을 유지하지 못해 카드 혜택이 끊기면 남는 장사가 아니다.</p>
+</div>
+<div class="pc-step">
+<span class="no">③ 모두의카드(구 K-패스)에 가입하고 카드를 등록한다</span>
+<p>정률형은 대중교통 이용액의 20~53.3%를 현금으로 돌려준다. 정액형은 기준금액을 넘긴 금액을 전액 환급한다. 세 가지 가운데 유리한 방식이 자동 적용된다. 월 15회 이상 타야 하고, <strong>가입·카드 등록 전 이용분은 적립되지 않는다</strong>. 2027년 1월 이용분부터 받으려면 2026년 12월 31일까지 등록을 마쳐야 한다.</p>
+</div>
+<h2>모두의카드로 얼마나 돌아오나</h2>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>유형</th><th>대상</th><th>정률 환급률</th><th>수도권 정액 기준금액<br><span class="sub">일반형 / 플러스형</span></th></tr>
+<tr><td class="h">일반</td><td>만 35~64세</td><td>20%</td><td>6만 2,000원 / 10만 원</td></tr>
+<tr><td class="h">청년</td><td>만 19~34세</td><td>30%</td><td>5만 5,000원 / 9만 원</td></tr>
+<tr><td class="h">어르신</td><td>만 65세 이상</td><td>30%</td><td>5만 5,000원 / 9만 원</td></tr>
+<tr><td class="h">2자녀</td><td>미성년 자녀 2명</td><td>30%</td><td>5만 5,000원 / 9만 원</td></tr>
+<tr><td class="h">3자녀 이상</td><td>미성년 자녀 3명 이상</td><td>50%</td><td>4만 5,000원 / 8만 원</td></tr>
+<tr><td class="h">저소득</td><td>기초생활수급·차상위</td><td>53.3%</td><td>4만 5,000원 / 8만 원</td></tr>
+</table>
+</div>
+<p class="pc-cap">근거: 모두의카드(korea-pass.kr) 안내와 카드사 공시. 일반 지방권은 일반형 5만 5,000원·플러스형 9만 5,000원으로 더 낮다. 정률형은 월 15회 이상 이용 조건.</p>
+<p>월 10만 원을 버스·지하철로 쓰는 일반 유형을 계산해 보자. 정률형은 월 2만 원, 연 24만 원이다. 정액형 수도권 일반형은 기준금액 6만 2,000원을 넘는 월 3만 8,000원이 환급돼 연 45만 6,000원이다. 시스템이 큰 쪽을 고르므로 정액형이 적용된다. 사라진 소득공제 30만 원이 만든 세금 4만 9,500원보다 환급액이 크다.</p>
+<p>단 조건이 붙는다. ① 버스·지하철처럼 1회 3,000원 미만 요금이어야 일반형이 적용된다(광역버스·GTX는 플러스형). ② 주민등록 지역에 따라 기준금액이 달라진다. ③ <strong>2027년 환급률과 기준금액은 아직 공고 전</strong>이다. 2027년 예산은 2026년 5,580억 원에서 8,720억 원으로 3,140억 원(55.1%) 늘었고, 국토교통부는 지방권 강화와 청소년 유형 신설 방향을 밝혔다. 금액은 2027년 1월 공고를 보고 다시 따져야 한다.</p>
+<h2>총급여별로 실제 얼마가 달라지나</h2>
+<div class="pc-case">
+<p class="who">A · 총급여 3,000만 원, 사회초년생, 교통비 월 8만 원 전액 신용카드</p>
+<p>연 96만 원 → 공제 38만 4,000원에서 14만 4,000원으로 24만 원 감소. 한계세율 6.6%라 세금은 <strong>연 1만 5,840원</strong> 증가. 금액은 작지만, 총급여 25%(750만 원) 문턱을 못 넘기면 애초에 공제가 0원이므로 카드 사용 총액을 먼저 확인해야 한다.</p>
+</div>
+<div class="pc-case">
+<p class="who">B · 총급여 5,000만 원, 왕복 2,500원 × 22일, 체크카드</p>
+<p>월 11만 원, 연 132만 원 → 공제 52만 8,000원에서 39만 6,000원으로 13만 2,000원 감소. 한계세율 16.5% 기준 <strong>연 2만 1,780원</strong> 증가. 신용카드로 냈다면 19만 8,000원이 줄어 3만 2,670원이 늘어난다. 결제수단 하나로 1만 원 넘게 갈린다.</p>
+</div>
+<div class="pc-case">
+<p class="who">C · 총급여 8,000만 원, KTX 출장 잦음, 교통비 월 30만 원 신용카드</p>
+<p>연 360만 원 → 공제 144만 원에서 54만 원으로 90만 원 감소. 한계세율 26.4% 기준 <strong>연 23만 7,600원</strong> 증가. 여기에 추가한도 100만 원 축소(최대 26만 4,000원)가 겹칠 수 있다. KTX분은 모두의카드 환급에서 빠지므로 보전 수단이 사실상 없다.</p>
+</div>
+<h2>흔한 오해 세 가지</h2>
+<p><strong>① "내년 연말정산부터 없어진다"</strong> — 아니다. 2027년에 쓴 금액부터 적용되고, 그 정산은 2028년 초에 한다. 2027년 1~2월에 하는 2026년 귀속 정산은 종전 규정(40%)이다.</p>
+<p><strong>② "교통비 공제가 완전히 사라진다"</strong> — 아니다. 우대공제율 40%가 삭제되고 기본공제율로 계산될 뿐, 교통비는 여전히 공제 대상 사용액에 포함된다.</p>
+<p><strong>③ "체크카드로 바꾸면 예전과 같아진다"</strong> — 아니다. 40%에서 30%로 10%포인트 줄고, 추가공제에서 빠지므로 한도도 100만 원 줄어든다. 결제수단 전환은 손실을 줄이는 조치이지 원상복구가 아니다.</p>
+<h2>12월에 해야 할 일</h2>
+<div class="pc-check">
+<ul>
+<li><strong>올해 카드 사용 총액이 총급여의 25%를 넘었는지 확인한다.</strong> 못 넘으면 12월 남은 기간에 채워야 40% 공제가 의미를 갖는다. 국세청 홈택스 연말정산 미리보기에서 1~9월 사용액을 볼 수 있다.</li>
+<li><strong>자녀가 있으면 기본한도가 늘어난 것을 확인한다.</strong> 2026년 사용분부터 자녀 1명 350만 원, 2명 이상 400만 원(총급여 7,000만 원 초과는 275만·300만 원)이다. 부양가족 정보가 갱신됐는지 본다.</li>
+<li><strong>모두의카드에 가입하고 카드를 등록한다.</strong> 2027년 1월 이용분부터 환급을 받으려면 12월 31일까지 등록을 마쳐야 한다.</li>
+<li><strong>교통비 결제수단을 점검한다.</strong> 내년 1월부터는 같은 100원을 써도 체크카드가 신용카드보다 두 배 공제된다. 카드 실적 조건과 함께 비교한다.</li>
+</ul>
+</div>
+<div class="pc-notice">
+이 글은 2026년 12월 13일 기준 공개 자료로 작성했다. 조세특례제한법 개정안은 국회를 통과해 정부로 이송됐고 공포 전이다. 공포 뒤 시행령과 국세청 연말정산 안내가 확정되면 공제 대상 표시 방식이 달라질 수 있다. 개인별 공제액과 결정세액은 총급여, 카드 사용액, 한도, 다른 공제에 따라 달라진다.
+</div>
+<h2>자주 묻는 질문</h2>
+<div class="pc-faq">
+<p class="q">Q1. 2026년 12월에 탄 버스비도 40%인가요?</p>
+<p>네. 부칙이 2027년 1월 1일 전 사용분에 종전 규정을 적용하도록 정했다. 12월에 쓴 교통비는 2027년 1~2월 연말정산에서 40%와 추가한도 300만·200만 원 기준으로 계산한다. 기준은 정산 시점이 아니라 사용일이다.</p>
+<p class="q">Q2. 교통비를 현금영수증으로 내면 유리한가요?</p>
+<p>현금영수증은 체크카드와 같은 30%다. 다만 버스·지하철에서 현금영수증을 받기는 어렵고, 후불교통카드가 아닌 선불카드는 소득공제 대상 사용액 집계 방식이 다르다. 실무적으로는 체크카드형 후불교통카드가 가장 단순하다.</p>
+<p class="q">Q3. 모두의카드와 소득공제를 같이 받을 수 있나요?</p>
+<p>받을 수 있다. 모두의카드 환급은 세금이 아니라 카드사 환급금이라 소득공제와 별개다. 다만 환급금 자체는 소득이 아니어서 과세되지 않는다. 2027년 공제율이 낮아진 만큼 환급 쪽 비중이 커졌다고 보면 된다.</p>
+</div>
+<h2>같이 보면 좋은 글</h2>
+<div class="pc-links">
+<p><strong>계산기로 직접 확인하기</strong></p>
+<ul>
+<li><a href="https://turtlepark88-lab.github.io/tax-calc/" target="_blank" rel="noopener">연말정산 절세 계산기</a> — 카드 공제·월세·전세대출 공제를 한 화면에서 계산합니다.</li>
+<li><a href="https://turtlepark88-lab.github.io/" target="_blank" rel="noopener">돈되는노트 계산기 허브</a> — 실구매가·할부·연말정산·전월세 대출 계산기 4종.</li>
+</ul>
+<p><strong>이어서 읽을 글</strong></p>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-salary-take-home.html">2027년 연봉별 실수령액 — 월급에서 새는 돈</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-housing-savings-deduction-300.html">2027년 청약 소득공제 300만 원, 31일 넘기면 0원</a></li>
+<li><a href="https://mystory20808.tistory.com/22">티스토리: 2027년 청약통장 25만 원씩, 12월 31일이 진짜 마감</a></li>
+</ul>
+</div>
+<h2>출처</h2>
+<p class="pc-src">
+· 국회 의안정보시스템, 「조세특례제한법 일부개정법률안(대안)」 의안 2223419 (2026.12.2 본회의 원안가결, 2026.12.11 정부 이송) — <a href="https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5B83297D2E854B25B3BF27CC4F510B" target="_blank" rel="noopener">likms.assembly.go.kr</a><br>
+· 국가법령정보센터, 조세특례제한법 제126조의2(신용카드 등 사용금액에 대한 소득공제) 제2항·제10항·제11항 — <a href="https://www.law.go.kr/" target="_blank" rel="noopener">law.go.kr</a><br>
+· 재정경제부, 「2026년 세제개편안」 발표(2026.8.3) 및 보도참고자료 「출산·혼인세액공제 등 세제지원 제도는 종료되는 것이 아니라 재정(예산)지원으로 방식이 변경됩니다」(2026.8.7) — <a href="https://www.mpb.go.kr/" target="_blank" rel="noopener">mpb.go.kr</a><br>
+· 재정경제부, 「2026년부터 이렇게 달라집니다」(2026.1.5, 신용카드 소득공제 기본한도 자녀 가산) — <a href="https://www.korea.kr/" target="_blank" rel="noopener">korea.kr</a><br>
+· 소득세법 제55조 기본세율, 지방세법 제103조의3(지방소득세 10%)<br>
+· 모두의카드(K-패스) 환급 안내 — <a href="https://korea-pass.kr/" target="_blank" rel="noopener">korea-pass.kr</a><br>
+· 한국경제 「대중교통 카드 소득공제 줄어든다…자체 할인 챙겨라」(2026.9.2), 한국세정신문 「신용카드 등 대중교통 사용분 기본공제로 일원화」(2026.8.3)
+</p>
+<p style="font-size:13px;color:#7b8794;margin-top:26px;">ⓒ 돈되는노트 · 2026년 12월 13일 · 이 글은 정보 제공 목적이며 세무 자문이 아닙니다.</p>
+</div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"2026년 12월에 탄 버스비도 40%인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 조세특례제한법 개정안 부칙이 2027년 1월 1일 전 사용분에 종전 규정을 적용하도록 정했습니다. 12월에 쓴 교통비는 2027년 1~2월 연말정산에서 40%와 추가한도 300만·200만 원 기준으로 계산합니다. 기준은 정산 시점이 아니라 사용일입니다."}},
+{"@type":"Question","name":"교통비를 현금영수증으로 내면 유리한가요?","acceptedAnswer":{"@type":"Answer","text":"현금영수증은 체크카드와 같은 30%입니다. 다만 버스·지하철에서 현금영수증을 받기는 어렵고 선불카드는 집계 방식이 다릅니다. 실무적으로는 체크카드형 후불교통카드가 가장 단순합니다."}},
+{"@type":"Question","name":"모두의카드와 소득공제를 같이 받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"받을 수 있습니다. 모두의카드 환급은 카드사 환급금이라 소득공제와 별개이고 과세되지 않습니다. 2027년 공제율이 낮아진 만큼 환급 비중이 커졌습니다."}},
+{"@type":"Question","name":"2027년 대중교통 소득공제는 언제부터 없어지나요?","acceptedAnswer":{"@type":"Answer","text":"2027년 1월 1일 이후 사용분부터 40% 우대공제율이 사라지고 신용카드 15%, 체크카드·현금영수증 30%로 계산됩니다. 실제 연말정산 반영은 2028년 초입니다."}}
+]}
+</script>
