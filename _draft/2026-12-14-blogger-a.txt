@@ -1,0 +1,325 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;white-space:nowrap;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-table .hl{color:#b03a2e;font-weight:700;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-sub{font-size:13.5px;color:#55636d;margin:0 0 6px;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-step{background:#f7f9fb;border-left:4px solid #22456b;border-radius:0 8px 8px 0;padding:12px 16px;margin:12px 0;font-size:15px;}
+.pc-step .no{font-weight:700;color:#16324f;display:block;margin:0 0 4px;}
+.pc-step p{margin:0 0 6px;}
+.pc-step p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check li{margin:0 0 8px;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 13일 작성 · 2026년 12월 공식 안내 기준 · 돈되는노트</p>
+<p>2026년 6월 말 기준, 국세청이 돌려줘야 할 돈인데 주인을 찾지 못한 국세환급금은 <strong>38만 8,000건, 889억 원</strong>이다. 같은 해 6월 말 통신 3사가 들고 있던 미환급금은 30억 6,000만 원, 63만 건이다. 두 숫자만 봐도 이 돈이 특별한 사람에게만 생기는 게 아니라는 점이 드러난다.</p>
+<p>국민건강보험공단은 2020년부터 2024년까지 5년 동안 환급금 3조 6,245억 원을 발생시켰고, 그중 221억 원은 시효가 지나 건보 재정으로 넘겼다. 카드 포인트는 2021년부터 2025년까지 전업 카드사 8곳에서 5,018억 원이 소멸했다. 해마다 1,000억 원, 하루 평균 2억 원이 주인을 만나지 못하고 사라진다는 계산이다.</p>
+<p>네 곳의 공통점은 두 가지다. 조회와 신청에 <strong>수수료가 0원</strong>이고, 돈은 <strong>본인 명의 계좌</strong>로만 들어온다. 차이는 기한이다. 건강보험은 3년, 국세와 카드 포인트는 5년, 통신은 공식 안내에 기한 표기 자체가 없다. 이 글은 2026년 12월 13일까지 공개된 국민건강보험법 제91조, 국세기본법 제54조, 여신금융협회 카드포인트 통합조회 안내, 한국통신사업자연합회 스마트초이스 안내로 정리했다.</p>
+<p>네 곳을 한 번에 도는 데 걸리는 시간은 12분 남짓이다. 정부24 한 화면에서 세 곳이 걸러지고, 나머지 한 곳은 앱 인증 한 번이면 끝난다. 문제는 시간이 아니라 순서다. 시효가 짧은 곳부터 확인하지 않으면, 오늘 조회해서 발견한 돈도 내년 이맘때는 남의 돈이 되어 있다.</p>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigrl5RbNhNgy8oE0f2Kn0S5rHW6wL586vdKMNY9irW_1G1R9GrIIE7z-f6z3JIXLjev73mm9Kx2idd59lI81A4La67vQwW3XuIpdF7RIrHa2MDAhAlMRn1mRcQrGTOwYT5NWiAapl-a3ryIx5CaBcpMDX2seM4OChVtBvK0EZNYEn2WKNagvueW-_KU5id/s1600/illust-cover-16x9.png" alt="저녁 책상에서 스마트폰으로 숨은 환급금을 조회하는 직장인 일러스트" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">네 곳 모두 조회는 무료이고, 돈은 본인 계좌로만 들어온다. 다른 것은 기한이다. 그림·도표는 돈되는노트 제작.</p>
+<div class="pc-summary">
+<p class="t">3줄로 먼저 정리하면</p>
+<ol>
+<li>건강보험료 환급금(3년)·국세 미수령 환급금(5년)·카드 포인트(보통 5년)·통신비 미환급금(공식 기한 없음) 네 곳 모두 <strong>정부·협회 공식 창구에서 수수료 0원</strong>으로 조회하고 본인 계좌로 받는다. 대행 수수료를 요구하는 곳은 전부 사칭이다.</li>
+<li>가장 급한 것은 <strong>건강보험 3년</strong>이다. 2023년 12월 31일에 발생한 환급금은 2026년 12월 31일에 시효가 끝난다. 오늘부터 18일 남았다.</li>
+<li><strong>안내문을 받았다고 시효가 멈추지 않는다.</strong> 국세기본법 제54조 제3항이 명시적으로 그렇게 정하고 있다. 안내는 안내일 뿐이고, 신청이나 지급요청만 시계를 멈춘다.</li>
+</ol>
+</div>
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>네 곳의 공식 조회처와 발생 사유, 기한 비교</li>
+<li>건강보험 환급금 두 갈래와 2026년 본인부담상한액</li>
+<li>국세 5년과 우체국 1년 규칙이 다른 이유</li>
+<li>카드 포인트 1포인트 현금화 조건과 카드사별 입금 시점</li>
+<li>통신 미환급금 63만 건이 남아 있는 구조</li>
+<li>정부24 한 화면에서 걸러지는 7종</li>
+<li>사칭 문자를 거르는 다섯 가지 신호</li>
+<li>시효 18일 전과 이틀 전, 경계값 사례</li>
+</ol>
+</div>
+<h2>네 곳을 한 표에 놓으면 기한이 먼저 보인다</h2>
+<p>조회처를 외우는 것보다 중요한 것은 어디가 먼저 마감되는지다. 네 곳을 같은 기준으로 놓으면 아래와 같다. 응답 속도는 신청 후 실제 입금까지 걸리는 시간이고, 모두 본인 계좌 기준이다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>구분</th><th>공식 조회처</th><th>돈이 생기는 사유</th><th>기한</th><th>입금까지</th></tr>
+<tr><td class="h">건강보험료<br>환급금</td><td class="l">nhis.or.kr<br>건강보험25시 앱<br>정부24</td><td class="l">보험료 이중·착오 납부, 자격 소급 변동, 본인부담상한액 초과</td><td class="warn">3년</td><td>신청 후 통상 3~7일</td></tr>
+<tr><td class="h">국세<br>미수령 환급금</td><td class="l">hometax.go.kr<br>손택스<br>정부24</td><td class="l">종합소득세·부가세 과오납, 근로·자녀장려금, 연말정산 환급 결정 후 미수령</td><td class="warn">5년</td><td>계좌 신고 후 30일 내</td></tr>
+<tr><td class="h">카드<br>포인트</td><td class="l">cardpoint.or.kr<br>어카운트인포 앱</td><td class="l">카드사별 대표 포인트 적립 잔액</td><td>보통 5년<br><span class="sub">1~3년·무제한도 있음</span></td><td>실시간~익영업일</td></tr>
+<tr><td class="h">통신비<br>미환급금</td><td class="l">smartchoice.or.kr<br>정부24</td><td class="l">해지·번호이동 정산 후 과오납 요금, 선납금·보증금</td><td>공식 표기 없음<br><span class="sub">상사채권 5년</span></td><td>영업일 2~7일</td></tr>
+</table>
+</div>
+<p class="pc-cap">휴대폰에서는 표를 옆으로 밀어보세요. 기한 열만 먼저 보면 된다. 3년이 하나, 5년이 둘, 표기 없음이 하나다.</p>
+<p>이 표에서 자주 오해되는 지점이 두 번째 열이다. 네 곳 모두 "돈을 더 냈을 때" 생기는 것으로 보이지만, 실제로는 세금·보험료를 잘못 낸 과오납뿐 아니라 <strong>제도가 계산해 주는 돈</strong>도 섞여 있다. 건강보험의 본인부담상한액 초과금과 국세의 근로장려금이 그렇다. 내가 실수하지 않았어도 생길 수 있는 돈이라는 뜻이다.</p>
+<p>조회 자체는 로그인 없이 되는 경우가 많다. 국세는 openservice.go.kr의 '국세 미수령 환급금 조회'에서 주민등록번호와 이름만 넣어 확인할 수 있고, 2025년 6월 9일부터는 정부와 연계된 은행 앱에서도 조회된다. 카드 포인트도 비회원 조회가 되고, 통신은 이름과 주민등록번호로 바로 된다. 본인인증이 필요한 것은 신청 단계다.</p>
+<p>규모를 네 곳의 발표 숫자로 맞춰 보면 이렇다. 기준 연도와 성격이 조금씩 달라 단순 합산은 의미가 없지만, 어느 곳이 얼마나 방치되는지는 비교된다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>구분</th><th>발표 숫자</th><th>기준</th><th>출처</th></tr>
+<tr><td class="h">건강보험</td><td>5년 발생 3조 6,245억 원<br>시효 소멸 221억 원</td><td>2020~2024년</td><td class="l">건보공단, 국회 보건복지위 제출</td></tr>
+<tr><td class="h">국세</td><td>미수령 889억 원·38만 8,000건<br>2025년 국고 귀속 46억 원</td><td>2026년 6월 말<br>2025년 귀속</td><td class="l">국세청, 국회 기획재정위 제출</td></tr>
+<tr><td class="h">카드 포인트</td><td>5년 소멸 5,018억 원</td><td>2021~2025년<br>전업 카드사 8곳</td><td class="l">금융감독원, 국회 제출</td></tr>
+<tr><td class="h">통신</td><td>미환급 30억 6,000만 원·63만 건</td><td>2026년 6월 말<br>통신 3사</td><td class="l">방송통신위원회, 국회 제출</td></tr>
+</table>
+</div>
+<p class="pc-cap">성격이 다르다. 첫 줄은 5년 누적 발생액과 소멸액, 둘째·넷째 줄은 지금 남아 있는 잔액, 셋째 줄은 5년 동안 사라진 누적액이다. 더해서 하나의 숫자로 만들지 않았다.</p>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKjaQeA-U4JqTF9NVtojH08X1mDaz8U5pzmhsQFg824i7emXyB5e1tlq3ClN3TBRNFjTa1shkcCgexXXVx9QY5npySVG935L9ggph_tSNpdYSens7dDg0EJkQAehXksm2eZP8VRyTS8NZpjW2lGegXnM646XgWXb8xcSYEkiy2TuC5eNVSTyv1YmHT5_PO/s1600/chart-refund-clock.png" alt="건강보험 3년, 국세 5년, 카드포인트 5년, 통신 공식 기한 없음 비교 막대그래프" style="width:100%;height:auto;border-radius:10px;margin:12px 0 4px;">
+<p class="pc-cap">조회·신청 수수료는 네 곳 모두 0원이다. 기한만 3년과 5년으로 갈리고, 통신은 공식 안내에 기한이 적혀 있지 않다.</p>
+<h2>건강보험료 환급금, 3년 안에 두 갈래를 모두 봐야 한다</h2>
+<p>건강보험 쪽에서 돌려받을 돈은 한 종류가 아니다. <strong>보험료를 이중으로 냈거나 자격이 소급해서 바뀌면서 생긴 과오납금</strong>과, <strong>1년 동안 낸 병원비가 개인별 상한액을 넘어서 생긴 초과금</strong>이 따로 있다. 조회 화면에서도 항목이 나뉘어 나오므로, 하나만 보고 "0원"이라고 넘기면 나머지를 놓친다.</p>
+<p>근거는 국민건강보험법 제91조다. 같은 조 제1항은 보험료·연체금·가산금으로 과오납부한 금액을 환급받을 권리(제2호)와, 제47조 제3항 후단에 따라 과다 납부한 본인일부부담금을 돌려받을 권리(제5호)의 소멸시효를 모두 <strong>3년</strong>으로 정한다. 2016년 개정으로 지금의 문장이 됐고, 2026년 11월 27일 시행 법률 제21687호에도 그대로 남아 있다.</p>
+<p>본인부담상한액 초과금은 계산이 조금 다르다. 1월 1일부터 12월 31일까지 건강보험이 적용되는 본인일부부담금을 모두 더한 뒤, 그해 내 보험료로 정해진 개인별 상한액을 빼면 초과분이 나온다. 비급여, 전액본인부담, 선별급여, 임플란트, 상급병실 2~3인실 입원료, 추나요법 본인부담금, 상급종합병원 외래 경증질환 진료비는 이 합계에서 빠진다. 영수증 총액과 다를 수밖에 없는 이유다.</p>
+<p>2026년 진료분 기준 상한액은 아래와 같다. 분위는 그해 내 건강보험료로 정해지고, 직장가입자는 다음 해 연말정산이 끝나야 확정되기 때문에 공단이 매년 8월경 최종 금액을 통보한다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>보험료 분위</th><th>기본 상한액</th><th>요양병원 120일 초과</th></tr>
+<tr><td class="h">1분위</td><td>90만 원</td><td>143만 원</td></tr>
+<tr><td class="h">2~3분위</td><td>112만 원</td><td>181만 원</td></tr>
+<tr><td class="h">4~5분위</td><td>173만 원</td><td>245만 원</td></tr>
+<tr><td class="h">6~7분위</td><td>326만 원</td><td>404만 원</td></tr>
+<tr><td class="h">8분위</td><td>446만 원</td><td>580만 원</td></tr>
+<tr><td class="h">9분위</td><td>536만 원</td><td>698만 원</td></tr>
+<tr><td class="h">10분위</td><td class="warn">843만 원</td><td class="warn">1,096만 원</td></tr>
+</table>
+</div>
+<p class="pc-cap">2026년 1월 1일~12월 31일 진료분. 사전급여 최고상한액도 843만 원이다. 요양병원은 2020년 1월 1일부터 사전급여 대상에서 빠져 사후환급으로만 정산된다.</p>
+<p>사전급여와 사후환급은 받는 곳이 다르다. 한 병원에서 1년에 낸 본인부담금이 최고상한액(2026년 843만 원)을 넘으면 그 병원이 공단에 청구하고, 환자는 843만 원까지만 낸다. 이게 사전급여다. 여러 병원과 약국을 다닌 사람은 각각의 금액을 합쳐 다음 해에 돌려받는다. 사후환급이다. 사전급여를 받은 뒤 요양병원 120일 초과로 상한액이 1,096만 원으로 올라가면 공단이 차액을 환수할 수 있다는 점도 함께 기억해 둘 부분이다.</p>
+<p>예를 들어 4~5분위 가입자가 상한제 대상 본인부담금을 1년에 400만 원 냈다면, 173만 원을 뺀 <strong>227만 원</strong>이 환급 대상이다. 여기서 중요한 것은 지급 시점이다. 공단은 진료한 다음 해 8월경 대상자에게 안내문을 보내고, 안내문을 받은 사람이 계좌를 알려 주면 지급한다. 2025년 진료분은 2026년 8월 31일부터 안내문이 나갔고, 지급동의계좌를 등록한 131만여 명은 9월 2일부터 자동으로 받았다.</p>
+<p>그래서 "안내문을 못 받았다"가 면제 사유가 되지 않는다. 주소가 바뀌었거나 전자고지를 꺼 두었다면 안내문은 가지 않았을 뿐, 권리는 그대로 3년 뒤에 사라진다. 공단이 안내문에 URL을 넣어 보내지 않는다는 점도 기억해 둘 부분이다. 환급금을 빙자한 문자에 링크가 붙어 있으면 그 자체가 이상 신호다.</p>
+<p>신청은 세 가지 경로면 충분하다. 홈페이지(nhis.or.kr)와 앱, 전화(1577-1000), 지사 방문이다. 2026년 3월 23일 기존 'The건강보험' 앱이 <strong>'건강보험25시'</strong>로 전면 개편되면서 메인 화면에 "신청 가능한 환급금" 건수가 바로 뜬다. 통합 검색창에 '환급금'만 넣어도 조회·신청 화면으로 들어간다. 한 번만 계좌를 등록해 두면 이후 생기는 환급금은 신청 없이 들어오는 <strong>지급동의계좌</strong> 제도도 있다. 부모님 환급금을 매년 챙기기 어렵다면 이 등록이 가장 확실하다.</p>
+<h2>국세 미수령 환급금, 5년보다 먼저 오는 1년이 있다</h2>
+<p>국세환급금은 세금을 잘못 냈거나 더 냈을 때, 또는 근로·자녀장려금처럼 세법이 돌려주기로 한 돈이 결정됐을 때 생긴다. 국세청이 지급을 결정하고 2개월이 지나도 찾아가지 않으면 '미수령환급금'으로 분류된다. 미수령이라고 해서 권리가 사라진 것은 아니고, 아직 받을 수 있는 돈이다.</p>
+<p>권리가 사라지는 시점은 국세기본법 제54조가 정한다. 국세환급금과 국세환급가산금에 관한 권리는 <strong>행사할 수 있는 때부터 5년</strong>간 행사하지 않으면 소멸시효가 완성된다. 같은 조 제3항은 세무서장이 보내는 환급청구 안내·통지로는 시효가 중단되지 않는다고 못 박았다. 안내문을 받아 두었다는 사실만으로는 아무것도 지켜지지 않는다는 뜻이다.</p>
+<p>5년보다 먼저 걸리는 규칙이 하나 더 있다. 국세환급금통지서에 적힌 <strong>지급요구일부터 1년</strong>이 지나면 우체국 창구에서 현금으로 받을 수 없다. 이때는 손택스의 환급금 상세조회에서 '지급요청'을 눌러 세무서가 환급금을 다시 결정하게 하거나, 관할 세무서에 사유서와 통지서를 내고 재결정을 받아야 한다. 1년은 우체국 창구의 기한이고, 5년은 권리의 기한이다. 두 시계가 따로 도는 셈이다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>받는 방법</th><th>조건</th><th>걸리는 시간</th><th>주의</th></tr>
+<tr><td class="h">환급계좌 신고</td><td class="l">홈택스·손택스에서 계좌 등록, 세목은 '모든 세목' 권장</td><td>지급 결정 후 30일 내</td><td class="l">체납 국세가 있으면 먼저 충당되고 잔액만 입금</td></tr>
+<tr><td class="h">전화 신고</td><td class="l">미수령액 500만 원 이하, 세무서 담당자에게 본인 계좌 통보</td><td>담당자 확인 후</td><td class="l">500만 원을 넘으면 방문·서면 필요</td></tr>
+<tr><td class="h">우체국 방문</td><td class="l">국세환급금통지서와 신분증 지참</td><td>즉시</td><td class="warn">지급요구일부터 1년이 지나면 불가</td></tr>
+</table>
+</div>
+<p class="pc-cap">국세기본법 제51조·제54조, 같은 법 시행령 제37조 기준. 20만 원 이하이고 지급 결정 후 1년이 지나면 납부 고지 세금에 충당될 수 있다(제51조 제8항).</p>
+<p>체납 국세가 있으면 환급금이 그쪽으로 먼저 간다. 납부 고지 세금과 자진납부 세금에 대한 충당은 납세자 동의가 필요하지만, 체납 국세와 강제징수비는 동의 없이도 충당된다. 조회 화면의 금액보다 통장에 찍히는 금액이 적을 수 있는 이유다. 충당 후 남은 금액이 20만 원 이하인 경우에는 지급 결정 후 1년이 지나면 납부 고지 세금에 충당되고, 이때는 동의한 것으로 본다. 금액이 작다고 방치하면 사라지는 경로가 하나 더 있는 셈이다.</p>
+<p>여기서 가장 많이 나오는 오해가 연말정산이다. 회사가 연말정산으로 돌려준 돈은 국세청이 회사를 거쳐 지급한 것이라 '국세환급금 찾기' 화면에 뜨지 않는다. 조회해도 0원이 나오는 게 정상이다. 내 연말정산 결과는 홈택스의 지급명세서 조회에서 확인해야 한다. 반대로 종합소득세를 신고했거나 부가세를 냈다가 돌려받을 돈이 생긴 경우, 그리고 근로장려금·자녀장려금을 신청했는데 계좌 오류로 반송된 경우는 이 화면에서 잡힌다.</p>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQxpoR8THnrcjnSwkk0iRlE36YiKHvNUDzdZGUOlLVBgFRr5hY8tkDgY0EePX5VsZTuckZZqRk4oTnnHpqgBBaA3HAoX3KrgAK3hBqui5f3g6KdhkVqKP0b9Nopi1A_-Spp-Rr6yH_B4vMFpHCDKzqfCiLRrNzEnumXCSZB20tusodtcJ01JD_Gjj93DeQ/s1600/chart-gukgo.png" alt="2019년부터 2025년까지 국고로 귀속된 국세환급금 막대그래프" style="width:100%;height:auto;border-radius:10px;margin:12px 0 4px;">
+<p class="pc-cap">2025년에만 46억 원이 국고로 넘어갔다. 전년 24억 원보다 91.7% 늘어난 최근 7년 최대치다. 안내를 강화했는데도 늘었다.</p>
+<p>이 숫자가 늘어난 이유는 안내가 부족해서만은 아니다. 2025년 미수령환급금 지급률은 74.5%로 최근 7년 중 가장 낮았다. 지급 대상 3,252억 원 가운데 2,424억 원만 주인을 찾았다는 뜻이다. 안내를 받고도 계좌를 등록하지 않거나, 이사·폐업으로 연락이 끊긴 경우가 쌓인다.</p>
+<h2>시효는 언제부터 세는가, 기산점이 다르면 날짜가 바뀐다</h2>
+<p>소멸시효를 이야기할 때 가장 많이 틀리는 것이 시작점이다. 네 곳 모두 '발생일부터 3년'처럼 단순하지 않다. 법이 정한 기산점과 기관이 안내하는 기준일이 다르고, 안내문을 받은 날부터라고 착각하는 경우도 많다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>구분</th><th>시효가 도는 시작점</th><th>헷갈리는 지점</th></tr>
+<tr><td class="h">건강보험</td><td class="l">과오납한 날 또는 권리를 행사할 수 있게 된 때</td><td class="l">안내문을 받은 날이 아님</td></tr>
+<tr><td class="h">국세</td><td class="l">권리를 행사할 수 있는 때(통지서의 지급요구일과 다를 수 있음)</td><td class="l">안내·통지로 시효가 중단되지 않음</td></tr>
+<tr><td class="h">카드 포인트</td><td class="l">적립 시점부터 60개월이 기본</td><td class="l">1~3년짜리 포인트는 더 빨리 끝남</td></tr>
+<tr><td class="h">통신</td><td class="l">공식 기산점 표기 없음</td><td class="l">해지·번호이동 시점을 기준으로 보는 것이 안전</td></tr>
+</table>
+</div>
+<p class="pc-cap">국민건강보험법 제91조, 국세기본법 제54조, 여신금융협회 안내, 스마트초이스 안내를 대조한 결과다.</p>
+<h2>카드 포인트, 5년은 기본값일 뿐이다</h2>
+<p>카드 포인트는 카드사마다 흩어져 있지만 여신금융협회의 통합조회 한 곳에서 모두 보인다. 조건은 단순하다. <strong>1포인트당 1원</strong>, <strong>1포인트부터</strong> 본인 계좌로 입금 신청이 된다. 카드사별 하루 1회, 신청 시간은 00:30부터 23:30까지다. 23:30부터 00:30까지는 시스템 점검으로 막힌다.</p>
+<p>현금화되는 것은 카드사별 <strong>대표 포인트</strong>다. 신한 마이신한포인트, 삼성 보너스포인트, KB국민 포인트리, 현대 H-Coin, 롯데 L.POINT, 비씨 TOP포인트, 우리 위비WON꿀머니·모아포인트, 하나 하나머니, NH농협 NH포인트, 씨티 씨티포인트, 우체국 우체국포인트까지 11곳이다. 제휴 포인트처럼 1포인트가 1원이 아니거나 사용처가 정해진 포인트는 목록에 없고, 그건 해당 카드사에 문의해야 한다.</p>
+<p>현대카드는 한 단계가 더 있다. M포인트는 그대로 입금되지 않고 H-Coin으로 전환해야 하는데, 1M포인트가 H-Coin 3분의 2로 바뀐다. 현금화보다 M포인트몰에서 쓰는 편이 유리한 경우가 생기는 이유다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>카드사</th><th>입금 시점</th><th>신청 가능 시간</th></tr>
+<tr><td class="h">비씨·신한·우리·KB국민·NH농협</td><td class="ok">실시간</td><td>00:30~23:30</td></tr>
+<tr><td class="h">현대</td><td>실시간</td><td>08:00~23:00</td></tr>
+<tr><td class="h">하나</td><td>실시간</td><td>06:00~22:00<br><span class="sub">1만 원 이상 신청 건</span></td></tr>
+<tr><td class="h">삼성·씨티·우체국·롯데</td><td>익영업일</td><td>00:30~23:30</td></tr>
+</table>
+</div>
+<p class="pc-cap">여신금융협회 카드포인트 통합조회 안내 기준. 신청 시간을 벗어나면 다음 영업일로 넘어간다.</p>
+<p>유효기간은 보통 5년(60개월)이지만 확정값이 아니다. 여신금융협회도 "포인트 제공사와 종류에 따라 1~3년 또는 무제한인 경우도 있다"고 안내한다. 그래서 통합조회 화면에서 <strong>소멸 예정 금액과 소멸 예정 월</strong>을 같이 봐야 한다. 잔액만 보고 "아직 5년 남았다"고 판단하면 1년짜리 포인트를 놓친다.</p>
+<p>연말에 유독 많이 잡히는 이유도 여기에 있다. 12월 31일에 일괄 소멸하는 구조가 아니라, 5년 전 12월에 적립한 포인트가 해마다 12월에 만료되기 때문이다. 2021년 12월에 쌓인 포인트는 2026년 12월이 마지막이다. 신청이 완료되면 포인트는 즉시 차감되고 취소·정정이 되지 않으므로, 소멸이 가까운 카드사부터 신청하는 편이 안전하다.</p>
+<p>소멸을 아예 막는 방법도 있다. 카드사 앱에서 포인트 자동사용을 설정해 두면 결제할 때 보유 포인트가 먼저 차감된다. 소멸 예정 금액이 몇백 원 수준이면 현금화하는 수고보다 자동사용 설정이 실용적이다. 다만 자동사용도 결제가 있어야 작동하므로, 카드를 거의 쓰지 않는 사람은 통합조회에서 직접 신청하는 쪽이 빠르다.</p>
+<p>한 가지 더 있다. 카드 포인트는 카드를 해지한 뒤에도 일정 기간 남아 있는 경우가 있다. 카드를 정리한 사람이라면 통합조회에서 잔액이 잡히는지 한 번 더 확인해 볼 만하다. 확인은 1년에 한 번, 12월에 하면 충분하다. 12월 말에 한 번 보면 새해에 잊지 않는다.</p>
+<h2>통신비 미환급금, 63만 건이 남아 있는 이유</h2>
+<p>휴대폰이나 인터넷을 해지하거나 번호를 옮길 때, 정산이 끝난 뒤에도 돈이 남는 경우가 있다. 요금 할인이 늦게 반영되거나, 자동이체가 한 번 더 빠져나가 이중 납부가 되거나, 가입할 때 맡긴 보증금을 돌려받지 못한 채 계약이 끝나기 때문이다. 이 돈을 모아 조회하고 환급해 주는 곳이 한국통신사업자연합회가 위탁 운영하는 스마트초이스(smartchoice.or.kr)다.</p>
+<p>대상은 KT, SK텔레콤, LG유플러스, SK브로드밴드의 유·무선 서비스다. 알뜰폰을 썼다면 그 알뜰폰이 빌려 쓴 망의 통신사를 선택하면 함께 조회된다. 어느 망이었는지 기억나지 않으면 세 통신사를 차례로 선택하면 된다. 결과는 전화번호별이 아니라 <strong>주민등록번호 기준 통신사별 합산 금액</strong>으로 나온다. 어느 번호에서 생긴 돈인지 알고 싶으면 해당 통신사 고객센터에 물어야 한다.</p>
+<p>이용 시간이 정해져 있다는 점이 실무에서 가장 자주 발목을 잡는다. 조회는 <strong>오전 9시부터 오후 8시까지, 일요일과 공휴일 제외</strong>다. 토요일은 된다. 퇴근하고 밤에 처리하려다 화면이 열리지 않아 포기하는 경우가 많은 이유다. 회원가입 없이 이름과 주민등록번호만으로 조회되고, 환급 신청 단계에서만 회원가입과 본인인증이 필요하다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>조회가 제한되는 경우</th><th>대신 할 일</th></tr>
+<tr><td class="l">법인 가입자</td><td class="l">해지한 통신사 고객센터로 문의</td></tr>
+<tr><td class="l">만 14세 미만 가입자, 가명 가입자</td><td class="l">명의자 확인 후 통신사 고객센터</td></tr>
+<tr><td class="l">외국인 가입자</td><td class="l">통신사 고객센터 또는 지점</td></tr>
+<tr><td class="l">명의도용방지 서비스 가입자</td><td class="l">서비스 해지 후 조회하거나 통신사에 문의</td></tr>
+</table>
+</div>
+<p class="pc-cap">스마트초이스 안내 기준. 실명확인과 동시에 조회되므로 이 경우에는 온라인 조회가 막힌다.</p>
+<p>규모는 작지 않다. 2026년 6월 말 기준 통신 3사의 미환급금은 30억 6,000만 원, 63만 965건이었다. SK텔레콤 14억 4,000만 원, LG유플러스 10억 원, KT 6억 2,000만 원 순이다. 더 답답한 것은 신청률이다. 2022년부터 2026년 6월까지 조회는 214만 9,745건 있었는데 환급 신청은 1만 5,963건으로, <strong>조회의 0.7%</strong>에 그쳤다. 한 사람이 여러 번 조회한 것을 감안해도 신청까지 이어지는 비율이 낮다는 뜻이다.</p>
+<p>기한은 공식 안내에 적혀 있지 않다. 스마트초이스와 통신사 어느 페이지에도 신청 기한이 명시돼 있지 않다는 것이 2026년 12월 13일 확인 결과다. 다만 민법·상법상 채권의 소멸시효는 5년이고, 통신사들은 이동통신 과오납금을 시효와 무관하게 지급하는 관행을 유지해 왔다. 기한이 없다고 단정할 근거도, 5년이 지나도 반드시 받을 수 있다는 근거도 없으니 조회되면 바로 신청하는 쪽이 맞다. 조회가 안 되는 오래된 건은 해지 연도를 알려 주고 통신사에 직접 확인해야 한다.</p>
+<p>실제 금액은 생각보다 크다. 방송통신위원회 소비자 상담 사례에는 해지 정산을 마친 다음 달 자동이체가 중복 출금돼 4만 8,340원이 과오납된 건이 있다. 한국통신사업자연합회가 안내한 사례로는 번호이동 뒤 단말기 할부보증보험료 잔여액과 중복 납부액 3만 5,000원을 비대면으로 돌려받은 경우가 있다. 1인당 평균 수령액은 20만 원 안팎이다.</p>
+<h2>공통 원칙 세 가지, 이 셋만 어겨도 사기를 당한다</h2>
+<p>네 곳의 안내문을 나란히 놓으면 같은 문장이 반복된다. 첫째, <strong>조회와 신청은 무료</strong>다. 수수료를 받고 대신 찾아준다는 말은 그 자체로 사기다. 둘째, <strong>본인 명의 계좌</strong>로만 들어온다. 가족 계좌로 받으려면 서류와 창구를 거쳐야 하고, 전화로 "가족 계좌로 넣어드리겠다"고 하는 곳은 없다. 셋째, <strong>조회와 신청은 다르다</strong>. 정부24에서 금액이 보여도 신청 버튼이 없는 항목은 소관 기관 창구로 가야 한다.</p>
+<p>정부24의 '미환급금 조회'는 이 셋을 한 화면에서 확인하는 용도로 가장 효율적이다. 국세, 지방세, 보관금·송달료, 건강보험, 국민연금, 유료방송, 통신 <strong>7종</strong>이 한 번에 뜬다. 이 가운데 국세·건강보험·국민연금 3종은 화면에서 바로 신청까지 되고, 나머지 4종은 조회만 된다.</p>
+<p>처음 이용하면 인증에서 한 번 막힌다. 간편인증에 등록된 번호가 예전 번호이거나, 공동인증서가 만료된 경우다. 통신사 앱에서 간편인증을 다시 발급받거나 주민센터에서 인증서를 갱신하면 되고, 그 뒤로는 1분 안에 조회가 끝난다. 인증만 되면 매달 들어갈 필요도 없다. 연말과 1월 초에 한 번씩만 확인해도 놓치는 금액이 크게 줄어든다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>항목</th><th>정부24 조회</th><th>신청 창구</th></tr>
+<tr><td class="h">국세 미환급금</td><td class="ok">조회+신청</td><td class="l">홈택스·손택스·세무서</td></tr>
+<tr><td class="h">건강보험 미환급금</td><td class="ok">조회+신청</td><td class="l">건보공단 홈페이지·앱·지사</td></tr>
+<tr><td class="h">국민연금 과오납금</td><td class="ok">조회+신청</td><td class="l">건보공단(위탁 처리)</td></tr>
+<tr><td class="h">지방세 환급금</td><td>조회만</td><td class="l">위택스</td></tr>
+<tr><td class="h">보관금·송달료</td><td>조회만</td><td class="l">관할 법원</td></tr>
+<tr><td class="h">유료방송 미환급금</td><td>조회만</td><td class="l">한국정보통신진흥협회 조회 화면</td></tr>
+<tr><td class="h">통신 미환급금</td><td>조회만</td><td class="l">스마트초이스·통신사</td></tr>
+</table>
+</div>
+<p class="pc-cap">행정안전부 정부24 '미환급금 조회' 안내 기준(2026년 9월 2일 최종 수정). 조회 화면에서 '없음'이 나와도 기관별로 한 번 더 확인할 항목이 있다.</p>
+<h2>사칭 문자를 거르는 다섯 가지 신호</h2>
+<p>환급금은 사기의 단골 소재다. 국민건강보험공단은 "문자에 인터넷 주소를 포함한 환급금 신청 안내는 하지 않는다"고 공지했고, 한국통신사업자연합회도 전화나 팩스로 개인정보를 요구하지 않는다고 밝힌다. 국세청은 이미 결정된 미수령 환급금을 공식 채널에서 무료로 조회할 수 있는데 "수수료를 내면 대신 찾아준다"고 하면 그 자체가 사기라고 안내한다.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>정상 안내</th><th>사칭 신호</th></tr>
+<tr><td class="l">공식 앱·홈페이지에서 직접 조회하라고 안내</td><td class="l">문자에 붙은 링크를 눌러 신청하라고 요구</td></tr>
+<tr><td class="l">본인 명의 계좌만 등록 가능</td><td class="l">가족·제3자 계좌로 받아 주겠다고 제안</td></tr>
+<tr><td class="l">수수료 없음</td><td class="l">선수수료, 보증금, 인증비를 먼저 요구</td></tr>
+<tr><td class="l">주민등록번호는 조회 화면에 직접 입력</td><td class="l">전화로 주민등록번호·계좌 비밀번호·인증번호 요구</td></tr>
+<tr><td class="l">원격제어 앱 설치를 요구하지 않음</td><td class="l">원격제어·화면공유 앱 설치를 유도</td></tr>
+</table>
+</div>
+<p class="pc-cap">네 기관의 공식 주의 안내를 한 표로 묶었다. 하나라도 걸리면 링크를 누르지 말고 주소창에 기관 주소를 직접 입력한다.</p>
+<p>특히 <strong>원격제어 앱</strong>은 조회 화면을 그대로 보여 주며 "대신 신청해 준다"고 접근하는 수법에 쓰인다. 화면을 공유하는 순간 인증번호와 계좌가 모두 넘어간다. 환급금 조회는 혼자, 공식 앱에서, 5분이면 끝나는 일이다. 누군가의 도움이 필요한 절차가 아니다.</p>
+<p>이미 링크를 눌렀다면 순서가 있다. 앱을 지우고, 결제 내역과 로그인 기록을 확인하고, 금융회사에 계좌 지급정지를 요청한다. 문자는 불법스팸대응센터(국번 없이 118)에 신고하면 되고, 보이스피싱 피해라면 112와 금융감독원 1332로 상담할 수 있다. 신고할 때 문자 원본과 발신번호를 지우지 말고 남겨 두어야 한다.</p>
+<h2>경계값, 하루 차이로 갈리는 네 가지 경우</h2>
+<p>시효는 넉넉해 보이지만 계산해 보면 다르다. 오늘을 2026년 12월 13일로 두고 네 가지 경우를 정리했다.</p>
+<div class="pc-case">
+<p class="who">① 2023년 12월 31일 발생한 건강보험 환급금</p>
+<p>3년을 채우는 날이 2026년 12월 31일이다. 오늘부터 <strong>18일</strong> 남았다. 공단 앱에서 조회되고 금액이 1,000원 이하여도 신청하면 받을 수 있다. 이 기간을 넘기면 권리가 소멸하고 금액은 건보 재정으로 넘어간다.</p>
+</div>
+<div class="pc-case">
+<p class="who">② 2021년 12월 15일 지급 결정된 국세환급금</p>
+<p>5년이 되는 날이 2026년 12월 15일이다. <strong>이틀 뒤</strong>다. 지급요구일로부터 1년이 지났다면 우체국에서는 받을 수 없고, 손택스에서 지급요청을 눌러 재결정을 받아야 한다. 재결정 전에 시효가 끝나면 국고로 귀속된다.</p>
+</div>
+<div class="pc-case">
+<p class="who">③ 2021년 12월에 적립된 카드 포인트</p>
+<p>60개월이 지나 2026년 12월이 소멸 예정 월이다. 잔액이 1,000포인트라면 1,000원이 된다. 금액이 작아 방치되기 쉽지만, 카드사 8곳 합계로 보면 5년에 5,018억 원이 이렇게 사라졌다. 신청은 1포인트부터 되고 취소가 안 되므로 소멸이 가까운 카드사부터 처리한다.</p>
+</div>
+<div class="pc-case">
+<p class="who">④ 2016년에 해지한 통신 회선</p>
+<p>공식 안내에 기한이 없어 "아직 되겠지"라고 생각하기 쉽다. 하지만 조회는 통신사가 보관 중인 데이터 범위 안에서만 된다. 업계 설명으로는 10년 이상 된 건 중 상당수가 이미 신원을 확인할 수 없는 상태다. 조회가 안 되면 해지 연도를 알려 주고 통신사 고객센터에 직접 확인해야 한다.</p>
+</div>
+<h2>오늘 12분, 확인하는 순서</h2>
+<p>순서는 시효가 짧은 곳에서 긴 곳으로 간다. 조회만 하고 끝내면 의미가 없으므로, 각 단계마다 신청까지 마치는 것을 목표로 한다.</p>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2YgtviMhp6h_0WPEhBRiBlYlcrizH6ENIQj720S5mNHKxyDnmX_fC_BdXZ92nlnnP6zmoP6Ge1rn8Fv_yT6jwTUa9wrIpqqAsTreIkk1IZGkhdOatNJf63Wtp2NxRLL3KYcJClmhw-H1dx_75XZez0kfn1_4O61VenUxTo8XRYpd224Hyi0Keu6DV4LJ8/s1600/illust-action.png" alt="스마트폰 체크리스트와 동전이 든 봉투 일러스트" style="width:100%;height:auto;border-radius:10px;margin:12px 0 4px;">
+<p class="pc-cap">조회, 신청, 입금 확인의 세 단계. 조회 화면에서 금액을 봤다면 그 자리에서 신청까지 눌러야 한다. 그림은 돈되는노트 제작.</p>
+<div class="pc-step">
+<span class="no">1단계 · 3분</span>
+<p>정부24 '미환급금 조회'에 간편인증으로 들어가 7종을 한 번에 본다. 이 화면에서 국세·건강보험·국민연금 금액이 보이면 그 자리에서 신청까지 진행한다.</p>
+</div>
+<div class="pc-step">
+<span class="no">2단계 · 2분</span>
+<p>건강보험25시 앱을 열고 메인 화면의 '신청 가능한 환급금' 건수를 확인한다. 병원비를 많이 낸 해가 있다면 본인부담상한액 초과금 항목을 따로 연다. 지급동의계좌도 이때 등록해 둔다.</p>
+</div>
+<div class="pc-step">
+<span class="no">3단계 · 2분</span>
+<p>카드포인트 통합조회(cardpoint.or.kr)에서 본인인증 후 카드사별 잔액과 소멸 예정 월을 확인하고, 소멸이 가까운 카드사부터 계좌입금을 신청한다. 23:30 이후에는 신청이 막힌다.</p>
+</div>
+<div class="pc-step">
+<span class="no">4단계 · 2분</span>
+<p>스마트초이스에서 이름과 주민등록번호로 통신 미환급액을 조회한다. 오전 9시부터 오후 8시 사이여야 한다. 금액이 있으면 회원가입 후 본인 계좌로 신청한다.</p>
+</div>
+<div class="pc-step">
+<span class="no">5단계 · 3분</span>
+<p>홈택스에서 국세환급금을 조회하고 환급계좌를 '모든 세목'으로 신고한다. 1년이 지난 건은 지급요청을 눌러 재결정을 받는다. 이 단계까지 마치면 내년에 생길 환급금은 자동으로 들어온다.</p>
+</div>
+<p>단계마다 신청 완료 화면을 캡처해 두면 좋다. 입금이 안 될 때 문의할 근거가 되고, 다음 해에 같은 화면을 찾아 헤매지 않아도 된다. 특히 통신과 국세는 신청 후 처리 주체가 달라서, 완료 화면이 없으면 어디까지 진행됐는지 확인하기 어렵다. 12분을 쓰고 나면 다음 확인은 1년 뒤로 미뤄도 된다. 그사이 생긴 돈은 계좌를 등록해 둔 곳으로 자동으로 들어온다.</p>
+<h2>자주 받는 질문 세 가지</h2>
+<div class="pc-faq">
+<p class="q">Q1. 소멸시효가 지난 환급금도 찾을 수 있나요?</p>
+<p>원칙적으로 없습니다. 건강보험은 3년이 지나면 권리가 소멸해 건보 재정으로, 국세는 5년이 지나면 국고로 귀속됩니다. 다만 통신 미환급금은 공식 안내에 기한이 적혀 있지 않아 사업자 확인이 필요하고, 국세는 시효가 끝났더라도 착오 납부에 대한 경정청구처럼 별도 절차가 남아 있는 경우가 있습니다. 조회 화면에 안 나온다고 바로 포기하지 말고 관할 기관에 한 번은 물어보는 편이 낫습니다.</p>
+<p class="q">Q2. 수수료를 받고 대신 찾아주는 업체를 이용해도 되나요?</p>
+<p>필요 없습니다. 네 곳 모두 공식 창구에서 무료로 조회·신청되고, 본인 인증만 하면 5분 안에 끝납니다. 선수수료나 성공 보수를 요구하는 업체는 사칭이거나 개인정보를 목적으로 합니다. 국세청과 건보공단 모두 "수수료를 내고 대신 찾아준다"는 안내는 사기라고 명시하고 있습니다.</p>
+<p class="q">Q3. 부모님 환급금을 제 계좌로 받을 수 있나요?</p>
+<p>건강보험은 가능하지만 절차가 있습니다. 30만 원 이하를 가족 계좌로 받으려면 지급신청서와 가족관계증명서가 필요하고, 30만 원을 넘으면 위임장과 신분증 사본이 더해집니다. 제3자 계좌는 방문이나 우편으로만 접수됩니다. 반면 카드 포인트와 통신 미환급금은 명의자 본인 계좌만 허용되고, 국세도 본인 계좌 등록이 원칙입니다. 명의자가 직접 조회하는 것이 가장 빠릅니다.</p>
+</div>
+<div class="pc-links">
+<p><strong>같이 보면 좋은 글</strong></p>
+<p>· <a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-money-changes-top6.html">2027년 1월부터 달라지는 월급·4대보험 제도 6가지</a><br>
+· <a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-housing-savings-deduction-300.html">2027년 청약 소득공제 300만 원, 실제 환급액은 얼마인가</a><br>
+· <a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-transit-deduction-40-abolished.html">2027년 대중교통 소득공제 40% 폐지, 월급에서 얼마 더 빠지나</a><br>
+· <a href="https://turtlepark88-lab.github.io/tax-calc/">2027년 연말정산 절세 계산기</a> · <a href="https://turtlepark88-lab.github.io/">돈되는노트 계산기 모음</a></p>
+</div>
+<div class="pc-notice">
+<p><strong>확인한 공식 자료</strong> (2026년 12월 13일 기준)</p>
+<p class="pc-src">
+· 국민건강보험법 제91조(시효) — 국가법령정보센터, 시행 2026. 11. 27., 법률 제21687호<br>
+· 국세기본법 제51조·제54조, 같은 법 시행령 제37조 — 국가법령정보센터, 시행 2026. 10. 2.<br>
+· 국민건강보험공단 보험료 환급금·본인부담상한제 안내 — <a href="https://www.nhis.or.kr">nhis.or.kr</a><br>
+· 여신금융협회 카드포인트 통합조회·계좌입금 안내 — <a href="https://www.cardpoint.or.kr">cardpoint.or.kr</a><br>
+· 한국통신사업자연합회 통신 미환급액 조회 — <a href="https://www.smartchoice.or.kr/smc/service/refund.do">smartchoice.or.kr</a><br>
+· 국세 미수령 환급금 조회 — <a href="https://openservice.go.kr/refundInquiry">openservice.go.kr</a>, <a href="https://hometax.go.kr">hometax.go.kr</a><br>
+· 행정안전부 정부24 미환급금 조회 — <a href="https://www.gov.kr">gov.kr</a>
+</p>
+<p style="font-size:12.5px;color:#7b8794;margin:10px 0 0;">이 글의 수치는 기관 발표와 법령 원문을 기준으로 했고, 추정한 부분은 본문에 그렇게 표시했습니다. 제도와 금액은 고시·법령 개정에 따라 달라질 수 있으므로 신청 전 해당 기관 안내를 한 번 더 확인하세요. 2026년 12월 13일 작성, 돈되는노트.</p>
+</div>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "소멸시효가 지난 환급금도 찾을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "원칙적으로 찾을 수 없습니다. 건강보험 환급금은 3년(국민건강보험법 제91조), 국세환급금은 5년(국세기본법 제54조)이 지나면 권리가 소멸합니다. 통신 미환급금만 공식 안내에 기한이 적혀 있지 않아 통신사 확인이 필요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "수수료를 받고 대신 찾아주는 업체를 이용해도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이용할 필요가 없습니다. 네 곳 모두 정부·협회 공식 창구에서 수수료 0원으로 조회와 신청이 되고, 본인 인증만 하면 5분 안에 끝납니다. 선수수료나 성공 보수를 요구하면 사칭입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "부모님 환급금을 제 계좌로 받을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "건강보험은 가족 계좌 수령이 가능하지만 30만 원 이하는 지급신청서와 가족관계증명서, 30만 원 초과는 위임장과 신분증 사본이 필요합니다. 카드 포인트와 통신 미환급금은 명의자 본인 계좌만 허용되고 국세도 본인 계좌 등록이 원칙입니다."
+      }
+    }
+  ]
+}
+</script>
