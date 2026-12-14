@@ -1,0 +1,1548 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b3b5c">
+<title>신차·중고차 현금 vs 카드 vs 자동차대출 계산기 | 프로모션·오토캐시백 포함 | 돈되는노트</title>
+<meta name="description" content="신차·중고차를 살 때 현금납입, 신용카드(일시불·할부 오토캐시백), 자동차대출(은행 오토론·캐피탈·중고차대출) 중 무엇이 실제로 얼마나 싼지 계산합니다. 취득세·공채·등록비, 제조사 프로모션 할인, 중고차 소득공제 10%, 예금 기회비용(세후 15.4%)까지 넣고 실질 총비용을 비교합니다.">
+<meta name="keywords" content="자동차 구매 계산기, 신차 현금 카드 대출 비교, 오토캐시백 계산, 자동차 할부 계산기, 자동차대출 이자 계산, 중고차 취득세, 자동차 취득세 7%, 공채 할인, 중고차 소득공제 10%, 신차 프로모션 할인, 카드 무이자 할부 신차, 은행 오토론 금리">
+<meta name="author" content="돈되는노트">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://turtlepark88-lab.github.io/car-calc/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="돈되는노트">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="신차·중고차 현금 vs 카드 vs 자동차대출 계산기 | 돈되는노트">
+<meta property="og:description" content="프로모션 할인·오토캐시백·취득세·중고차 소득공제까지 넣고, 현금·카드·대출 중 실질 총비용이 가장 낮은 방법을 숫자로 확인하세요.">
+<meta property="og:url" content="https://turtlepark88-lab.github.io/car-calc/">
+<meta property="og:image" content="https://turtlepark88-lab.github.io/car-calc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="신차·중고차 현금 vs 카드 vs 자동차대출 계산기 | 돈되는노트">
+<meta name="twitter:description" content="취득세 7%·공채·등록비에 오토캐시백 1.3%, 은행 오토론 5.95%, 중고차 소득공제 10%까지. 결제 방법에 따라 총비용이 얼마나 벌어지는지 계산합니다.">
+<meta name="twitter:image" content="https://turtlepark88-lab.github.io/car-calc/og.png">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "신차·중고차 현금 vs 신용카드 vs 자동차대출 비교 계산기",
+  "url": "https://turtlepark88-lab.github.io/car-calc/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "신차·중고차 구매 시 현금납입, 신용카드 일시불·할부(오토캐시백), 자동차대출(은행 오토론·캐피탈·중고차대출)을 취득세·공채·등록비, 제조사 프로모션 할인, 중고차 소득공제 10%, 예금 기회비용(세후 15.4%)까지 반영해 실질 총비용으로 비교하는 무료 계산기.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "publisher": { "@type": "Organization", "name": "돈되는노트", "url": "https://goldmoneytree-us.blogspot.com/" }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "신차를 카드로 결제하면 오토캐시백을 얼마나 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026년 12월 카드사 공개 기준으로 일시불 오토캐시백은 결제금액의 0.6~1.7%입니다. 하나카드 1.3%(선입금, 300만원 이상), 롯데카드 1.4%(선입금, 100만원 이상), 우리카드 1.3%(선입금, 1,000만원 이상), KB국민카드 1.3%, 삼성카드 1.0%, 신한카드 0.6%(500만원 이상), NH농협카드 1.5%(2,000만원 이상) 수준입니다. 다만 캐시백은 차량 대금에만 붙고 취득세·등록비에는 붙지 않으며, 카드 할부로 결제하면 캐시백이 적용되지 않는 카드사가 많습니다. 하나카드는 최대 500만원까지만 지급하고, 선입금 방식은 가상계좌에 돈을 먼저 넣어 특별한도를 만든 뒤 결제해야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "중고차를 사면 취득세와 연말정산 소득공제는 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "중고차 취득세도 신차와 같은 세율입니다. 비영업용 승용차는 과세표준의 7%, 경차는 4%이고, 과세표준은 실제 거래가와 시가표준액 중 큰 금액입니다. 2,000만원짜리 승용 중고차면 취득세가 140만원이고, 1,600cc 미만은 공채 매입이 면제됩니다. 연말정산에서는 중고차 구입금액의 10%를 신용카드 등 사용금액에 넣을 수 있습니다. 여기에 결제수단별 공제율(신용카드 15%, 체크카드·현금영수증 30%)을 곱하고, 공제액은 기본한도 300만원(총급여 7,000만원 이하) 안에서 인정됩니다. 2,000만원을 현금영수증으로 결제하면 사용금액 200만원의 30%인 60만원이 소득공제되어, 한계세율 15% 기준 9만원의 세금이 줄어듭니다. 신차 구입비는 소득공제 대상이 아니고, 개인 간 직거래는 현금영수증이 발급되지 않아 제외됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "자동차대출과 카드 할부 중 어느 쪽이 유리한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "금리만 보면 은행 오토론이 낮습니다. 2026년 12월 기준 KB 매직카대출 신차는 연 5.95~7.21%, 하나 원큐오토론은 CD 3개월 기준 연 5.33~6.23%, 신한 마이카는 연 5%대, 중고차는 하나은행 5.985%·KB캐피탈 5.4~16.9%입니다. 카드 할부는 KB국민카드 슬림할부가 3개월 3.0%·12개월 3.5%·24~60개월 4.9%, 현대카드 전용카드는 4~15개월 1.0%·20~60개월 5.7~5.9% 수준입니다. 다만 카드 할부는 DSR(총부채원리금상환비율) 규제에서 할부금융으로 분류돼 예외가 될 수 있고, 은행 대출은 취득세·등록비 같은 부대비용을 대출금에 넣을 수 없습니다. 중도상환수수료는 은행이 0.54~0.96%, 캐피탈이 0~2%로 3년이 지나면 대부분 사라집니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "현금으로 사는 게 항상 가장 싼가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "대부분 그렇지만 세 가지가 이를 뒤집습니다. 첫째, 무이자·저금리 할부입니다. 2026년 12월 그랜저는 60개월 무이자(선수율 20%), 기아 쏘렌토·카니발·K5 하이브리드는 48개월 무이자를 2,000~300대 한정으로 운영합니다. 이자는 0원인데 제조사 할인과는 중복되지 않습니다. 둘째, 오토캐시백입니다. 5,000만원을 1.3%로 결제하면 65만원을 돌려받는데, 현금으로 냈다면 이 돈을 받지 못합니다. 셋째, 기회비용입니다. 현금 5,000만원을 5년간 넣어 두면 세후 3.01%(예금 3.56%에서 이자소득세 15.4% 차감) 기준 약 800만원의 이자를 포기합니다. 반대로 할부·대출은 매달 돈이 나가므로 그만큼 예금 이자가 줄어듭니다. 이 계산기는 세 가지를 모두 현재가치로 환산해 비교합니다."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#101b2d;
+    --ink-soft:#4b5b70;
+    --line:#dde4ee;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --brand:#0b3b5c;
+    --brand-2:#0f7a6c;
+    --accent:#1f6feb;
+    --win:#0f7a6c;
+    --win-bg:#e8f6f1;
+    --warn:#8a5a00;
+    --warn-bg:#fff8e8;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(16,27,45,.06), 0 8px 24px rgba(16,27,45,.06);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    line-height:1.55; font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1100px; margin:0 auto; padding:0 16px}
+  main.wrap{padding:22px 16px 40px}
+
+  /* ---------- header ---------- */
+  header.site{
+    background:linear-gradient(135deg,#0b3b5c 0%,#0d4f66 55%,#0f7a6c 100%);
+    color:#fff; padding:22px 0 18px;
+  }
+  .brand{display:flex; align-items:center; gap:12px; color:#fff; text-decoration:none}
+  .brand:hover{text-decoration:none}
+  .brand .mark{
+    width:44px; height:44px; flex:0 0 44px; border-radius:12px;
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.35);
+    display:grid; place-items:center; font-weight:800; font-size:19px; letter-spacing:-.5px;
+  }
+  .brand .name{font-size:19px; margin:0; font-weight:800; letter-spacing:-.4px; line-height:1.3}
+  .brand .name .sub{display:block; font-weight:600; font-size:13px; opacity:.85; letter-spacing:0; margin-top:3px}
+  .brand .go{font-size:12px; opacity:.8; white-space:nowrap; border-bottom:1px dotted rgba(255,255,255,.5); margin-left:auto}
+  .tagline{margin:12px 0 0; font-size:13.5px; color:#dbe8f2; word-break:keep-all; line-height:1.7}
+  .tagline b{color:#fff}
+  header.site nav.pagenav{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px}
+  header.site nav.pagenav a{
+    color:#fff; font-size:12.5px; font-weight:700; padding:6px 11px; border-radius:999px;
+    background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22);
+  }
+  header.site nav.pagenav a:hover{background:rgba(255,255,255,.2); text-decoration:none}
+  @media (max-width:640px){
+    .brand .name{font-size:16px}
+    .brand .go{display:none}
+    .tagline{font-size:12.5px}
+  }
+
+  h1.page{font-size:24px; line-height:1.4; letter-spacing:-.6px; margin:0 0 8px; word-break:keep-all}
+  p.intro{margin:0 0 18px; color:var(--ink-soft); font-size:14px; word-break:keep-all}
+  p.intro strong{color:var(--ink)}
+
+  /* ---------- tabs ---------- */
+  .tabs{display:flex; gap:8px; margin:0 0 14px; border-bottom:1px solid var(--line); padding-bottom:0; flex-wrap:wrap}
+  .tabs button{
+    appearance:none; font:inherit; font-size:14.5px; font-weight:800; letter-spacing:-.3px; cursor:pointer;
+    background:transparent; border:none; border-bottom:3px solid transparent; color:#7a8798;
+    padding:10px 6px 11px; margin-bottom:-1px;
+  }
+  .tabs button[aria-selected="true"]{color:var(--brand); border-bottom-color:var(--brand-2)}
+  .tabs button:hover{color:var(--brand)}
+  .panel[hidden]{display:none}
+
+  /* ---------- presets ---------- */
+  .presets{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px}
+  .chip{
+    appearance:none; font:inherit; font-size:13px; font-weight:700; cursor:pointer;
+    border:1px solid var(--line); background:#fff; color:var(--ink-soft); border-radius:999px; padding:8px 13px;
+    word-break:keep-all;
+  }
+  .chip:hover{border-color:#bcd3e8; color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand); border-color:var(--brand); color:#fff}
+  .preset-note{font-size:11.5px; color:#7a8798; margin:-6px 0 13px; line-height:1.65; word-break:keep-all}
+  .preset-note a{font-weight:700; border-bottom:1px dotted #9db7cf}
+
+  /* ---------- layout / cards ---------- */
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:start}
+  .grid2.cmp{grid-template-columns:minmax(340px,380px) 1fr}
+  @media (max-width:920px){ .grid2, .grid2.cmp{grid-template-columns:1fr} }
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+  .form{padding:16px}
+  .form h2{font-size:15px; margin:0 0 12px; letter-spacing:-.3px}
+  .group{font-size:11.5px; font-weight:800; color:#7a8798; letter-spacing:.4px; margin:16px 0 8px; display:flex; justify-content:space-between; align-items:baseline; gap:8px}
+  .group:first-of-type{margin-top:0}
+  .group span.tag{font-weight:700; letter-spacing:0; color:#9aa7b8; font-size:11px; text-align:right}
+
+  .field{display:grid; grid-template-columns:1fr 132px; gap:10px; align-items:center; margin-bottom:9px}
+  .field > label{font-size:13.5px; color:var(--ink-soft)}
+  .field .hint{display:block; font-size:11.5px; color:#7a8798; margin-top:1px}
+  .field .hint.warn{color:#a4580a}
+  .inputwrap{position:relative; display:flex}
+  input.num, select.unit, select.sel{
+    font:inherit; font-size:14.5px; font-weight:600; font-variant-numeric:tabular-nums;
+    width:100%; padding:9px 26px 9px 10px; border:1px solid var(--line); border-radius:9px; background:#fff; color:var(--ink);
+    text-align:right;
+  }
+  select.unit{padding:9px 6px; text-align:center; cursor:pointer; padding-right:6px}
+  select.sel{text-align:left; padding:9px 8px; font-size:13px; cursor:pointer}
+  input.num:focus, select.unit:focus, select.sel:focus{outline:2px solid rgba(31,111,235,.35); outline-offset:1px; border-color:var(--accent)}
+  .unit-tail{position:absolute; right:9px; top:50%; transform:translateY(-50%); font-size:12px; color:#8a97a8; pointer-events:none}
+  .field.wide{grid-template-columns:1fr}
+  .field.wide .inputwrap{margin-top:4px}
+  .ratepick{display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:2px 0 10px}
+  .ratepick button{
+    appearance:none; font:inherit; font-size:11.5px; font-weight:700; cursor:pointer; line-height:1.35;
+    border:1px solid var(--line); background:#fff; color:var(--ink-soft); border-radius:9px; padding:8px 6px; text-align:left;
+  }
+  .ratepick button:hover{border-color:#bcd3e8}
+  .ratepick button[aria-pressed="true"]{background:#eef6f3; border-color:var(--brand-2); color:#0b5d51}
+  .ratepick b{display:block; font-size:12.5px; color:inherit}
+  .ratepick span{display:block; font-size:10.5px; font-weight:600; color:#8a97a8; margin-top:2px}
+  .check{display:flex; gap:9px; align-items:flex-start; margin:10px 0 2px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:#f9fbfe}
+  .check input{margin:3px 0 0; width:16px; height:16px; flex:0 0 16px; accent-color:var(--brand)}
+  .check label{font-size:13px; font-weight:700; color:var(--ink)}
+  .check .hint{display:block; font-size:11.5px; font-weight:500; color:#7a8798; margin-top:2px}
+  .resetrow{display:flex; justify-content:space-between; align-items:center; margin-top:12px; gap:8px}
+  .resetrow .now{font-size:11.5px; color:#7a8798}
+  .mini{appearance:none; border:none; background:transparent; color:#7a8798; font:inherit; font-size:12.5px; cursor:pointer; text-decoration:underline; padding:6px 2px}
+  .mini:hover{color:var(--brand)}
+
+  .acqbox{display:grid; gap:6px; background:#f9fbfe; border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:12.5px; margin-bottom:10px}
+  .acqbox div{display:flex; justify-content:space-between; gap:8px}
+  .acqbox span{color:var(--ink-soft)}
+  .acqbox b{font-variant-numeric:tabular-nums; font-weight:700}
+  .acqbox .tot{border-top:1px dashed #dde4ee; padding-top:7px; font-weight:800}
+  .acqbox .tot b{font-size:13.5px; color:var(--brand)}
+
+  /* ---------- result summary ---------- */
+  .refund{background:linear-gradient(135deg,#0b3b5c 0%,#0d4f66 55%,#0f7a6c 100%); color:#fff; border-radius:var(--radius); padding:18px 18px 16px; box-shadow:var(--shadow)}
+  .refund .rl{font-size:12.5px; opacity:.88; font-weight:700; letter-spacing:-.2px}
+  .refund .rv{font-size:30px; font-weight:800; letter-spacing:-1.1px; font-variant-numeric:tabular-nums; margin:3px 0 2px; line-height:1.18; word-break:break-all}
+  .refund .rv small{font-size:15px; font-weight:700; margin-left:3px; opacity:.9; letter-spacing:0}
+  .refund .rsub{font-size:12.5px; opacity:.94; line-height:1.7}
+  .refund .rsub b{font-weight:800}
+  .mini-grid{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:12px 0 2px}
+  .mini-grid div{background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.22); border-radius:10px; padding:9px 10px}
+  .mini-grid span{display:block; font-size:11px; opacity:.85; font-weight:700}
+  .mini-grid b{display:block; font-size:15px; font-weight:800; font-variant-numeric:tabular-nums; margin-top:2px; word-break:break-all}
+  .mini-grid em{display:block; font-size:10.5px; font-style:normal; opacity:.8; margin-top:2px}
+
+  /* ---------- 4-way cards ---------- */
+  .cmp4{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0 4px}
+  @media (min-width:1280px){ .cmp4{grid-template-columns:repeat(4,1fr)} }
+  .mcard{border:1px solid var(--line); border-radius:12px; padding:12px 13px; background:#fff}
+  .mcard .mt{font-size:11.5px; font-weight:800; color:#7a8798; letter-spacing:-.1px}
+  .mcard .mv{font-size:19px; font-weight:800; letter-spacing:-.7px; font-variant-numeric:tabular-nums; margin:3px 0 1px; word-break:break-all}
+  .mcard .md{font-size:11px; color:#8a97a8; font-weight:700}
+  .mcard ul{list-style:none; margin:8px 0 0; padding:8px 0 0; border-top:1px dashed #e6edf5; display:grid; gap:4px}
+  .mcard li{display:flex; justify-content:space-between; gap:6px; font-size:11.5px; color:#7a8798}
+  .mcard li b{color:var(--ink); font-variant-numeric:tabular-nums; font-weight:700; white-space:nowrap}
+  .mcard.win{border:1.5px solid var(--brand-2); background:linear-gradient(180deg,#f3fbf8,#fff); box-shadow:0 0 0 3px rgba(15,122,108,.08)}
+  .mcard.win .mt{color:var(--brand-2)}
+  .mcard .flag{display:none; font-size:10px; font-weight:800; color:#fff; background:var(--brand-2); border-radius:5px; padding:1px 5px; margin-left:5px; vertical-align:1px}
+  .mcard.win .flag{display:inline-block}
+
+  /* ---------- breakdown ---------- */
+  .bd{margin-top:12px; overflow:hidden; background:#fff; border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+  .bd h3{margin:0; padding:13px 16px; font-size:13.5px; border-bottom:1px solid var(--line); letter-spacing:-.2px}
+  .bd h3 span{font-size:11.5px; color:#7a8798; font-weight:600; margin-left:6px}
+  .bd .scroll{overflow-x:auto}
+  table.bdt{width:100%; border-collapse:collapse; font-size:12.5px; font-variant-numeric:tabular-nums}
+  table.bdt th, table.bdt td{padding:8px 10px; border-bottom:1px solid #eef2f7; text-align:right; white-space:nowrap}
+  table.bdt th{font-size:11px; color:#7a8798; font-weight:700; background:#f9fbfe}
+  table.bdt th:first-child, table.bdt td:first-child{text-align:left; white-space:normal; min-width:104px}
+  table.bdt td.k{font-weight:700}
+  table.bdt td .sub{display:block; font-size:10.5px; color:#8a97a8; font-weight:500; white-space:normal}
+  table.bdt tfoot td{font-weight:800; border-top:1px solid var(--line); border-bottom:none; padding-top:9px}
+  table.bdt td.minus{color:#b4452b}
+  table.bdt td.plus{color:#0b5d51}
+  table.bdt tr.hl td{background:#f3fbf8}
+  table.bdt th.win{color:#0b5d51}
+
+  .copyrow{display:flex; justify-content:flex-end; margin-top:10px; gap:8px}
+  .copybtn{
+    appearance:none; font:inherit; font-size:12.5px; font-weight:800; cursor:pointer;
+    background:#fff; border:1px solid var(--line); color:var(--brand); border-radius:9px; padding:8px 13px;
+    box-shadow:var(--shadow);
+  }
+  .copybtn:hover{border-color:#bcd3e8}
+  .copybtn.done{background:var(--win-bg); border-color:#bfe3d8; color:var(--win)}
+
+  /* ---------- notes ---------- */
+  .footnote{font-size:12px; color:#7a8798; margin-top:14px; line-height:1.7; word-break:keep-all}
+  .footnote b{color:var(--ink-soft)}
+  .note-box{margin-top:12px; border:1px solid var(--line); background:#f9fbfe; border-radius:10px; padding:12px 14px; font-size:12.5px; color:var(--ink-soft); line-height:1.7; word-break:keep-all}
+  .note-box b{color:var(--ink)}
+  .warn-box{margin-top:12px; border:1px solid #f2dfb6; background:var(--warn-bg); border-radius:10px; padding:12px 14px; font-size:12.5px; color:#6b4a00; line-height:1.7; word-break:keep-all}
+  .warn-box b{color:#4a3200}
+  .warn-box[hidden]{display:none}
+
+  h2.sect{font-size:17px; letter-spacing:-.4px; margin:30px 0 10px; word-break:keep-all}
+  .guide p{font-size:14px; color:var(--ink-soft); word-break:keep-all; margin:0 0 11px; line-height:1.75}
+  .guide p b{color:var(--ink)}
+  .guide h3{font-size:14.5px; margin:20px 0 8px; letter-spacing:-.2px}
+  .table-wrap{overflow-x:auto; margin:4px 0 12px}
+  table.mtable{width:100%; border-collapse:collapse; font-size:12.5px; font-variant-numeric:tabular-nums; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden}
+  table.mtable th, table.mtable td{padding:8px 10px; border-bottom:1px solid #eef2f7; text-align:right; white-space:nowrap}
+  table.mtable th{font-size:11px; color:#7a8798; font-weight:700; background:#f9fbfe}
+  table.mtable th:first-child, table.mtable td:first-child{text-align:left; white-space:normal}
+  table.mtable td.l{text-align:left; white-space:normal; line-height:1.6}
+  table.mtable tr:last-child td{border-bottom:none}
+  table.mtable td.pos{color:#0b5d51; font-weight:700}
+  table.mtable td.neg{color:#b4452b; font-weight:700}
+  table.mtable td span.n{display:block; font-size:10.5px; color:#8a97a8; font-weight:500; white-space:normal; line-height:1.5}
+
+  ul.checklist{list-style:none; margin:0; padding:0; display:grid; gap:9px}
+  ul.checklist li{position:relative; padding-left:25px; font-size:13.5px; color:var(--ink-soft); word-break:keep-all; line-height:1.7}
+  ul.checklist li::before{content:""; position:absolute; left:0; top:5px; width:14px; height:14px; border:2px solid #c3d2e3; border-radius:4px}
+  ul.checklist li b{color:var(--ink)}
+
+  .faq{display:grid; gap:10px}
+  .faq details{background:#fff; border:1px solid var(--line); border-radius:12px; padding:0}
+  .faq summary{cursor:pointer; padding:13px 15px; font-size:14px; font-weight:700; letter-spacing:-.2px}
+  .faq .a{padding:0 15px 14px; font-size:13.5px; color:var(--ink-soft); word-break:keep-all; line-height:1.75}
+  .faq .a p{margin:0}
+
+  .crosslink{margin-top:14px; display:grid; grid-template-columns:repeat(4,1fr); gap:12px}
+  @media (max-width:760px){ .crosslink{grid-template-columns:1fr 1fr} }
+  .crosslink a{
+    display:flex; flex-direction:column; gap:3px; background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:13px 15px; color:inherit; box-shadow:var(--shadow);
+  }
+  .crosslink a:hover{border-color:#bcd3e8; text-decoration:none}
+  .crosslink b{font-size:13px; letter-spacing:-.2px}
+  .crosslink span{font-size:11.5px; color:var(--ink-soft); word-break:keep-all}
+
+  /* ---------- mixed ---------- */
+  .mixbar{display:flex; height:26px; border-radius:8px; overflow:hidden; border:1px solid var(--line); margin:2px 0 10px; background:#eef2f7}
+  .mixbar i{display:block; height:100%}
+  .mixbar .c1{background:var(--brand)}
+  .mixbar .c2{background:var(--brand-2)}
+  .mixbar .c3{background:#7aa6c9}
+  .mixlegend{display:flex; gap:12px; flex-wrap:wrap; font-size:11.5px; color:#7a8798; margin-bottom:6px}
+  .mixlegend b{color:var(--ink)}
+  .mixlegend i{display:inline-block; width:9px; height:9px; border-radius:3px; margin-right:4px; vertical-align:0}
+
+  footer.site{border-top:1px solid var(--line); background:#fff; padding:22px 0 30px; font-size:12.5px; color:var(--ink-soft)}
+  footer.site .wrap{display:flex; gap:14px; flex-wrap:wrap; justify-content:space-between; align-items:center}
+  footer.site nav{display:flex; gap:14px; flex-wrap:wrap}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="https://turtlepark88-lab.github.io/" title="돈되는노트 허브로 이동">
+      <span class="mark" aria-hidden="true">돈</span>
+      <span class="name">돈되는노트
+        <span class="sub">신차·중고차 결제 방법 계산기</span>
+      </span>
+      <span class="go">허브로 가기 ↗</span>
+    </a>
+    <p class="tagline">차값이 같아도 <b>현금·카드·대출</b>에 따라 실제로 내는 돈이 다릅니다. 취득세·등록비, 제조사 프로모션, 오토캐시백, 중고차 소득공제까지 넣고 <b>5년 뒤 기준</b>으로 비교합니다.</p>
+    <nav class="pagenav" aria-label="사이트 이동">
+      <a href="https://turtlepark88-lab.github.io/price-calc/">실구매가·유지비 계산기</a>
+      <a href="https://turtlepark88-lab.github.io/installment-calc/">할부 vs 일시불 계산기</a>
+      <a href="https://turtlepark88-lab.github.io/tax-calc/">연말정산 절세 계산기</a>
+      <a href="https://turtlepark88-lab.github.io/loan-calc/">전월세·대환 계산기</a>
+      <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">블로그</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h1 class="page">현금으로 살까, 카드로 긁을까, 대출을 받을까</h1>
+  <p class="intro">3,000만원짜리 차를 사면 <strong>취득세·공채·등록비로 200만원 안팎</strong>이 차값과 별도로 나갑니다. 여기에 결제 방법에 따라 <strong>오토캐시백(0.6~1.7%)</strong>이 붙거나 <strong>할부 이자·대출 이자</strong>가 붙습니다. 2026년 12월 기준 제도와 공개 금리로, 결제 방법별 실질 총비용을 같은 기준(현재가치)으로 맞춰 비교합니다.</p>
+
+  <div class="tabs" role="tablist" aria-label="계산기 선택">
+    <button type="button" role="tab" id="tabBtn1" aria-controls="panel1" aria-selected="true">① 현금 vs 카드 vs 대출</button>
+    <button type="button" role="tab" id="tabBtn2" aria-controls="panel2" aria-selected="false">② 혼합 결제(현금+카드+대출)</button>
+  </div>
+
+  <!-- ==================== TAB 1 ==================== -->
+  <section class="panel" id="panel1" role="tabpanel" aria-labelledby="tabBtn1">
+
+    <div class="presets" role="group" aria-label="빠른 예시">
+      <button class="chip" data-preset="avante" aria-pressed="false">아반떼 2,771만 · 카드 1.3%</button>
+      <button class="chip" data-preset="sorento" aria-pressed="false">쏘렌토 HEV 48개월 무이자</button>
+      <button class="chip" data-preset="grandeur" aria-pressed="false">그랜저 60개월 무이자(선수 20%)</button>
+      <button class="chip" data-preset="used" aria-pressed="false">중고차 1,800만 · 현금</button>
+    </div>
+
+    <p class="preset-note">예시 금액은 2026년 12월 제조사 가격표·카드사 공시를 바탕으로 넣은 값입니다. 실제 견적과 다르면 그대로 고쳐서 계산하세요. 취득세·공채 규정은 <a href="#sources" data-jump="sources">아래 출처</a>에 정리했습니다.</p>
+
+    <div class="grid2 cmp">
+
+      <article class="card form">
+        <h2>차량 조건</h2>
+
+        <p class="group">차량 <span class="tag" id="tagKind">신차 · 부가세 포함가</span></p>
+        <div class="field wide">
+          <label for="kind">신차 / 중고차</label>
+          <div class="inputwrap">
+            <select class="sel" id="kind" aria-label="신차 또는 중고차">
+              <option value="new" selected>신차 (제조사·딜러에서 구매)</option>
+              <option value="used">중고차 (매매상사·직거래)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field wide">
+          <label for="bodyType">차종 <span class="hint" id="bodyHint">취득세 7% · 감면 없음</span></label>
+          <div class="inputwrap">
+            <select class="sel" id="bodyType" aria-label="차종">
+              <option value="passenger" selected>일반 승용 (7%)</option>
+              <option value="compact">경차 (4% + 75만원 감면)</option>
+              <option value="ev">전기차 (7% − 140만원, 2026-12-31까지)</option>
+              <option value="hydrogen">수소차 (7% − 140만원)</option>
+              <option value="van">승합·화물 (5%)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="price">차량 가격<span class="hint" id="priceHint">부가세 포함 소비자가</span></label>
+          <div class="inputwrap"><input class="num" id="price" inputmode="numeric" value="27,710,000" aria-label="차량 가격"><span class="unit-tail">원</span></div>
+        </div>
+        <div class="field">
+          <label for="promo">제조사·딜러 할인<span class="hint">이달의 혜택·재고 할인·네고</span></label>
+          <div class="inputwrap"><input class="num" id="promo" inputmode="numeric" value="1,000,000" aria-label="프로모션 할인"><span class="unit-tail">원</span></div>
+        </div>
+        <div class="field" id="stdRow" hidden>
+          <label for="stdPrice">시가표준액<span class="hint">취득세 과세표준 하한</span></label>
+          <div class="inputwrap"><input class="num" id="stdPrice" inputmode="numeric" value="0" aria-label="시가표준액"><span class="unit-tail">원</span></div>
+        </div>
+
+        <p class="group">취득세·등록 부대비용 <span class="tag" id="tagAcq">자동 계산</span></p>
+        <div class="acqbox" aria-live="polite">
+          <div><span>취득세 과세표준</span><b id="vBase">0원</b></div>
+          <div><span>취득세 (감면 전)</span><b id="vTaxRaw">0원</b></div>
+          <div><span>감면</span><b id="vRelief">0원</b></div>
+          <div><span>공채 할인 부담</span><b id="vBond">0원</b></div>
+          <div><span>기타 등록·이전비</span><b id="vOther">0원</b></div>
+          <div class="tot"><span>부대비용 합계</span><b id="vEtot">0원</b></div>
+        </div>
+        <div class="check">
+          <input type="checkbox" id="bondExempt" checked>
+          <label for="bondExempt">1,600cc 미만이라 공채 매입 면제
+            <span class="hint">2023년 3월부터 비영업용 1,600cc 미만 승용·경차는 면제</span>
+          </label>
+        </div>
+        <div class="field">
+          <label for="bondRate">공채 매입률<span class="hint" id="bondHint">지역·배기량별 4~20%</span></label>
+          <div class="inputwrap"><input class="num" id="bondRate" inputmode="decimal" value="4" aria-label="공채 매입률"><span class="unit-tail">%</span></div>
+        </div>
+        <div class="field">
+          <label for="bondDisc">공채 즉시매도 할인율<span class="hint">등록 당일 되팔 때 5~10%</span></label>
+          <div class="inputwrap"><input class="num" id="bondDisc" inputmode="decimal" value="10" aria-label="공채 할인율"><span class="unit-tail">%</span></div>
+        </div>
+        <div class="field">
+          <label for="otherReg">기타 등록·이전비<span class="hint" id="otherHint">수수료 1,000원·인지·대행</span></label>
+          <div class="inputwrap"><input class="num" id="otherReg" inputmode="numeric" value="0" aria-label="기타 등록비"><span class="unit-tail">원</span></div>
+        </div>
+
+        <p class="group">① 현금 <span class="tag">예금 기회비용</span></p>
+        <div class="field">
+          <label for="depositRate">예금·파킹통장 금리<span class="hint">세후 15.4% 차감해 반영</span></label>
+          <div class="inputwrap"><input class="num" id="depositRate" inputmode="decimal" value="3.56" aria-label="예금 금리"><span class="unit-tail">%</span></div>
+        </div>
+
+        <p class="group">② 신용카드 <span class="tag">오토캐시백</span></p>
+        <div class="field">
+          <label for="cardCb">일시불 캐시백률<span class="hint">카드사 0.6~1.7%</span></label>
+          <div class="inputwrap"><input class="num" id="cardCb" inputmode="decimal" value="1.3" aria-label="카드 캐시백률"><span class="unit-tail">%</span></div>
+        </div>
+        <div class="field">
+          <label for="cardCap">캐시백 상한<span class="hint">하나카드 최대 500만원</span></label>
+          <div class="inputwrap"><input class="num" id="cardCap" inputmode="numeric" value="5,000,000" aria-label="캐시백 상한"><span class="unit-tail">원</span></div>
+        </div>
+        <div class="field">
+          <label for="cardMonths">카드 할부 기간</label>
+          <div class="inputwrap"><input class="num" id="cardMonths" inputmode="numeric" value="36" aria-label="카드 할부 기간"><span class="unit-tail">개월</span></div>
+        </div>
+        <div class="field">
+          <label for="cardRate">카드 할부 금리<span class="hint">무이자면 0</span></label>
+          <div class="inputwrap"><input class="num" id="cardRate" inputmode="decimal" value="4.9" aria-label="카드 할부 금리"><span class="unit-tail">%</span></div>
+        </div>
+        <div class="ratepick" role="group" aria-label="카드 할부 금리 빠른 선택">
+          <button type="button" data-cardrate="0"><b>무이자 0%</b><span>제조사 프로모션</span></button>
+          <button type="button" data-cardrate="3.0"><b>KB 슬림 3.0%</b><span>3·6개월</span></button>
+          <button type="button" data-cardrate="4.9"><b>KB 슬림 4.9%</b><span>24~60개월</span></button>
+          <button type="button" data-cardrate="5.7"><b>현대카드 5.7%</b><span>20~60개월</span></button>
+        </div>
+        <div class="check" style="margin-top:0">
+          <input type="checkbox" id="cardCbInstall">
+          <label for="cardCbInstall">할부에도 캐시백 적용
+            <span class="hint">현대카드·삼성카드 등은 카드 할부 시 캐시백 미적용</span>
+          </label>
+        </div>
+
+        <p class="group">③ 자동차 대출 <span class="tag" id="loanTag">은행 오토론</span></p>
+        <div class="ratepick" role="group" aria-label="대출 상품 빠른 선택">
+          <button type="button" data-loanrate="5.95"><b>은행 오토론 5.95%</b><span>KB 매직카 신차</span></button>
+          <button type="button" data-loanrate="5.985"><b>중고차 은행 5.985%</b><span>하나 중고차대출</span></button>
+          <button type="button" data-loanrate="8.3"><b>캐피탈 8.3%</b><span>우리금융캐피탈</span></button>
+          <button type="button" data-loanrate="0"><b>제조사 무이자 0%</b><span>그랜저·기아 HEV</span></button>
+        </div>
+        <div class="field">
+          <label for="loanRate">대출 금리<span class="hint">승인금리를 넣으세요</span></label>
+          <div class="inputwrap"><input class="num" id="loanRate" inputmode="decimal" value="5.95" aria-label="대출 금리"><span class="unit-tail">%</span></div>
+        </div>
+        <div class="field">
+          <label for="loanMonths">대출 기간<span class="hint">은행 최장 120개월</span></label>
+          <div class="inputwrap"><input class="num" id="loanMonths" inputmode="numeric" value="60" aria-label="대출 기간"><span class="unit-tail">개월</span></div>
+        </div>
+        <div class="field wide">
+          <label for="loanMethod">상환 방식</label>
+          <div class="inputwrap">
+            <select class="sel" id="loanMethod" aria-label="상환 방식">
+              <option value="pi" selected>원리금균등 (매달 같은 금액)</option>
+              <option value="pp">원금균등 (원금 똑같이, 이자 줄어듦)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="down">선수금 (현금)<span class="hint">카드 할부·대출에 적용</span></label>
+          <div class="inputwrap"><input class="num" id="down" inputmode="numeric" value="0" aria-label="선수금"><span class="unit-tail">원</span></div>
+        </div>
+        <div class="field">
+          <label for="loanFee">취급수수료<span class="hint">은행 0원, 캐피탈 0~1%</span></label>
+          <div class="inputwrap"><input class="num" id="loanFee" inputmode="numeric" value="0" aria-label="취급수수료"><span class="unit-tail">원</span></div>
+        </div>
+        <div class="field">
+          <label for="prepayMonth">중도상환 시점<span class="hint">0이면 만기까지 상환</span></label>
+          <div class="inputwrap"><input class="num" id="prepayMonth" inputmode="numeric" value="0" aria-label="중도상환 시점"><span class="unit-tail">개월</span></div>
+        </div>
+        <div class="field">
+          <label for="prepayRate">중도상환수수료율<span class="hint">3년 지나면 0</span></label>
+          <div class="inputwrap"><input class="num" id="prepayRate" inputmode="decimal" value="0.54" aria-label="중도상환수수료율"><span class="unit-tail">%</span></div>
+        </div>
+
+        <p class="group">소득공제 <span class="tag">중고차만</span></p>
+        <div class="field">
+          <label for="taxRate">내 한계세율<span class="hint">총급여 5,500만~8,800만 15%</span></label>
+          <div class="inputwrap"><input class="num" id="taxRate" inputmode="decimal" value="15" aria-label="한계세율"><span class="unit-tail">%</span></div>
+        </div>
+        <div class="field">
+          <label for="horizon">비교 기간<span class="hint">기회비용·할인 기준</span></label>
+          <div class="inputwrap"><input class="num" id="horizon" inputmode="numeric" value="60" aria-label="비교 기간"><span class="unit-tail">개월</span></div>
+        </div>
+
+        <div class="resetrow">
+          <span class="now" id="nowTag"></span>
+          <button class="mini" id="resetAll" type="button">입력 초기화</button>
+        </div>
+      </article>
+
+      <div>
+
+        <div class="refund" id="hero">
+          <div class="rl">실질 총비용이 가장 낮은 결제 방법</div>
+          <div class="rv" id="heroName">계산 중</div>
+          <div class="rsub" id="heroSub"></div>
+          <div class="mini-grid">
+            <div><span>가장 비싼 방법과 차이</span><b id="kGap">0원</b><em id="kGapNote">-</em></div>
+            <div><span>현금 실질비용</span><b id="kCash">0원</b><em>현재가치 기준</em></div>
+            <div><span>카드 할부 월 납입</span><b id="kInst">0원</b><em id="kInstNote">-</em></div>
+            <div><span>대출 총 이자</span><b id="kInt">0원</b><em id="kIntNote">-</em></div>
+          </div>
+        </div>
+
+        <div class="cmp4" id="cmp4">
+          <div class="mcard" data-m="cash">
+            <div class="mt">① 현금</div><div class="mv" id="pvCash">0원</div>
+            <div class="md" id="dCash">-</div>
+            <ul>
+              <li><span>기회비용(참고)</span><b id="oppCash">0원</b></li>
+              <li><span>캐시백·절세</span><b id="bnCash">0원</b></li>
+            </ul>
+          </div>
+          <div class="mcard" data-m="lump">
+            <div class="mt">② 카드 일시불<span class="flag">최저</span></div><div class="mv" id="pvLump">0원</div>
+            <div class="md" id="dLump">-</div>
+            <ul>
+              <li><span>오토캐시백</span><b id="cbLump">0원</b></li>
+              <li><span>소득공제 절세</span><b id="dedLump">0원</b></li>
+            </ul>
+          </div>
+          <div class="mcard" data-m="inst">
+            <div class="mt">③ 카드 할부<span class="flag">최저</span></div><div class="mv" id="pvInst">0원</div>
+            <div class="md" id="dInst">-</div>
+            <ul>
+              <li><span>월 납입</span><b id="mpInst">0원</b></li>
+              <li><span>이자 합계</span><b id="intInst">0원</b></li>
+            </ul>
+          </div>
+          <div class="mcard" data-m="loan">
+            <div class="mt">④ 자동차 대출<span class="flag">최저</span></div><div class="mv" id="pvLoan">0원</div>
+            <div class="md" id="dLoan">-</div>
+            <ul>
+              <li><span>월 납입</span><b id="mpLoan">0원</b></li>
+              <li><span>이자·수수료</span><b id="intLoan">0원</b></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bd">
+          <h3>결제 방법별 비용 구성 <span>현재가치 기준 · 낮을수록 유리</span></h3>
+          <div class="scroll">
+            <table class="bdt">
+              <thead>
+                <tr>
+                  <th>항목</th><th id="thCash">현금</th><th id="thLump">카드 일시불</th><th id="thInst">카드 할부</th><th id="thLoan">대출</th>
+                </tr>
+              </thead>
+              <tbody id="bdBody"></tbody>
+              <tfoot>
+                <tr><td>실질 총비용</td><td id="ftCash">0</td><td id="ftLump">0</td><td id="ftInst">0</td><td id="ftLoan">0</td></tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+        <div class="bd">
+          <h3>월별 상환 요약 <span>카드 할부·대출 잔액과 누적 이자</span></h3>
+          <div class="scroll">
+            <table class="bdt">
+              <thead>
+                <tr><th>시점</th><th>카드 할부 월납입</th><th>카드 잔액</th><th>대출 월납입</th><th>대출 잔액</th><th>대출 누적이자</th></tr>
+              </thead>
+              <tbody id="mBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="note-box" id="dedBox"></div>
+        <div class="warn-box" id="warnBox" hidden></div>
+
+        <div class="copyrow">
+          <button class="copybtn" id="copy1" type="button">결과 복사</button>
+        </div>
+
+        <p class="footnote" id="methodNote">계산 방식 — 모든 지출을 예금 세후 수익률(연 예금금리 × (1 − 15.4%))로 월 할인해 현재가치로 맞춘 뒤 비교합니다. 현금으로 먼저 낸 돈의 기회비용은 이 할인율로 자동 반영되므로, 현금 3,000만원을 5년 묶어 두는 것과 매달 50만원씩 나가는 것을 같은 저울에 올릴 수 있습니다. 카드 캐시백은 결제 다음 달, 소득공제 절세는 이듬해 연말정산 시점(12개월 뒤)에 받는 것으로 계산합니다.</p>
+
+      </div>
+    </div>
+
+    <h2 class="sect">2026년 12월, 결제 방법별로 실제 얼마가 붙나</h2>
+    <div class="guide">
+      <p><b>취득세는 결제 방법과 무관하게 똑같이 나갑니다.</b> 비영업용 승용차는 부가세를 뺀 취득가액의 7%, 경차는 4%입니다. 경차는 세액 75만원까지(2027년 12월 31일까지), 전기차는 140만원까지(2026년 12월 31일 취득분까지), 수소차는 140만원까지 감면됩니다. 하이브리드는 취득세 감면이 2024년 말에 끝나 일반 승용차와 같은 7%입니다. 감면이 두 개 이상 겹치면 큰 것 하나만 적용됩니다.</p>
+      <p><b>공채와 등록비는 지역에 따라 다릅니다.</b> 1,600cc 미만 비영업용 승용차와 경차는 2023년 3월부터 공채 매입이 면제됩니다. 그 이상은 과세표준의 4~20%를 사야 하고, 등록 당일 되팔면 그 할인 차액(보통 5~10%)만 실제 부담입니다. 이전등록 수수료는 1,000원(다른 시·도 1,500원), 인지대 3,000원 수준이고, 매매상사를 끼면 관리비용·대행료가 30만원 안팎 붙습니다.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table class="mtable">
+        <thead>
+          <tr><th>결제 방법</th><th>얻는 것</th><th>잃는 것</th><th>2026년 12월 기준값</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="l">① 현금</td><td class="l">프로모션 할인 전액 적용, 이자 0원</td><td class="l">예금 이자(세후) 포기, 목돈 묶임</td><td class="l">세후 3.01% (예금 3.56%)</td></tr>
+          <tr><td class="l">② 카드 일시불</td><td class="l">오토캐시백 0.6~1.7%</td><td class="l">결제일까지 목돈 필요, 카드 한도</td><td class="l">하나 1.3% · 롯데 1.4% · 농협 1.5%</td></tr>
+          <tr><td class="l">③ 카드 할부</td><td class="l">무이자면 이자 0원, DSR 예외</td><td class="l">25개월 이상은 연 4~6%대, 캐시백 미적용 多</td><td class="l">슬림 3.0~4.9% · 현대 5.7~5.9%</td></tr>
+          <tr><td class="l">④ 자동차 대출</td><td class="l">차값 100%까지, 기간 최장 10년</td><td class="l">이자, 중도상환수수료, DSR 반영</td><td class="l">은행 5.95~7.21% · 캐피탈 6.5~10%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap">
+      <table class="mtable">
+        <thead>
+          <tr><th>카드사</th><th>일시불 캐시백</th><th>조건</th><th>할부 금리</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="l">NH농협카드</td><td>1.5%</td><td class="l">2,000만원 이상, 채움·BC계열</td><td>4.8~5.0%</td></tr>
+          <tr><td class="l">롯데카드</td><td>1.4%</td><td class="l">100만원 이상, 선입금</td><td>5.5~6.0%</td></tr>
+          <tr><td class="l">KB국민카드</td><td>1.3%</td><td class="l">100만원 이상, 신용·선입금</td><td>3.0~4.9%</td></tr>
+          <tr><td class="l">하나카드</td><td>1.3%</td><td class="l">300만원 이상, 선입금</td><td>3.8~4.8%</td></tr>
+          <tr><td class="l">우리카드</td><td>1.3%</td><td class="l">1,000만원 이상, 선입금</td><td>3.8~5.3%</td></tr>
+          <tr><td class="l">삼성카드</td><td>1.0%</td><td class="l">100만원 이상, 이연캐시백</td><td>4.5~4.8%</td></tr>
+          <tr><td class="l">신한카드</td><td>0.6%</td><td class="l">500만원 이상, 신용·선입금</td><td>4.3~5.0%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="footnote">카드사 공개 정보 2026년 12월 13일 기준. 캐시백률과 할부 금리는 카드사·플랫폼·결제금액 구간마다 다르고, 카드 할부 시 캐시백이 붙지 않는 경우가 많습니다. 신차 구매 전용 특별한도를 신청해야 적용되며, 카드 기본 포인트·마일리지 적립과는 중복되지 않습니다.</p>
+
+    <h2 class="sect">대출을 쓴다면, 어디서 빌릴까</h2>
+    <div class="table-wrap">
+      <table class="mtable">
+        <thead>
+          <tr><th>상품</th><th>금리</th><th>한도·기간</th><th>수수료</th><th>이 조건에서의 총 이자</th></tr>
+        </thead>
+        <tbody id="loanCmpBody"></tbody>
+      </table>
+    </div>
+    <p class="footnote">금리는 2026년 12월 공시·공개 자료 기준입니다. 실제 승인금리는 신용점수·소득·차량 연식·우대조건에 따라 달라지고, 은행 오토론은 취득세·등록비 같은 부대비용을 대출금에 넣을 수 없습니다. 만 25세 미만은 차량가의 80%까지만 나오는 상품이 많습니다.</p>
+
+    <h2 class="sect">사기 전에 확인할 것</h2>
+    <ul class="checklist">
+      <li><b>무이자 할부와 제조사 할인은 같이 못 받습니다.</b> 그랜저 60개월 무이자(선수율 20%), 기아 쏘렌토·카니발·K5 하이브리드 48개월 무이자는 300~2,000대 한정이고, 특별 할인과 중복되지 않습니다. 할인 150만원과 이자 400만원 중 큰 쪽을 고르세요.</li>
+      <li><b>카드 캐시백은 차량 대금에만 붙습니다.</b> 취득세·등록비·탁송료는 카드 결제 대상이 아니거나 캐시백에서 빠집니다. 카드 한도가 부족하면 가상계좌에 미리 넣는 선입금 방식을 써야 합니다.</li>
+      <li><b>대출은 부대비용을 못 넣습니다.</b> KB 매직카대출은 취득세·자동차세·보험료·탁송료를 대출금에 포함할 수 없다고 안내합니다. 차값의 10% 안팎을 현금으로 따로 준비해야 합니다.</li>
+      <li><b>전기차 감면은 2026년 12월 31일 취득분까지입니다.</b> 계약일이 아니라 등록일 기준이라, 출고가 1월로 넘어가면 140만원을 못 받을 수 있습니다. 2027년부터 한도가 70만원으로 줄어드는 개편안도 발표돼 있습니다.</li>
+    </ul>
+
+    <h2 class="sect">자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>신차를 카드로 결제하면 오토캐시백을 얼마나 받나요?</summary>
+        <div class="a"><p>2026년 12월 카드사 공개 기준으로 일시불 오토캐시백은 결제금액의 0.6~1.7%입니다. 하나카드 1.3%(선입금, 300만원 이상), 롯데카드 1.4%(선입금, 100만원 이상), 우리카드 1.3%(선입금, 1,000만원 이상), KB국민카드 1.3%, 삼성카드 1.0%, 신한카드 0.6%(500만원 이상), NH농협카드 1.5%(2,000만원 이상) 수준입니다. 3,000만원을 1.3%로 결제하면 39만원, 1.5%면 45만원입니다. 다만 캐시백은 차량 대금에만 붙고 취득세·등록비에는 붙지 않으며, 카드 할부로 결제하면 캐시백이 적용되지 않는 카드사가 많습니다. 하나카드는 최대 500만원까지만 지급하고, 선입금 방식은 가상계좌에 돈을 먼저 넣어 특별한도를 만든 뒤 결제해야 합니다.</p></div>
+      </details>
+      <details>
+        <summary>중고차를 사면 취득세와 연말정산 소득공제는 얼마인가요?</summary>
+        <div class="a"><p>중고차 취득세도 신차와 같은 세율입니다. 비영업용 승용차는 과세표준의 7%, 경차는 4%이고, 과세표준은 실제 거래가와 시가표준액 중 큰 금액입니다. 2,000만원짜리 승용 중고차면 취득세가 140만원이고, 1,600cc 미만은 공채 매입이 면제됩니다. 연말정산에서는 중고차 구입금액의 10%를 신용카드 등 사용금액에 넣을 수 있습니다. 여기에 결제수단별 공제율(신용카드 15%, 체크카드·현금영수증 30%)을 곱하고, 공제액은 기본한도 300만원(총급여 7,000만원 이하) 안에서 인정됩니다. 2,000만원을 현금영수증으로 결제하면 사용금액 200만원의 30%인 60만원이 소득공제되어, 한계세율 15% 기준 9만원의 세금이 줄어듭니다. 신차 구입비는 소득공제 대상이 아니고, 개인 간 직거래는 현금영수증이 발급되지 않아 제외됩니다.</p></div>
+      </details>
+      <details>
+        <summary>자동차대출과 카드 할부 중 어느 쪽이 유리한가요?</summary>
+        <div class="a"><p>금리만 보면 은행 오토론이 낮습니다. 2026년 12월 기준 KB 매직카대출 신차는 연 5.95~7.21%, 하나 원큐오토론은 CD 3개월 기준 연 5.33~6.23%, 신한 마이카는 연 5%대, 중고차는 하나은행 5.985%·KB캐피탈 5.4~16.9%입니다. 카드 할부는 KB국민카드 슬림할부가 3개월 3.0%·12개월 3.5%·24~60개월 4.9%, 현대카드 전용카드는 4~15개월 1.0%·20~60개월 5.7~5.9% 수준입니다. 다만 카드 할부는 DSR(총부채원리금상환비율) 규제에서 할부금융으로 분류돼 예외가 될 수 있고, 은행 대출은 취득세·등록비 같은 부대비용을 대출금에 넣을 수 없습니다. 중도상환수수료는 은행이 0.54~0.96%, 캐피탈이 0~2%로 3년이 지나면 대부분 사라집니다.</p></div>
+      </details>
+      <details>
+        <summary>현금으로 사는 게 항상 가장 싼가요?</summary>
+        <div class="a"><p>대부분 그렇지만 세 가지가 이를 뒤집습니다. 첫째, 무이자·저금리 할부입니다. 2026년 12월 그랜저는 60개월 무이자(선수율 20%), 기아 쏘렌토·카니발·K5 하이브리드는 48개월 무이자를 300~2,000대 한정으로 운영합니다. 이자는 0원인데 제조사 할인과는 중복되지 않습니다. 둘째, 오토캐시백입니다. 5,000만원을 1.3%로 결제하면 65만원을 돌려받는데, 현금으로 냈다면 이 돈을 받지 못합니다. 셋째, 기회비용입니다. 현금 5,000만원을 5년간 넣어 두면 세후 3.01%(예금 3.56%에서 이자소득세 15.4% 차감) 기준 약 800만원의 이자를 포기합니다. 반대로 할부·대출은 매달 돈이 나가므로 그만큼 예금 이자가 줄어듭니다. 이 계산기는 세 가지를 모두 현재가치로 환산해 비교합니다.</p></div>
+      </details>
+    </div>
+
+    <div class="note-box">
+      <b>이 계산이 맞지 않는 경우</b> — ① 취득세 감면은 경차·전기차·수소차만 반영합니다. 다자녀(2자녀 50%·3자녀 이상 면제), 장애인, 국가유공자 감면은 넣지 않았습니다. ② 공채 매입률·할인율은 지역과 배기량에 따라 달라 기본값(4%×10%)으로 계산합니다. ③ 제조사 프로모션은 '현금 할인'만 반영합니다. 사양 무상장착, 워런티 연장, 토탈카케어 같은 간접 혜택은 금액으로 환산하지 않았습니다. ④ 카드 캐시백은 결제금액 구간·전용카드 발급·선입금 조건을 모두 충족한다는 가정입니다. ⑤ 대출은 거치기간 없이 원리금균등 또는 원금균등으로 갚는 경우만 계산합니다. ⑥ 소득공제는 중고차 구입금액의 10%가 사용금액에 포함되고 공제한도가 남아 있다는 가정이며, 실제 환급액은 다른 공제와 합산해 정해집니다.
+    </div>
+
+    <div class="crosslink">
+      <a href="https://turtlepark88-lab.github.io/price-calc/">
+        <b>1호 · 실구매가 계산기 →</b>
+        <span>카드 할인·배송비 반영 실구매가와 유지비</span>
+      </a>
+      <a href="https://turtlepark88-lab.github.io/installment-calc/">
+        <b>2호 · 할부 vs 일시불 →</b>
+        <span>어느 쪽이 얼마 유리한지, 손익분기 할인율</span>
+      </a>
+      <a href="https://turtlepark88-lab.github.io/tax-calc/">
+        <b>3호 · 연말정산 절세 →</b>
+        <span>중고차 소득공제·카드 공제 한도까지</span>
+      </a>
+      <a href="https://turtlepark88-lab.github.io/loan-calc/">
+        <b>4호 · 전월세·대환 →</b>
+        <span>전세대출·주담대 갈아타기 손익분기</span>
+      </a>
+    </div>
+
+    <p class="footnote" id="sources">
+      <b>출처·기준 시점(2026-12-14 확인)</b> — ① 취득세: 지방세법 제12조 제1항 제2호(비영업용 승용 7%, 경자동차 4%, 그 밖의 비영업용 5%), 같은 법 제10조의5(과세표준 = 사실상취득가격, 신고가가 시가표준액보다 낮으면 시가표준액), 시행령 제18조 제2항 제4호(부가가치세 제외). ② 감면: 지방세특례제한법 제67조(경차 75만원, 2027-12-31까지), 제66조 제4항·제5항(전기차 140만원 2026-12-31 취득분까지, 수소차 140만원 2027-12-31까지), 제180조(감면 중복 시 큰 것 하나). ③ 공채: 도시철도법 시행령 별표 2·제14조, 지방공기업법 제19조, 2023년 3월부터 1,600cc 미만 비영업용 승용 면제. ④ 등록비: 자동차관리법 시행규칙 별표 30(이전등록 수수료 1,000원, 타 시·도 1,500원), 제122조(매매업자 수수료 항목). ⑤ 중고차 소득공제: 조세특례제한법 제126조의2 제4항, 시행령 제121조의2 제15항(중고자동차 구입금액의 10% 포함), 제6항(신차·리스 제외), 국세청 연말정산 안내(신용 15%, 체크·현금영수증 30%, 기본한도 300만원). ⑥ 오토캐시백·할부: 하나카드 자동차구매 오토캐시백 안내(2026-12-31 승인분까지), 우리카드 선입금 오토캐시백, 롯데카드 오토캐시백 다이렉트, KB국민카드 신차 카드 슬림할부(2026-12-01~12-31), 현대카드 전용카드 신차 구매 혜택(2026-12-01~12-31), 카드사 공개 요율 비교(2026-12-13). ⑦ 대출: KB국민은행 매직카대출 금리표(2026-12-14 기준, 금융채 6개월 5.95~7.21%), 하나은행 원큐오토론 금리표, 신한은행 MY CAR, KB캐피탈 다렉트 중고차대출(5.4~16.9%), 금융사별 중고차 할부 금리 조회(2026-12-02). ⑧ 제조사 프로모션: 현대자동차 K-세일 페스타(2026-11-01~12-31), 그랜저 무이자 프로모션(2026-12), 기아 12월 판매조건(2026-12-01 확인). ⑨ 예금금리: 한국은행 2026년 10월 금융기관 가중평균금리(정기예금 신규 3.56%), 이자소득세 15.4%.
+    </p>
+
+  </section>
+
+  <!-- ==================== TAB 2 ==================== -->
+  <section class="panel" id="panel2" role="tabpanel" aria-labelledby="tabBtn2" hidden>
+
+    <div class="grid2">
+
+      <article class="card form">
+        <h2>결제 비율 나누기</h2>
+        <p class="note-box" style="margin-top:0" id="mxCarNote">차량 조건은 ①탭 입력을 그대로 씁니다. <a href="#" id="mxGoTab1">①탭에서 차량 정보 바꾸기 →</a></p>
+
+        <p class="group">비율 <span class="tag" id="mxSumTag">합계 100%</span></p>
+        <div class="field">
+          <label for="mxCash">현금 (계좌이체·현금영수증)</label>
+          <div class="inputwrap"><input class="num" id="mxCash" inputmode="numeric" value="30" aria-label="현금 비율"><span class="unit-tail">%</span></div>
+        </div>
+        <div class="field">
+          <label for="mxCard">카드 일시불</label>
+          <div class="inputwrap"><input class="num" id="mxCard" inputmode="numeric" value="20" aria-label="카드 비율"><span class="unit-tail">%</span></div>
+        </div>
+        <div class="field">
+          <label for="mxLoan">자동차 대출</label>
+          <div class="inputwrap"><input class="num" id="mxLoan" inputmode="numeric" value="50" aria-label="대출 비율"><span class="unit-tail">%</span></div>
+        </div>
+
+        <p class="group">대출 조건 <span class="tag">나머지 금액</span></p>
+        <div class="field">
+          <label for="mxRate">대출 금리</label>
+          <div class="inputwrap"><input class="num" id="mxRate" inputmode="decimal" value="5.95" aria-label="혼합 대출 금리"><span class="unit-tail">%</span></div>
+        </div>
+        <div class="field">
+          <label for="mxMonths">대출 기간</label>
+          <div class="inputwrap"><input class="num" id="mxMonths" inputmode="numeric" value="60" aria-label="혼합 대출 기간"><span class="unit-tail">개월</span></div>
+        </div>
+        <div class="field">
+          <label for="mxMethod">상환 방식</label>
+          <div class="inputwrap">
+            <select class="sel" id="mxMethod" aria-label="혼합 상환 방식">
+              <option value="pi" selected>원리금균등</option>
+              <option value="pp">원금균등</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="mxCb">카드 캐시백률<span class="hint">카드 결제분에만 적용</span></label>
+          <div class="inputwrap"><input class="num" id="mxCb" inputmode="decimal" value="1.3" aria-label="혼합 캐시백률"><span class="unit-tail">%</span></div>
+        </div>
+
+        <p class="group">구성 금액 <span class="tag" id="mxNetTag">-</span></p>
+        <div class="acqbox">
+          <div><span>현금</span><b id="mxCashAmt">0원</b></div>
+          <div><span>카드 일시불</span><b id="mxCardAmt">0원</b></div>
+          <div><span>대출</span><b id="mxLoanAmt">0원</b></div>
+          <div><span>취득세·부대비용</span><b id="mxETot">0원</b></div>
+          <div class="tot"><span>차량대금 + 부대비용</span><b id="mxTotal">0원</b></div>
+        </div>
+
+        <div class="resetrow">
+          <span class="now">비율 합이 100%가 아니면 자동으로 맞춰 계산합니다.</span>
+          <button class="mini" id="mxReset" type="button">입력 초기화</button>
+        </div>
+      </article>
+
+      <div>
+        <div class="refund">
+          <div class="rl">혼합 결제 실질 총비용</div>
+          <div class="rv" id="mxPv">0<small>원</small></div>
+          <div class="rsub" id="mxSub"></div>
+          <div class="mini-grid">
+            <div><span>전액 현금보다</span><b id="mxVsCash">0원</b><em>현재가치 차이</em></div>
+            <div><span>전액 대출보다</span><b id="mxVsLoan">0원</b><em>같은 금리·기간</em></div>
+            <div><span>월 납입</span><b id="mxMonthly">0원</b><em id="mxMonthlyNote">-</em></div>
+            <div><span>캐시백 + 절세</span><b id="mxBenefit">0원</b><em>다음 달·이듬해</em></div>
+          </div>
+        </div>
+
+        <div class="mixlegend">
+          <span><i class="c1" style="background:#0b3b5c"></i>현금 <b id="lgCash">30%</b></span>
+          <span><i class="c2" style="background:#0f7a6c"></i>카드 <b id="lgCard">20%</b></span>
+          <span><i class="c3" style="background:#7aa6c9"></i>대출 <b id="lgLoan">50%</b></span>
+        </div>
+        <div class="mixbar" aria-hidden="true"><i class="c1" id="barCash" style="width:30%"></i><i class="c2" id="barCard" style="width:20%"></i><i class="c3" id="barLoan" style="width:50%"></i></div>
+
+        <div class="bd">
+          <h3>구성별 기본 정보 <span>비율에 따라 갈리는 부분만</span></h3>
+          <div class="scroll">
+            <table class="bdt">
+              <thead><tr><th>구분</th><th>금액</th><th>이자</th><th>혜택</th></tr></thead>
+              <tbody id="mxBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="bd">
+          <h3>같은 차, 다른 조합 <span>현재가치 기준</span></h3>
+          <div class="scroll">
+            <table class="bdt">
+              <thead><tr><th>조합</th><th>실질 총비용</th><th>혼합 대비</th><th>월 납입</th></tr></thead>
+              <tbody id="mxCmpBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="note-box" id="mxNote"></div>
+        <div class="copyrow"><button class="copybtn" id="copy2" type="button">결과 복사</button></div>
+      </div>
+    </div>
+
+    <h2 class="sect">현금을 얼마나 넣느냐가 답을 바꿉니다</h2>
+    <div class="guide">
+      <p><b>현금 100%가 늘 최선은 아닙니다.</b> 현금을 넣는 순간 그 돈의 예금 이자(세후)를 포기합니다. 대출 금리가 예금 금리보다 높으면 현금을 많이 넣는 게 낫고, 무이자·저금리(연 3% 이하)라면 예금에 두고 매달 갚는 쪽이 유리합니다. 2026년 12월 예금 세후 수익률은 연 3.01%이므로, 대출 금리가 3% 아래인 프로모션은 갈아탈 이유가 없습니다.</p>
+      <p><b>카드는 현금과 대출 사이의 '한 번 쓰고 마는' 카드입니다.</b> 한도가 허락한다면 카드 일시불로 20~30%를 채워 캐시백을 챙기고, 나머지를 현금으로 내는 조합이 가장 흔히 이깁니다. 다만 카드 대금은 다음 달에 한꺼번에 빠져나가므로 그 달 현금흐름을 먼저 확인하세요.</p>
+      <p><b>중고차라면 현금·체크 비중을 높일수록 이득입니다.</b> 중고차 구입금액의 10%가 소득공제 사용금액에 포함되고, 공제율이 신용카드 15%·체크·현금영수증 30%로 두 배 차이이기 때문입니다. 대출로 결제한 부분은 카드·현금 사용액이 아니라 공제에서 빠집니다.</p>
+    </div>
+
+    <div class="crosslink">
+      <a href="https://turtlepark88-lab.github.io/tax-calc/">
+        <b>3호 · 연말정산 절세 →</b>
+        <span>카드 공제 한도와 내 한계세율 확인</span>
+      </a>
+      <a href="https://turtlepark88-lab.github.io/installment-calc/">
+        <b>2호 · 할부 vs 일시불 →</b>
+        <span>일시불 할인과 무이자 할부 손익분기</span>
+      </a>
+      <a href="https://turtlepark88-lab.github.io/loan-calc/">
+        <b>4호 · 대환 계산기 →</b>
+        <span>이미 받은 대출 갈아타기 손익분기</span>
+      </a>
+      <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">
+        <b>돈되는노트 블로그 →</b>
+        <span>차량 프로모션·카드 혜택 비교 글</span>
+      </a>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>© 2026 돈되는노트 · 본 계산기는 2026년 12월 기준 공개 자료를 반영한 참고용 도구이며, 실제 세액·금리·캐시백·할부 조건은 계약 시점과 금융사 심사에 따라 달라집니다.</div>
+    <nav>
+      <a href="https://turtlepark88-lab.github.io/">허브</a>
+      <a href="https://turtlepark88-lab.github.io/price-calc/">1호</a>
+      <a href="https://turtlepark88-lab.github.io/installment-calc/">2호</a>
+      <a href="https://turtlepark88-lab.github.io/tax-calc/">3호</a>
+      <a href="https://turtlepark88-lab.github.io/loan-calc/">4호</a>
+      <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">블로그</a>
+      <a href="https://goldmoneytree-us.blogspot.com/p/blog-page.html" target="_blank" rel="noopener">개인정보처리방침</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  var $ = function(id){ return document.getElementById(id); };
+  var won = function(n){ return Math.round(n || 0).toLocaleString('ko-KR'); };
+  var wonS = function(n){ n = Math.round(n || 0); return (n < 0 ? '−' : '') + Math.abs(n).toLocaleString('ko-KR') + '원'; };
+  var eok = function(n){
+    n = Math.round(n || 0);
+    if(Math.abs(n) >= 100000000){
+      var e = Math.floor(Math.abs(n) / 100000000);
+      var m = Math.round((Math.abs(n) % 100000000) / 10000);
+      return (n < 0 ? '−' : '') + e + '억' + (m ? ' ' + m.toLocaleString('ko-KR') + '만' : '') + '원';
+    }
+    return wonS(n);
+  };
+  var num = function(v){
+    var s = String(v == null ? '' : v).replace(/[^0-9.]/g, '');
+    var parts = s.split('.');
+    if(parts.length > 2) s = parts[0] + '.' + parts.slice(1).join('');
+    var n = parseFloat(s);
+    return isFinite(n) ? n : 0;
+  };
+  var moneyFmt = function(v){
+    var s = String(v == null ? '' : v).replace(/[^0-9]/g, '');
+    return s ? Number(s).toLocaleString('ko-KR') : '';
+  };
+
+  var DEP_TAX = 0.154;          // 이자소득세 15.4%
+  var DED_CAP = 3000000;        // 신용카드 등 소득공제 기본한도
+  var DED_SHARE = 0.10;         // 중고차 구입금액의 10%
+  var RATE_NORMAL = 7, RATE_COMPACT = 4, RATE_VAN = 5;
+
+  /* ---------- 상환 스케줄 ---------- */
+  function annuity(P, ratePct, n){
+    if(n <= 0) return 0;
+    var r = ratePct / 100 / 12;
+    if(r === 0) return P / n;
+    var f = Math.pow(1 + r, n);
+    return P * r * f / (f - 1);
+  }
+  function schedule(P, ratePct, n, method){
+    var arr = [], r = ratePct / 100 / 12, bal = P;
+    if(n <= 0 || P <= 0) return arr;
+    var pmt = annuity(P, ratePct, n);
+    for(var t = 1; t <= n; t++){
+      var interest = bal * r;
+      var principal = (method === 'pp') ? (P / n) : (pmt - interest);
+      if(principal < 0) principal = 0;
+      var pay = principal + interest;
+      bal = bal - principal;
+      if(bal < 0.0000001) bal = 0;
+      arr.push({ t: t, pay: pay, interest: interest, principal: principal, bal: bal });
+    }
+    return arr;
+  }
+  function sumPay(arr){ var s = 0; for(var k = 0; k < arr.length; k++) s += arr[k].pay; return s; }
+  function sumInt(arr){ var s = 0; for(var k = 0; k < arr.length; k++) s += arr[k].interest; return s; }
+
+  /* ---------- 입력 읽기 ---------- */
+  function readCommon(){
+    return {
+      kind: $('kind').value,
+      body: $('bodyType').value,
+      price: num($('price').value),
+      promo: num($('promo').value),
+      std: num($('stdPrice').value),
+      bondExempt: $('bondExempt').checked,
+      bondRate: num($('bondRate').value),
+      bondDisc: num($('bondDisc').value),
+      otherReg: num($('otherReg').value),
+      depRate: num($('depositRate').value),
+      cb: num($('cardCb').value),
+      cap: num($('cardCap').value),
+      cMonths: Math.max(1, Math.round(num($('cardMonths').value))),
+      cRate: num($('cardRate').value),
+      cbInstall: $('cardCbInstall').checked,
+      lRate: num($('loanRate').value),
+      lMonths: Math.max(1, Math.round(num($('loanMonths').value))),
+      lMethod: $('loanMethod').value,
+      lFee: num($('loanFee').value),
+      down: num($('down').value),
+      pMonth: Math.round(num($('prepayMonth').value)),
+      pRate: num($('prepayRate').value),
+      taxRate: num($('taxRate').value),
+      horizon: Math.max(12, Math.round(num($('horizon').value)))
+    };
+  }
+
+  /* ---------- 차량·세금 ---------- */
+  function carCost(v){
+    var Net = Math.max(0, v.price - v.promo);
+    var B = (v.kind === 'new') ? (Net / 1.1) : Math.max(Net, v.std || 0);
+    var rate = (v.body === 'compact') ? RATE_COMPACT : (v.body === 'van' ? RATE_VAN : RATE_NORMAL);
+    var taxRaw = Math.floor(B * rate / 100);
+    var reliefMax = 0;
+    if(v.body === 'compact') reliefMax = 750000;
+    else if(v.body === 'ev' || v.body === 'hydrogen') reliefMax = 1400000;
+    var relief = Math.min(taxRaw, reliefMax);
+    var acq = taxRaw - relief;
+    var bond = v.bondExempt ? 0 : Math.round(B * v.bondRate / 100 * v.bondDisc / 100);
+    var E = acq + bond + v.otherReg;
+    return { Net: Net, B: B, rate: rate, taxRaw: taxRaw, reliefMax: reliefMax, relief: relief, acq: acq, bond: bond, E: E };
+  }
+
+  /* ---------- 계산 ---------- */
+  function compute(v){
+    var c = carCost(v);
+    var Net = c.Net, E = c.E;
+    var i = Math.pow(1 + v.depRate * (1 - DEP_TAX) / 100, 1 / 12) - 1;
+    var df = function(t){ return 1 / Math.pow(1 + i, t); };
+
+    var useBase = Net * DED_SHARE;
+    var dedCash = (v.kind === 'used') ? Math.min(useBase * 0.30, DED_CAP) * v.taxRate / 100 : 0;
+    var dedCard = (v.kind === 'used') ? Math.min(useBase * 0.15, DED_CAP) * v.taxRate / 100 : 0;
+
+    var cbLump = Math.min(Math.round(Net * v.cb / 100), v.cap);
+    var finC = Math.max(0, Net - v.down);
+    var schedC = schedule(finC, v.cRate, v.cMonths, 'pi');
+    var cbInst = v.cbInstall ? Math.min(Math.round(finC * v.cb / 100), v.cap) : 0;
+
+    var finL = Math.max(0, Net - v.down);
+    var schedL = schedule(finL, v.lRate, v.lMonths, v.lMethod);
+
+    var pre = { k: 0, bal: 0, fee: 0 };
+    if(v.pMonth > 0 && v.pMonth < v.lMonths && finL > 0){
+      var k = Math.min(v.pMonth, schedL.length);
+      var bal = schedL[k - 1].bal;
+      var fee = (k >= 36) ? 0 : (bal * v.pRate / 100 * ((v.lMonths - k) / v.lMonths));
+      pre = { k: k, bal: bal, fee: fee };
+    }
+
+    /* PV of a schedule, optionally cut at month k and replaced by payoff */
+    function pvSched(sched, cut, payoff){
+      var s = 0, n = sched.length;
+      for(var t = 0; t < n; t++){
+        if(cut && sched[t].t > cut) break;
+        s += sched[t].pay * df(sched[t].t);
+      }
+      if(cut && payoff) s += payoff * df(cut);
+      return s;
+    }
+
+    var finPVC = (finC > 0) ? (pvSched(schedC) - finC) : 0;
+    var finPVL = (finL > 0 ? (pvSched(schedL, pre.k, pre.k ? pre.bal + pre.fee : 0) - finL) : 0) + v.lFee;
+    var loanOutNominal = (finL > 0 ? (sumPay(schedL.slice(0, pre.k || schedL.length)) + (pre.k ? pre.bal + pre.fee : 0)) : 0) + v.lFee;
+    if(pre.k) loanOutNominal = sumPay(schedL.slice(0, pre.k)) + pre.bal + pre.fee + v.lFee;
+
+    var base = Net + E;
+    var M = {
+      cash:  { name: '현금',      pv: base - dedCash * df(12), out: base, cb: 0, ded: dedCash, fin: 0, monthly: 0, finPV: 0, sched: null },
+      lump:  { name: '카드 일시불', pv: base - cbLump * df(1) - dedCard * df(12), out: base, cb: cbLump, ded: dedCard, fin: 0, monthly: 0, finPV: 0, sched: null },
+      inst:  { name: '카드 할부',   pv: base + finPVC - cbInst * df(1) - dedCard * df(12), out: v.down + E + sumPay(schedC), cb: cbInst, ded: dedCard, fin: finC, monthly: schedC.length ? schedC[0].pay : 0, finPV: finPVC, sched: schedC, interest: sumInt(schedC) },
+      loan:  { name: '자동차 대출', pv: base + finPVL - 0, out: v.down + E + loanOutNominal, cb: 0, ded: 0, fin: finL, monthly: schedL.length ? schedL[0].pay : 0, finPV: finPVL, sched: schedL, interest: sumInt(schedL) }
+    };
+    M.inst.outNominalNet = M.inst.out - M.inst.cb - M.inst.ded;
+    M.loan.outNominalNet = M.loan.out - M.loan.ded - M.loan.cb;
+
+    var order = ['cash', 'lump', 'inst', 'loan'];
+    var best = order[0], worst = order[0];
+    for(var q = 1; q < order.length; q++){
+      if(M[order[q]].pv < M[best].pv) best = order[q];
+      if(M[order[q]].pv > M[worst].pv) worst = order[q];
+    }
+
+    return {
+      v: v, c: c, i: i, M: M, order: order, best: best, worst: worst,
+      cbLump: cbLump, cbInst: cbInst, dedCash: dedCash, dedCard: dedCard,
+      finC: finC, finL: finL, schedC: schedC, schedL: schedL, pre: pre,
+      oppCash: base * (Math.pow(1 + i, v.horizon) - 1)
+    };
+  }
+
+  /* ---------- 탭 1 렌더 ---------- */
+  var lastCopy = '';
+
+  function render(){
+    var v = readCommon();
+    var R = compute(v);
+    var M = R.M, c = R.c, Net = c.Net, E = c.E;
+
+    $('vBase').textContent = won(c.B) + '원';
+    $('vTaxRaw').textContent = won(c.taxRaw) + '원';
+    $('vRelief').textContent = c.relief > 0 ? '−' + won(c.relief) + '원' : '없음';
+    $('vBond').textContent = c.bond > 0 ? won(c.bond) + '원' : (v.bondExempt ? '면제' : '0원');
+    $('vOther').textContent = won(v.otherReg) + '원';
+    $('vEtot').textContent = won(E) + '원';
+
+    $('heroName').textContent = M[R.best].name;
+    var gapPV = M[R.worst].pv - M[R.best].pv;
+    var dBest = M[R.best].pv - M.cash.pv;
+    $('heroSub').innerHTML = '실질 총비용 <b>' + won(M[R.best].pv) + '원</b> · 가장 비싼 ' + M[R.worst].name + '보다 <b>' + won(gapPV) + '원</b> 적습니다. 현금보다 ' + (dBest <= 0 ? '−' : '+') + won(Math.abs(dBest)) + '원 차이입니다.';
+    $('kGap').textContent = eok(gapPV);
+    $('kGapNote').textContent = M[R.worst].name + ' − ' + M[R.best].name;
+    $('kCash').textContent = eok(M.cash.pv);
+    $('kInst').textContent = won(M.inst.monthly) + '원';
+    $('kInstNote').textContent = v.cMonths + '개월 · 연 ' + v.cRate + '%';
+    var loanInt = M.loan.interest || 0;
+    $('kInt').textContent = eok(loanInt);
+    $('kIntNote').textContent = v.lMonths + '개월 · 연 ' + v.lRate + '%';
+
+    ['cash','lump','inst','loan'].forEach(function(key){
+      var el = document.querySelector('.mcard[data-m="' + key + '"]');
+      if(el) el.classList.toggle('win', key === R.best);
+    });
+
+    var LBL = { cash:'pvCash', lump:'pvLump', inst:'pvInst', loan:'pvLoan' };
+    var DBL = { cash:'dCash', lump:'dLump', inst:'dInst', loan:'dLoan' };
+    for(var key in LBL){
+      $(LBL[key]).textContent = eok(M[key].pv);
+      var d = M[key].pv - M.cash.pv;
+      $(DBL[key]).textContent = (key === 'cash') ? '기준' : (d <= 0 ? '현금보다 ' + eok(Math.abs(d)) + ' 적음' : '현금보다 ' + eok(d) + ' 많음');
+    }
+    $('oppCash').textContent = eok(R.oppCash);
+    $('bnCash').textContent = eok(M.cash.ded);
+    $('cbLump').textContent = eok(M.lump.cb);
+    $('dedLump').textContent = eok(M.lump.ded);
+    $('mpInst').textContent = won(M.inst.monthly) + '원';
+    $('intInst').textContent = eok(M.inst.interest || 0);
+    $('mpLoan').textContent = won(M.loan.monthly) + '원';
+    $('intLoan').textContent = eok((M.loan.interest || 0) + v.lFee);
+
+    /* 4-way table */
+    var rows = [
+      ['차량 대금 (할인 후)', won(Net) + '원', won(Net) + '원', won(Net) + '원', won(Net) + '원'],
+      ['취득세·부대비용', won(E) + '원', won(E) + '원', won(E) + '원', won(E) + '원'],
+      ['이자', '0원', '0원', won(M.inst.interest || 0) + '원', won(M.loan.interest || 0) + '원'],
+      ['취급·중도상환수수료', '0원', '0원', '0원', won(v.lFee + (R.pre.fee || 0)) + '원'],
+      ['오토캐시백', '0원', '−' + won(M.lump.cb) + '원', '−' + won(M.inst.cb) + '원', '0원'],
+      ['소득공제 절세', '−' + won(M.cash.ded) + '원', '−' + won(M.lump.ded) + '원', '−' + won(M.inst.ded) + '원', '0원'],
+      ['명목 총지출', won(M.cash.out) + '원', won(M.lump.out) + '원', won(M.inst.out) + '원', won(M.loan.out) + '원']
+    ];
+    var html = '';
+    for(var r = 0; r < rows.length; r++){
+      html += '<tr>';
+      for(var ci = 0; ci < rows[r].length; ci++){
+        var cls = (ci === 0) ? 'k' : '';
+        if(ci > 0 && (rows[r][0] === '오토캐시백' || rows[r][0] === '소득공제 절세')) cls = 'plus';
+        html += '<td class="' + cls + '">' + rows[r][ci] + '</td>';
+      }
+      html += '</tr>';
+    }
+    $('bdBody').innerHTML = html;
+
+    $('thCash').textContent = '현금' + (R.best === 'cash' ? ' ★' : '');
+    $('thLump').textContent = '카드 일시불' + (R.best === 'lump' ? ' ★' : '');
+    $('thInst').textContent = '카드 할부' + (R.best === 'inst' ? ' ★' : '');
+    $('thLoan').textContent = '대출' + (R.best === 'loan' ? ' ★' : '');
+    $('thCash').className = R.best === 'cash' ? 'win' : '';
+    $('thLump').className = R.best === 'lump' ? 'win' : '';
+    $('thInst').className = R.best === 'inst' ? 'win' : '';
+    $('thLoan').className = R.best === 'loan' ? 'win' : '';
+    $('ftCash').textContent = won(M.cash.pv) + '원';
+    $('ftLump').textContent = won(M.lump.pv) + '원';
+    $('ftInst').textContent = won(M.inst.pv) + '원';
+    $('ftLoan').textContent = won(M.loan.pv) + '원';
+
+    /* 월별 표 */
+    var marks = [12, 24, 36, 48, 60, 84, 120].filter(function(m){ return m <= Math.max(v.cMonths, v.lMonths, 12); });
+    if(marks[marks.length - 1] !== Math.max(v.cMonths, v.lMonths)) marks.push(Math.max(v.cMonths, v.lMonths));
+    var mh = '';
+    for(var mi = 0; mi < marks.length; mi++){
+      var t = marks[mi];
+      var sc = R.schedC[t - 1] || null, sl = R.schedL[t - 1] || null;
+      var cumInt = 0;
+      for(var q = 0; q < Math.min(t, R.schedL.length); q++) cumInt += R.schedL[q].interest;
+      mh += '<tr>'
+        + '<td class="k">' + t + '개월</td>'
+        + '<td>' + (sc ? won(sc.pay) + '원' : '상환 완료') + '</td>'
+        + '<td>' + (sc ? won(sc.bal) + '원' : '0원') + '</td>'
+        + '<td>' + (sl ? won(sl.pay) + '원' : (R.pre.k && t >= R.pre.k ? '중도상환' : '상환 완료')) + '</td>'
+        + '<td>' + (sl ? won(sl.bal) + '원' : '0원') + '</td>'
+        + '<td>' + won(cumInt) + '원</td>'
+        + '</tr>';
+    }
+    $('mBody').innerHTML = mh;
+
+    /* 소득공제 박스 */
+    if(v.kind === 'used'){
+      var useAmt = Net * DED_SHARE;
+      $('dedBox').innerHTML = '<b>중고차 소득공제 10%</b> — 구입금액 ' + won(Net) + '원의 10%인 <b>' + won(useAmt) + '원</b>이 신용카드 등 사용금액에 포함됩니다. '
+        + '현금·체크(공제율 30%)는 소득공제 <b>' + won(Math.min(useAmt * 0.30, DED_CAP)) + '원</b> → 세금 <b>' + won(R.dedCash) + '원</b> 감소, '
+        + '신용카드(15%)는 <b>' + won(Math.min(useAmt * 0.15, DED_CAP)) + '원</b> → <b>' + won(R.dedCard) + '원</b> 감소로 차이가 납니다. '
+        + '대출로 결제한 부분은 카드·현금 사용액이 아니어서 공제에서 빠집니다. 다른 공제와 합산해 한도가 남아 있어야 하니 <a href="https://turtlepark88-lab.github.io/tax-calc/">3호 연말정산 계산기</a>에서 한도를 함께 확인하세요.';
+    } else {
+      $('dedBox').innerHTML = '<b>신차는 소득공제 대상이 아닙니다</b> — 신용카드 등 사용금액 소득공제에서 취득세·등록세가 부과되는 재산의 구입비용은 제외됩니다. 중고차만 구입금액의 10%가 사용금액에 포함됩니다. 신차 구매에서 세금을 줄이려면 <a href="https://turtlepark88-lab.github.io/tax-calc/">3호 연말정산 계산기</a>에서 연금저축·IRP, 월세, 카드 사용액을 함께 확인하세요.';
+    }
+
+    /* 경고 */
+    var warns = [];
+    if(v.kind === 'new' && (v.body === 'ev')) warns.push('<b>전기차 취득세 감면(140만원)은 2026년 12월 31일 취득분까지</b>입니다. 등록일 기준이라 출고가 1월로 넘어가면 감면이 사라지고, 2027년부터는 한도가 70만원으로 줄어드는 개편안이 발표돼 있습니다.');
+    if(v.kind === 'new' && v.body === 'passenger' && v.promo === 0) warns.push('제조사 프로모션을 0원으로 두셨습니다. 12월에는 현대 K-세일 페스타(아반떼 100만·그랜저·싼타페 100만), 기아 9월 생산분 할인(쏘렌토·카니발·K5 150만)·신기록 기념 특별혜택(150만)이 있습니다.');
+    if(v.cRate === 0 && v.promo > 0) warns.push('무이자 할부와 제조사 할인은 중복되지 않는 경우가 많습니다(기아 하이브리드 48개월 무이자, 그랜저 60개월 무이자). 할인을 받으려면 할부 금리를, 무이자를 택하려면 할인을 0원으로 바꿔 두 경우를 각각 계산해 보세요.');
+    if(v.cbInstall && v.cb > 0) warns.push('카드 할부에 캐시백을 적용했습니다. 현대카드·삼성카드는 카드 할부 이용 시 캐시백과 포인트 적립을 주지 않으니, 실제 신청 전에 해당 카드사 조건을 확인하세요.');
+    if(v.kind === 'used' && !v.bondExempt) warns.push('중고차는 실제 거래가와 시가표준액 중 <b>큰 금액</b>으로 취득세를 냅니다. 시가표준액을 0으로 두면 거래가 기준으로만 계산되니, 등록 전 관할 지자체에서 확인한 값을 넣으세요.');
+    if(v.pMonth > 0 && v.pMonth >= 36) warns.push('중도상환수수료는 대출일로부터 3년(36개월)까지만 부과됩니다. 36개월 이후 상환은 수수료 0원으로 계산했습니다.');
+    if(warns.length){ $('warnBox').hidden = false; $('warnBox').innerHTML = warns.join('<br><br>'); }
+    else { $('warnBox').hidden = true; }
+
+    /* 대출 상품 비교 */
+    var srcs = [
+      { n: 'KB 매직카 (은행·신차)', r: 5.95, note: '금융채 6개월 5.95~7.21%' },
+      { n: '하나 원큐오토론 (은행)', r: 5.33, note: 'CD 3개월 5.33~6.23%' },
+      { n: '하나 중고차 구입대출', r: 5.985, note: '2026-12 조회 5.985%' },
+      { n: 'KB캐피탈 다이렉트 (신차)', r: 8.3, note: '6.5~10.0%, 중도상환 1%' },
+      { n: '우리금융캐피탈 (중고차)', r: 8.3, note: '3등급 8.3%, 1등급 7.5%' },
+      { n: '카드 할부 (내 조건)', r: v.cRate, note: v.cRate === 0 ? '무이자 프로모션' : '카드사 슬림할부' }
+    ];
+    var lh = '';
+    for(var si = 0; si < srcs.length; si++){
+      var s = srcs[si];
+      var sc2 = schedule(R.finL, s.r, v.lMonths, v.lMethod);
+      var pi = sumInt(sc2);
+      var mp = sc2.length ? sc2[0].pay : 0;
+      lh += '<tr><td class="l">' + s.n + '<span class="n">' + s.note + '</span></td>'
+        + '<td>연 ' + s.r + '%</td>'
+        + '<td class="l">' + won(R.finL) + '원 · ' + v.lMonths + '개월</td>'
+        + '<td>' + (s.n.indexOf('캐피탈') >= 0 ? '0~2%' : '0.54~0.96%') + '</td>'
+        + '<td class="' + (pi === Math.min.apply(null, srcs.map(function(x){ var a = schedule(R.finL, x.r, v.lMonths, v.lMethod); return sumInt(a); })) ? 'pos' : '') + '">' + won(pi) + '원<span class="n">월 ' + won(mp) + '원</span></td></tr>';
+    }
+    $('loanCmpBody').innerHTML = lh;
+
+    $('nowTag').textContent = '차량대금 ' + won(Net) + '원 + 부대비용 ' + won(E) + '원';
+    lastCopy = buildCopyText(R);
+    renderMixed();
+  }
+
+  function buildCopyText(R){
+    var v = R.v, M = R.M, c = R.c;
+    var lines = [];
+    lines.push('[돈되는노트] 신차·중고차 결제 방법 비교 (2026-12 기준)');
+    lines.push((v.kind === 'new' ? '신차' : '중고차') + ' · 차량가 ' + won(v.price) + '원 · 할인 ' + won(v.promo) + '원');
+    lines.push('취득세 ' + won(c.acq) + '원 + 공채 ' + won(c.bond) + '원 + 기타 ' + won(v.otherReg) + '원 = 부대비용 ' + won(c.E) + '원');
+    lines.push('');
+    lines.push('① 현금: 실질 ' + won(M.cash.pv) + '원 (기회비용 ' + won(R.oppCash) + '원, 절세 ' + won(M.cash.ded) + '원)');
+    lines.push('② 카드 일시불: 실질 ' + won(M.lump.pv) + '원 (캐시백 ' + won(M.lump.cb) + '원)');
+    lines.push('③ 카드 할부: 실질 ' + won(M.inst.pv) + '원 (월 ' + won(M.inst.monthly) + '원, 이자 ' + won(M.inst.interest || 0) + '원)');
+    lines.push('④ 대출: 실질 ' + won(M.loan.pv) + '원 (월 ' + won(M.loan.monthly) + '원, 이자 ' + won(M.loan.interest || 0) + '원)');
+    lines.push('');
+    lines.push('가장 유리: ' + M[R.best].name + ' (가장 비싼 ' + M[R.worst].name + '보다 ' + won(M[R.worst].pv - M[R.best].pv) + '원 적음)');
+    lines.push('계산: https://turtlepark88-lab.github.io/car-calc/');
+    return lines.join('\n');
+  }
+
+  function copyText(text, btn){
+    var done = function(){
+      btn.classList.add('done');
+      var old = btn.textContent;
+      btn.textContent = '복사됨';
+      setTimeout(function(){ btn.classList.remove('done'); btn.textContent = old; }, 1600);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
+    } else { fallback(text, done); }
+  }
+  function fallback(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); done(); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 탭 2: 혼합 ---------- */
+  function readMixed(){
+    return {
+      rC: num($('mxCash').value), rK: num($('mxCard').value), rL: num($('mxLoan').value),
+      rate: num($('mxRate').value), months: Math.max(1, Math.round(num($('mxMonths').value))),
+      method: $('mxMethod').value, cb: num($('mxCb').value)
+    };
+  }
+
+  function mixedCalc(){
+    var v = readCommon();
+    var c = carCost(v);
+    var m = readMixed();
+    var Net = c.Net, E = c.E;
+    var i = Math.pow(1 + v.depRate * (1 - DEP_TAX) / 100, 1 / 12) - 1;
+    var df = function(t){ return 1 / Math.pow(1 + i, t); };
+    var sum = m.rC + m.rK + m.rL;
+    if(sum <= 0){ sum = 100; m.rC = 30; m.rK = 20; m.rL = 50; }
+    var cashAmt = Net * m.rC / sum;
+    var cardAmt = Net * m.rK / sum;
+    var loanAmt = Net - cashAmt - cardAmt;
+
+    var cb = Math.min(Math.round(cardAmt * m.cb / 100), v.cap);
+    var ded = (v.kind === 'used') ? Math.min(cashAmt * DED_SHARE * 0.30 + cardAmt * DED_SHARE * 0.15, DED_CAP) * v.taxRate / 100 : 0;
+    var sched = schedule(loanAmt, m.rate, m.months, m.method);
+    var finPV = (loanAmt > 0) ? (pvOf(sched, df) - loanAmt) : 0;
+    var pv = Net + E + finPV - cb * df(1) - ded * df(12);
+
+    /* 비교: 전액 현금 / 전액 대출 / 전액 카드 */
+    var dedCash = (v.kind === 'used') ? Math.min(Net * DED_SHARE * 0.30, DED_CAP) * v.taxRate / 100 : 0;
+    var pvCash = Net + E - dedCash * df(12);
+    var schedAll = schedule(Net, m.rate, m.months, m.method);
+    var pvLoan = Net + E + (pvOf(schedAll, df) - Net);
+    var cbAll = Math.min(Math.round(Net * m.cb / 100), v.cap);
+    var dedCard = (v.kind === 'used') ? Math.min(Net * DED_SHARE * 0.15, DED_CAP) * v.taxRate / 100 : 0;
+    var pvCard = Net + E - cbAll * df(1) - dedCard * df(12);
+
+    return { v: v, c: c, m: m, sum: sum, cashAmt: cashAmt, cardAmt: cardAmt, loanAmt: loanAmt, cb: cb, ded: ded, sched: sched, pv: pv, pvCash: pvCash, pvLoan: pvLoan, pvCard: pvCard, finPV: finPV, dedCash: dedCash, dedCard: dedCard, cbAll: cbAll };
+  }
+  function pvOf(sched, df){
+    var s = 0;
+    for(var t = 0; t < sched.length; t++) s += sched[t].pay * df(sched[t].t);
+    return s;
+  }
+
+  function renderMixed(){
+    var X = mixedCalc();
+    var Net = X.c.Net;
+    $('mxNetTag').textContent = '차량대금 ' + won(Net) + '원';
+    $('mxCashAmt').textContent = won(X.cashAmt) + '원';
+    $('mxCardAmt').textContent = won(X.cardAmt) + '원';
+    $('mxLoanAmt').textContent = won(X.loanAmt) + '원';
+    $('mxETot').textContent = won(X.c.E) + '원';
+    $('mxTotal').textContent = won(Net + X.c.E) + '원';
+    $('mxSumTag').textContent = '합계 ' + Math.round(X.sum) + '%';
+
+    var pc = X.cashAmt / (Net || 1) * 100, pk = X.cardAmt / (Net || 1) * 100, pl = X.loanAmt / (Net || 1) * 100;
+    $('lgCash').textContent = Math.round(pc) + '%';
+    $('lgCard').textContent = Math.round(pk) + '%';
+    $('lgLoan').textContent = Math.round(pl) + '%';
+    $('barCash').style.width = pc + '%';
+    $('barCard').style.width = pk + '%';
+    $('barLoan').style.width = pl + '%';
+
+    $('mxPv').innerHTML = won(X.pv) + '<small>원</small>';
+    $('mxSub').innerHTML = '현금 ' + won(X.cashAmt) + ' + 카드 ' + won(X.cardAmt) + ' + 대출 ' + won(X.loanAmt) + ' 조합. '
+      + '대출 이자를 현재가치로 ' + won(X.finPV) + '원 부담하고, 캐시백 ' + won(X.cb) + '원·절세 ' + won(X.ded) + '원을 받습니다.';
+    var dCash = X.pv - X.pvCash, dLoan = X.pv - X.pvLoan;
+    $('mxVsCash').textContent = (dCash <= 0 ? '−' : '+') + won(Math.abs(dCash)) + '원';
+    $('mxVsLoan').textContent = (dLoan <= 0 ? '−' : '+') + won(Math.abs(dLoan)) + '원';
+    $('mxMonthly').textContent = won(X.sched.length ? X.sched[0].pay : 0) + '원';
+    $('mxMonthlyNote').textContent = X.m.months + '개월 · 연 ' + X.m.rate + '%';
+    $('mxBenefit').textContent = eok(X.cb + X.ded);
+
+    var rows = '';
+    rows += '<tr><td class="k">현금</td><td>' + won(X.cashAmt) + '원</td><td>0원</td><td>소득공제 ' + won(X.cashAmt * DED_SHARE * 0.30 * X.v.taxRate / 100) + '원</td></tr>';
+    rows += '<tr><td class="k">카드 일시불</td><td>' + won(X.cardAmt) + '원</td><td>0원</td><td>캐시백 ' + won(X.cb) + '원</td></tr>';
+    rows += '<tr><td class="k">자동차 대출</td><td>' + won(X.loanAmt) + '원</td><td>' + won(X.sched.reduce(function(a, b){ return a + b.interest; }, 0)) + '원</td><td>없음</td></tr>';
+    rows += '<tr><td class="k">부대비용</td><td>' + won(X.c.E) + '원</td><td>0원</td><td>현금 결제</td></tr>';
+    $('mxBody').innerHTML = rows;
+
+    var cmp = [
+      ['전액 현금', X.pvCash, 0, ''],
+      ['혼합 (' + Math.round(pc) + '/' + Math.round(pk) + '/' + Math.round(pl) + ')', X.pv, 0, won(X.sched.length ? X.sched[0].pay : 0) + '원'],
+      ['전액 카드 일시불', X.pvCard, 0, ''],
+      ['전액 대출', X.pvLoan, 0, won(schedule(Net, X.m.rate, X.m.months, X.m.method).length ? annuity(Net, X.m.rate, X.m.months) : 0) + '원']
+    ];
+    var min = Math.min(X.pvCash, X.pv, X.pvCard, X.pvLoan);
+    var ch = '';
+    for(var r = 0; r < cmp.length; r++){
+      var cls = cmp[r][1] === min ? 'pos' : '';
+      ch += '<tr' + (r === 1 ? ' class="hl"' : '') + '><td class="k">' + cmp[r][0] + '</td><td class="' + cls + '">' + won(cmp[r][1]) + '원</td><td>' + ((cmp[r][1] - X.pv <= 0 ? '−' : '+') + won(Math.abs(cmp[r][1] - X.pv)) + '원') + '</td><td>' + (cmp[r][3] || '-') + '</td></tr>';
+    }
+    $('mxCmpBody').innerHTML = ch;
+
+    var tips = [];
+    var pvGap = X.pvCash - X.pv;
+    if(pvGap > 0) tips.push('지금 조합이 전액 현금보다 <b>' + won(pvGap) + '원</b> 유리합니다. 대출 금리(연 ' + X.m.rate + '%)가 예금 세후 수익률(연 ' + (X.v.depRate * (1 - DEP_TAX)).toFixed(2) + '%)보다 높은데도 그런 이유는 캐시백과 소득공제, 그리고 현금을 남겨 둔 기간의 예금 이자 때문입니다. 대출 금리를 올려 보면 금세 역전됩니다.');
+    else tips.push('전액 현금이 <b>' + won(-pvGap) + '원</b> 더 유리합니다. 대출 금리(연 ' + X.m.rate + '%)가 예금 세후 수익률(연 ' + (X.v.depRate * (1 - DEP_TAX)).toFixed(2) + '%)보다 높아, 빌린 돈의 이자가 현금을 지킨 이자보다 큽니다.');
+    if(X.v.kind === 'used') tips.push('중고차라 현금 비중을 늘리면 소득공제 공제율이 30%로 올라갑니다(카드는 15%). 지금 조합의 절세액은 ' + won(X.ded) + '원입니다.');
+    tips.push('부대비용 ' + won(X.c.E) + '원은 어떤 조합에서도 현금으로 나갑니다. 대출·할부는 차량 대금에만 적용됩니다.');
+    $('mxNote').innerHTML = tips.join('<br><br>');
+    $('mxCarNote').innerHTML = '차량 조건은 ①탭 입력을 그대로 씁니다 — ' + (X.v.kind === 'new' ? '신차' : '중고차') + ' ' + won(Net) + '원(할인 후), 부대비용 ' + won(X.c.E) + '원. <a href="#" id="mxGoTab1b">①탭에서 차량 정보 바꾸기 →</a>';
+    lastCopy = buildMixedCopy(X);
+  }
+
+  function buildMixedCopy(X){
+    var lines = ['[돈되는노트] 혼합 결제 계산 (2026-12 기준)'];
+    lines.push('차량대금 ' + won(X.c.Net) + '원 + 부대비용 ' + won(X.c.E) + '원');
+    lines.push('현금 ' + won(X.cashAmt) + ' / 카드 ' + won(X.cardAmt) + ' / 대출 ' + won(X.loanAmt));
+    lines.push('실질 총비용 ' + won(X.pv) + '원 (전액 현금 ' + won(X.pvCash) + '원, 전액 대출 ' + won(X.pvLoan) + '원)');
+    lines.push('대출 월 ' + won(X.sched.length ? X.sched[0].pay : 0) + '원 · 이자 ' + won(X.sched.reduce(function(a,b){ return a+b.interest; }, 0)) + '원');
+    lines.push('캐시백 ' + won(X.cb) + '원 + 절세 ' + won(X.ded) + '원');
+    lines.push('계산: https://turtlepark88-lab.github.io/car-calc/');
+    return lines.join('\n');
+  }
+
+  /* ---------- 이벤트 ---------- */
+  function bindMoney(ids){
+    ids.forEach(function(id){
+      var el = $(id);
+      if(!el) return;
+      el.addEventListener('input', function(){
+        var pos = this.value.length - this.selectionStart;
+        this.value = moneyFmt(this.value);
+        var np = Math.max(0, this.value.length - pos);
+        try{ this.setSelectionRange(np, np); }catch(e){}
+      });
+    });
+  }
+
+  var MONEY = ['price','promo','stdPrice','otherReg','cardCap','down','loanFee'];
+  bindMoney(MONEY);
+
+  var ALL = ['kind','bodyType','price','promo','stdPrice','bondExempt','bondRate','bondDisc','otherReg','depositRate','cardCb','cardCap','cardMonths','cardRate','cardCbInstall','loanRate','loanMonths','loanMethod','down','loanFee','prepayMonth','prepayRate','taxRate','horizon'];
+  ALL.forEach(function(id){
+    var el = $(id);
+    if(!el) return;
+    el.addEventListener('input', render);
+    el.addEventListener('change', render);
+  });
+  ['mxCash','mxCard','mxLoan','mxRate','mxMonths','mxMethod','mxCb'].forEach(function(id){
+    var el = $(id);
+    if(!el) return;
+    el.addEventListener('input', renderMixed);
+    el.addEventListener('change', renderMixed);
+  });
+
+  /* 신차/중고차 전환 시 안내와 기본값 */
+  var otherTouched = false;
+  $('otherReg').addEventListener('input', function(){ otherTouched = true; });
+  function syncKind(){
+    var used = $('kind').value === 'used';
+    $('stdRow').hidden = !used;
+    $('tagKind').textContent = used ? '중고차 · 거래가(부가세 없음)' : '신차 · 부가세 포함가';
+    $('priceHint').textContent = used ? '매매상사와 합의한 거래가' : '부가세 포함 소비자가';
+    if(!otherTouched) $('otherReg').value = used ? '304,000' : '0';
+    $('otherHint').textContent = used ? '매매상사 관리비 30만 + 인지 3,000 + 수수료 1,000' : '수수료 1,000원·번호판·대행';
+    if(!used) $('stdPrice').value = '0';
+    render();
+  }
+  $('kind').addEventListener('change', syncKind);
+
+  var BODY_HINT = {
+    passenger: '취득세 7% · 감면 없음 (하이브리드 포함)',
+    compact: '취득세 4% · 75만원까지 감면 (2027-12-31)',
+    ev: '취득세 7% · 140만원 감면 (2026-12-31 취득분)',
+    hydrogen: '취득세 7% · 140만원 감면 (2027-12-31)',
+    van: '취득세 5% · 감면 없음'
+  };
+  $('bodyType').addEventListener('change', function(){ $('bodyHint').textContent = BODY_HINT[this.value]; render(); });
+
+  document.querySelectorAll('[data-cardrate]').forEach(function(b){
+    b.addEventListener('click', function(){
+      $('cardRate').value = this.getAttribute('data-cardrate');
+      document.querySelectorAll('[data-cardrate]').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+    });
+  });
+  document.querySelectorAll('[data-loanrate]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var r = this.getAttribute('data-loanrate');
+      $('loanRate').value = r;
+      $('loanTag').textContent = (r === '0') ? '제조사 무이자' : (r === '8.3' ? '캐피탈' : '은행 오토론');
+      document.querySelectorAll('[data-loanrate]').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+    });
+  });
+
+  /* 프리셋 */
+  var PRESETS = {
+    avante: function(){
+      $('kind').value = 'new'; $('bodyType').value = 'passenger';
+      $('price').value = '27,710,000'; $('promo').value = '1,000,000';
+      $('cardCb').value = '1.3'; $('cardMonths').value = '36'; $('cardRate').value = '4.9';
+      $('cardCbInstall').checked = false; $('loanRate').value = '5.95'; $('loanMonths').value = '60';
+      $('loanMethod').value = 'pi'; $('down').value = '0'; $('loanFee').value = '0';
+      $('prepayMonth').value = '0'; $('bondExempt').checked = true; $('otherReg').value = '0';
+      $('taxRate').value = '15'; $('horizon').value = '60'; $('depositRate').value = '3.56';
+      $('bodyHint').textContent = BODY_HINT.passenger;
+      otherTouched = true;
+    },
+    sorento: function(){
+      $('kind').value = 'new'; $('bodyType').value = 'passenger';
+      $('price').value = '42,990,000'; $('promo').value = '1,500,000';
+      $('cardCb').value = '1.3'; $('cardMonths').value = '48'; $('cardRate').value = '0';
+      $('cardCbInstall').checked = false; $('loanRate').value = '5.95'; $('loanMonths').value = '60';
+      $('loanMethod').value = 'pi'; $('down').value = '0';
+      $('bondExempt').checked = true; $('otherReg').value = '0';
+      $('taxRate').value = '15'; $('horizon').value = '60'; $('depositRate').value = '3.56';
+      $('bodyHint').textContent = BODY_HINT.passenger; otherTouched = true;
+    },
+    grandeur: function(){
+      $('kind').value = 'new'; $('bodyType').value = 'passenger';
+      $('price').value = '53,100,000'; $('promo').value = '1,000,000';
+      $('cardCb').value = '1.3'; $('cardMonths').value = '60'; $('cardRate').value = '0';
+      $('cardCbInstall').checked = false; $('loanRate').value = '5.95'; $('loanMonths').value = '60';
+      $('loanMethod').value = 'pi'; $('down').value = '10,420,000';
+      $('bondExempt').checked = true; $('otherReg').value = '0';
+      $('taxRate').value = '15'; $('horizon').value = '60'; $('depositRate').value = '3.56';
+      $('bodyHint').textContent = BODY_HINT.passenger; otherTouched = true;
+    },
+    used: function(){
+      $('kind').value = 'used'; $('bodyType').value = 'passenger';
+      $('price').value = '18,000,000'; $('promo').value = '0'; $('stdPrice').value = '16,000,000';
+      $('cardCb').value = '1.3'; $('cardMonths').value = '36'; $('cardRate').value = '5.5';
+      $('cardCbInstall').checked = false; $('loanRate').value = '5.985'; $('loanMonths').value = '36';
+      $('loanMethod').value = 'pi'; $('down').value = '0';
+      $('bondExempt').checked = true; $('otherReg').value = '304,000';
+      $('taxRate').value = '15'; $('horizon').value = '60'; $('depositRate').value = '3.56';
+      $('bodyHint').textContent = BODY_HINT.passenger; otherTouched = true;
+    }
+  };
+  document.querySelectorAll('[data-preset]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var k = this.getAttribute('data-preset');
+      if(PRESETS[k]) PRESETS[k]();
+      document.querySelectorAll('[data-preset]').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      syncKind();
+    });
+  });
+
+  $('resetAll').addEventListener('click', function(){
+    PRESETS.avante();
+    document.querySelectorAll('[data-preset]').forEach(function(x){ x.setAttribute('aria-pressed', 'false'); });
+    syncKind();
+  });
+  $('mxReset').addEventListener('click', function(){
+    $('mxCash').value = '30'; $('mxCard').value = '20'; $('mxLoan').value = '50';
+    $('mxRate').value = '5.95'; $('mxMonths').value = '60'; $('mxMethod').value = 'pi'; $('mxCb').value = '1.3';
+    renderMixed();
+  });
+
+  /* 탭 */
+  var tabBtns = { 1: $('tabBtn1'), 2: $('tabBtn2') };
+  function showTab(n){
+    for(var k in tabBtns){
+      var on = String(k) === String(n);
+      tabBtns[k].setAttribute('aria-selected', on ? 'true' : 'false');
+      var p = $('panel' + k);
+      if(p) p.hidden = !on;
+    }
+    if(String(n) === '2') renderMixed(); else render();
+  }
+  tabBtns[1].addEventListener('click', function(){ showTab(1); });
+  tabBtns[2].addEventListener('click', function(){ showTab(2); });
+
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a[data-jump]') : null;
+    if(a){
+      e.preventDefault();
+      var id = a.getAttribute('data-jump');
+      if(id === 'sources' && $('panel2') && !$('panel2').hidden) showTab(1);
+      var el = $(id);
+      if(el && el.scrollIntoView) el.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+    var go = e.target.closest ? e.target.closest('#mxGoTab1, #mxGoTab1b') : null;
+    if(go){ e.preventDefault(); showTab(1); window.scrollTo({top:0, behavior:'smooth'}); }
+  });
+
+  $('copy1').addEventListener('click', function(){ copyText(buildCopyText(compute(readCommon())), this); });
+  $('copy2').addEventListener('click', function(){ copyText(buildMixedCopy(mixedCalc()), this); });
+
+  /* 시작 */
+  syncKind();
+  render();
+})();
+</script>
+
+</body>
+</html>
