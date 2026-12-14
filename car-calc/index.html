@@ -588,7 +588,7 @@
             <div class="mt">④ 자동차 대출<span class="flag">최저</span></div><div class="mv" id="pvLoan">0원</div>
             <div class="md" id="dLoan">-</div>
             <ul>
-              <li><span>월 납입</span><b id="mpLoan">0원</b></li>
+              <li><span id="mpLoanLabel">월 납입</span><b id="mpLoan">0원</b></li>
               <li><span>이자·수수료</span><b id="intLoan">0원</b></li>
             </ul>
           </div>
@@ -1112,6 +1112,7 @@
     $('mpInst').textContent = won(M.inst.monthly) + '원';
     $('intInst').textContent = eok(M.inst.interest || 0);
     $('mpLoan').textContent = won(M.loan.monthly) + '원';
+    $('mpLoanLabel').textContent = (v.lMethod === 'pp') ? '첫 달 납입' : '월 납입';
     $('intLoan').textContent = eok((M.loan.interest || 0) + v.lFee);
 
     /* 4-way table */
@@ -1157,14 +1158,21 @@
     for(var mi = 0; mi < marks.length; mi++){
       var t = marks[mi];
       var sc = R.schedC[t - 1] || null, sl = R.schedL[t - 1] || null;
+      var paidOff = R.pre.k && t > R.pre.k;
+      var atPayoff = R.pre.k && t === R.pre.k;
       var cumInt = 0;
       for(var q = 0; q < Math.min(t, R.schedL.length); q++) cumInt += R.schedL[q].interest;
+      if(R.pre.k && t > R.pre.k){
+        cumInt = 0;
+        for(var q2 = 0; q2 < R.pre.k; q2++) cumInt += R.schedL[q2].interest;
+        cumInt += R.pre.fee;
+      }
       mh += '<tr>'
-        + '<td class="k">' + t + '개월</td>'
+        + '<td class="k">' + t + '개월' + (atPayoff ? ' <span class="sub">중도상환</span>' : '') + '</td>'
         + '<td>' + (sc ? won(sc.pay) + '원' : '상환 완료') + '</td>'
         + '<td>' + (sc ? won(sc.bal) + '원' : '0원') + '</td>'
-        + '<td>' + (sl ? won(sl.pay) + '원' : (R.pre.k && t >= R.pre.k ? '중도상환' : '상환 완료')) + '</td>'
-        + '<td>' + (sl ? won(sl.bal) + '원' : '0원') + '</td>'
+        + '<td>' + (paidOff ? '중도상환 완료' : (sl ? won(sl.pay) + '원' : (R.pre.k && t >= R.pre.k ? '중도상환' : '상환 완료'))) + '</td>'
+        + '<td>' + ((paidOff || atPayoff) ? '0원' : (sl ? won(sl.bal) + '원' : '0원')) + '</td>'
         + '<td>' + won(cumInt) + '원</td>'
         + '</tr>';
     }
