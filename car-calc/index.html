@@ -200,6 +200,7 @@
   .unit-tail{position:absolute; right:9px; top:50%; transform:translateY(-50%); font-size:12px; color:#8a97a8; pointer-events:none}
   .field.wide{grid-template-columns:1fr}
   .field.wide .inputwrap{margin-top:4px}
+  .field[hidden]{display:none}
   .ratepick{display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:2px 0 10px}
   .ratepick button{
     appearance:none; font:inherit; font-size:11.5px; font-weight:700; cursor:pointer; line-height:1.35;
@@ -240,7 +241,6 @@
 
   /* ---------- 4-way cards ---------- */
   .cmp4{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0 4px}
-  @media (min-width:1280px){ .cmp4{grid-template-columns:repeat(4,1fr)} }
   .mcard{border:1px solid var(--line); border-radius:12px; padding:12px 13px; background:#fff}
   .mcard .mt{font-size:11.5px; font-weight:800; color:#7a8798; letter-spacing:-.1px}
   .mcard .mv{font-size:19px; font-weight:800; letter-spacing:-.7px; font-variant-numeric:tabular-nums; margin:3px 0 1px; word-break:break-all}
@@ -1083,7 +1083,7 @@
     $('heroName').textContent = M[R.best].name;
     var gapPV = M[R.worst].pv - M[R.best].pv;
     var dBest = M[R.best].pv - M.cash.pv;
-    $('heroSub').innerHTML = '실질 총비용 <b>' + won(M[R.best].pv) + '원</b> · 가장 비싼 ' + M[R.worst].name + '보다 <b>' + won(gapPV) + '원</b> 적습니다. 현금보다 ' + (dBest <= 0 ? '−' : '+') + won(Math.abs(dBest)) + '원 차이입니다.';
+    $('heroSub').innerHTML = '실질 총비용 <b>' + won(M[R.best].pv) + '원</b> · 가장 비싼 ' + M[R.worst].name + '보다 <b>' + won(gapPV) + '원</b> 적습니다. 현금보다 ' + (dBest <= 0 ? '' : '') + won(Math.abs(dBest)) + '원 ' + (dBest <= 0 ? '적게 냅니다' : '많이 냅니다') + '.';
     $('kGap').textContent = eok(gapPV);
     $('kGapNote').textContent = M[R.worst].name + ' − ' + M[R.best].name;
     $('kCash').textContent = eok(M.cash.pv);
@@ -1115,13 +1115,14 @@
     $('intLoan').textContent = eok((M.loan.interest || 0) + v.lFee);
 
     /* 4-way table */
+    var sg = function(n){ return n > 0 ? '−' + won(n) + '원' : '0원'; };
     var rows = [
       ['차량 대금 (할인 후)', won(Net) + '원', won(Net) + '원', won(Net) + '원', won(Net) + '원'],
       ['취득세·부대비용', won(E) + '원', won(E) + '원', won(E) + '원', won(E) + '원'],
       ['이자', '0원', '0원', won(M.inst.interest || 0) + '원', won(M.loan.interest || 0) + '원'],
       ['취급·중도상환수수료', '0원', '0원', '0원', won(v.lFee + (R.pre.fee || 0)) + '원'],
-      ['오토캐시백', '0원', '−' + won(M.lump.cb) + '원', '−' + won(M.inst.cb) + '원', '0원'],
-      ['소득공제 절세', '−' + won(M.cash.ded) + '원', '−' + won(M.lump.ded) + '원', '−' + won(M.inst.ded) + '원', '0원'],
+      ['오토캐시백', '0원', sg(M.lump.cb), sg(M.inst.cb), '0원'],
+      ['소득공제 절세', sg(M.cash.ded), sg(M.lump.ded), sg(M.inst.ded), '0원'],
       ['명목 총지출', won(M.cash.out) + '원', won(M.lump.out) + '원', won(M.inst.out) + '원', won(M.loan.out) + '원']
     ];
     var html = '';
@@ -1193,24 +1194,25 @@
 
     /* 대출 상품 비교 */
     var srcs = [
-      { n: 'KB 매직카 (은행·신차)', r: 5.95, note: '금융채 6개월 5.95~7.21%' },
-      { n: '하나 원큐오토론 (은행)', r: 5.33, note: 'CD 3개월 5.33~6.23%' },
-      { n: '하나 중고차 구입대출', r: 5.985, note: '2026-12 조회 5.985%' },
-      { n: 'KB캐피탈 다이렉트 (신차)', r: 8.3, note: '6.5~10.0%, 중도상환 1%' },
-      { n: '우리금융캐피탈 (중고차)', r: 8.3, note: '3등급 8.3%, 1등급 7.5%' },
-      { n: '카드 할부 (내 조건)', r: v.cRate, note: v.cRate === 0 ? '무이자 프로모션' : '카드사 슬림할부' }
+      { n: 'KB 매직카 (은행·신차)', r: 5.95, note: '금융채 6개월 5.95~7.21%', amt: R.finL, m: v.lMonths, meth: v.lMethod, fee: '0.54~0.96%' },
+      { n: '하나 원큐오토론 (은행)', r: 5.33, note: 'CD 3개월 5.33~6.23%', amt: R.finL, m: v.lMonths, meth: v.lMethod, fee: '0.5%' },
+      { n: '하나 중고차 구입대출', r: 5.985, note: '2026-12 조회 5.985%', amt: R.finL, m: v.lMonths, meth: v.lMethod, fee: '0.54~0.96%' },
+      { n: 'KB캐피탈 다이렉트 (신차)', r: 8.3, note: '6.5~10.0%, 중도상환 1%', amt: R.finL, m: v.lMonths, meth: v.lMethod, fee: '0~2%' },
+      { n: '우리금융캐피탈 (중고차)', r: 8.3, note: '3등급 8.3%, 1등급 7.5%', amt: R.finL, m: v.lMonths, meth: v.lMethod, fee: '0~2%' },
+      { n: '카드 할부 (①탭 카드 조건)', r: v.cRate, note: v.cRate === 0 ? '무이자 프로모션' : '카드사 슬림할부', amt: R.finC, m: v.cMonths, meth: 'pi', fee: '없음' }
     ];
+    var ints = srcs.map(function(x){ return sumInt(schedule(x.amt, x.r, x.m, x.meth)); });
+    var minInt = Math.min.apply(null, ints);
     var lh = '';
     for(var si = 0; si < srcs.length; si++){
       var s = srcs[si];
-      var sc2 = schedule(R.finL, s.r, v.lMonths, v.lMethod);
-      var pi = sumInt(sc2);
+      var sc2 = schedule(s.amt, s.r, s.m, s.meth);
       var mp = sc2.length ? sc2[0].pay : 0;
       lh += '<tr><td class="l">' + s.n + '<span class="n">' + s.note + '</span></td>'
         + '<td>연 ' + s.r + '%</td>'
-        + '<td class="l">' + won(R.finL) + '원 · ' + v.lMonths + '개월</td>'
-        + '<td>' + (s.n.indexOf('캐피탈') >= 0 ? '0~2%' : '0.54~0.96%') + '</td>'
-        + '<td class="' + (pi === Math.min.apply(null, srcs.map(function(x){ var a = schedule(R.finL, x.r, v.lMonths, v.lMethod); return sumInt(a); })) ? 'pos' : '') + '">' + won(pi) + '원<span class="n">월 ' + won(mp) + '원</span></td></tr>';
+        + '<td class="l">' + won(s.amt) + '원 · ' + s.m + '개월</td>'
+        + '<td>' + s.fee + '</td>'
+        + '<td class="' + (ints[si] === minInt ? 'pos' : '') + '">' + won(ints[si]) + '원<span class="n">월 ' + won(mp) + '원</span></td></tr>';
     }
     $('loanCmpBody').innerHTML = lh;
 
