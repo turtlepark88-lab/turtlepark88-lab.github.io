@@ -1332,8 +1332,10 @@
     $('mxBenefit').textContent = eok(X.cb + X.ded);
 
     var rows = '';
-    rows += '<tr><td class="k">현금</td><td>' + won(X.cashAmt) + '원</td><td>0원</td><td>소득공제 ' + won(X.cashAmt * DED_SHARE * 0.30 * X.v.taxRate / 100) + '원</td></tr>';
-    rows += '<tr><td class="k">카드 일시불</td><td>' + won(X.cardAmt) + '원</td><td>0원</td><td>캐시백 ' + won(X.cb) + '원</td></tr>';
+    var dedCashRow = (X.v.kind === 'used') ? ('소득공제 ' + won(X.cashAmt * DED_SHARE * 0.30 * X.v.taxRate / 100) + '원') : '신차는 공제 없음';
+    var dedCardRow = (X.v.kind === 'used') ? ('캐시백 ' + won(X.cb) + '원 + 공제 ' + won(X.cardAmt * DED_SHARE * 0.15 * X.v.taxRate / 100) + '원') : ('캐시백 ' + won(X.cb) + '원');
+    rows += '<tr><td class="k">현금</td><td>' + won(X.cashAmt) + '원</td><td>0원</td><td>' + dedCashRow + '</td></tr>';
+    rows += '<tr><td class="k">카드 일시불</td><td>' + won(X.cardAmt) + '원</td><td>0원</td><td>' + dedCardRow + '</td></tr>';
     rows += '<tr><td class="k">자동차 대출</td><td>' + won(X.loanAmt) + '원</td><td>' + won(X.sched.reduce(function(a, b){ return a + b.interest; }, 0)) + '원</td><td>없음</td></tr>';
     rows += '<tr><td class="k">부대비용</td><td>' + won(X.c.E) + '원</td><td>0원</td><td>현금 결제</td></tr>';
     $('mxBody').innerHTML = rows;
@@ -1348,7 +1350,7 @@
     var ch = '';
     for(var r = 0; r < cmp.length; r++){
       var cls = cmp[r][1] === min ? 'pos' : '';
-      ch += '<tr' + (r === 1 ? ' class="hl"' : '') + '><td class="k">' + cmp[r][0] + '</td><td class="' + cls + '">' + won(cmp[r][1]) + '원</td><td>' + ((cmp[r][1] - X.pv <= 0 ? '−' : '+') + won(Math.abs(cmp[r][1] - X.pv)) + '원') + '</td><td>' + (cmp[r][3] || '-') + '</td></tr>';
+      ch += '<tr' + (r === 1 ? ' class="hl"' : '') + '><td class="k">' + cmp[r][0] + '</td><td class="' + cls + '">' + won(cmp[r][1]) + '원</td><td>' + (Math.abs(cmp[r][1] - X.pv) < 0.5 ? '0원' : (cmp[r][1] - X.pv < 0 ? '−' : '+') + won(Math.abs(cmp[r][1] - X.pv)) + '원') + '</td><td>' + (cmp[r][3] || '-') + '</td></tr>';
     }
     $('mxCmpBody').innerHTML = ch;
 
