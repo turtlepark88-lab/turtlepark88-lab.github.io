@@ -1,0 +1,204 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;white-space:nowrap;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-table .hl{color:#b03a2e;font-weight:700;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check li{margin:0 0 8px;}
+.pc-buy{border:2px solid #1f7a4d;border-radius:12px;padding:16px 18px;margin:16px 0 8px;background:#f4fbf7;}
+.pc-buy .name{font-weight:700;font-size:15.5px;color:#16324f;margin:0 0 6px;}
+.pc-buy .line{font-size:14px;color:#3b4a52;margin:0 0 10px;}
+.pc-buy a.btn{display:block;text-align:center;background:#1f7a4d;color:#fff !important;text-decoration:none;font-weight:700;font-size:16px;padding:13px 10px;border-radius:8px;}
+.pc-buy .small{font-size:12px;color:#6b7a83;margin:8px 0 0;line-height:1.6;}
+.pc-disc{font-size:12.5px;color:#6b7a83;margin:0 0 18px;line-height:1.6;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 18일 작성 · 2026년 12월 18일 16시 네이버 가격비교·쿠팡 판매처 표시가 기준 · 돈되는 노트</p>
+<p>한파 예고가 뜨면 PTC 온풍기 검색이 몰린다. 그런데 같은 'PTC 온풍기'라도 소비전력이 1.8kW·2kW·3kW로 제각각이고, 기계값 차이(최대 2만 5,480원)보다 한 겨울 전기요금 차이(최대 6만 9,120원)가 더 크다. 3kW 제품은 기계값 130,150원보다 겨울 3개월 전기요금 172,800원이 더 큰 물건이다.</p>
+<p>2026년 12월 18일 16시에 네이버 가격비교의 판매처별 최저가와 쿠팡 판매처 표시가를 같은 시각에 읽었다. 대상은 11만~14만 원대 겨울철 계절가전 중에서 지금 쿠팡에서 내일 바로 받을 수 있는 세 모델이다. 신일 PTC 히터 온풍기 프리미엄 타워형 SEH-P2000IF(2kW), 파세코 3000W PTC 히터 PHH-IP3000W(3kW), 신일 무타공 욕실 온풍기 SEH-BH18EIV(1.8kW)다.</p>
+<p>결론부터 적는다. 거실·침실 보조 난방은 2kW 타워형 신일 SEH-P2000IF(113,520원)가 가장 무난하다. 욕실까지 한 대로 해결하려면 1.8kW 욕실 겸용 SEH-BH18EIV(139,000원), 20평 이상 넓은 공간이나 사무실은 3kW 파세코 PHH-IP3000W(130,150원)다. 다만 3kW를 하루 4시간씩 켜면 한 달 전기요금이 57,600원으로 2kW(38,400원)의 1.5배다.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-18-evening/cover.jpg" alt="폭설 내리는 겨울 밤 거실에서 PTC 타워형 온풍기가 따뜻한 바람을 내는 모습 일러스트" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">한파 밤 거실의 PTC 온풍기. 소비전력 1.8~3kW에 따라 한 달 전기요금이 34,560~57,600원으로 갈린다. 그림은 돈되는 노트 제작.</p>
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 한눈에 보기</p>
+<ol>
+<li>쿠팡 표시가는 신일 SEH-P2000IF <strong>113,520원</strong>, 파세코 PHH-IP3000W <strong>130,150원</strong>, 신일 SEH-BH18EIV <strong>139,000원</strong>이다. 세 모델 모두 무료배송·내일(12/19) 도착 예정이고, 화면에 '와우 멤버십 가입 시 최대 5% 캐시 적립(30일간, 최대 5만원)'이 붙어 있다.</li>
+<li>쿠폰 할인가까지 적용한 네이버 최저가와 비교하면 쿠팡이 520원·1,150원 비싸다. 대신 와우 5% 캐시(5,676원·6,508원·6,950원)를 넣은 체감가는 <strong>107,844원·123,642원·132,050원</strong>으로 오히려 낮아진다.</li>
+<li>소비전력은 1.8kW·2kW·3kW다. 하루 4시간·30일 최대 출력이면 월 전기요금이 34,560원·38,400원·57,600원이고, 겨울 3개월(90일)이면 3kW는 172,800원으로 기계값 130,150원을 넘는다.</li>
+</ol>
+</div>
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>세 모델 쿠팡 표시가·네이버 최저가·와우 5% 캐시 비교</li>
+<li>소비전력별 시간당·한 달·겨울 3개월 전기요금 계산</li>
+<li>기계값 차이가 전기요금에 사라지는 시간(26일·199일)</li>
+<li>사고 나서 걸리는 부분 — 안전장치·무게·무상 AS</li>
+<li>콘센트 용량·건조함 같은 숨은 유지비</li>
+<li>상황별 추천·FAQ·최종 선택 한 줄 표</li>
+</ol>
+</div>
+
+<h2>2026년 12월, PTC 온풍기 3종 실구매가는 이렇게 갈립니다</h2>
+<p>먼저 가격이다. 쿠팡 표시가와 네이버 가격비교 최저가(배송비 포함 실결제)를 같은 시각에 읽었고, 쿠팡 화면에 표시된 '와우 멤버십 가입 시 최대 5% 캐시 적립(30일간, 최대 5만원)'을 5%로 계산해 체감가를 따로 적었다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>모델</th><th>쿠팡<br>표시가</th><th>와우 5%<br>캐시</th><th>체감가</th><th>네이버 최저가<br><span class="sub">판매처·쿠폰 포함</span></th><th>쿠팡 차이<br><span class="sub">표시가 / 체감가</span></th></tr>
+<tr><td class="h">신일 PTC 타워형<br>SEH-P2000IF<br><span class="sub">2kW · 3.91kg</span></td><td class="ok">113,520원</td><td>5,676원</td><td class="ok">107,844원</td><td>113,000원<br><span class="sub">신일 가전 판매처 쿠폰가</span></td><td>+520원<br><span class="sub">체감 −5,156원</span></td></tr>
+<tr><td class="h">파세코 3kW PTC<br>PHH-IP3000W<br><span class="sub">3kW · 4.5kg</span></td><td>130,150원</td><td>6,508원</td><td>123,642원</td><td>129,000원<br><span class="sub">인프라맥스 쿠폰가</span></td><td>+1,150원<br><span class="sub">체감 −5,358원</span></td></tr>
+<tr><td class="h">신일 무타공<br>욕실 온풍기 SEH-BH18EIV<br><span class="sub">1.8kW · 2.2kg</span></td><td>139,000원</td><td>6,950원</td><td>132,050원</td><td>139,000원<br><span class="sub">확인된 판매처 쿠팡 1곳</span></td><td>0원<br><span class="sub">체감 −6,950원</span></td></tr>
+</table></div>
+<p class="pc-cap">휴대폰에서는 표를 옆으로 밀어보세요. 이 표에서 볼 것은 4번째와 5번째 열이다. 쿠팡 표시가만 보면 신일 SEH-P2000IF가 가장 싸고, 쿠폰가까지 넣으면 520원 차이로 동급이다.</p>
+<p>신일 SEH-P2000IF의 네이버 최저가는 신일 가전 판매처의 쿠폰할인가 113,000원이다. 정상가 239,000원에서 48%를 내린 123,000원에 쿠폰을 적용한 값이다. 쿠팡 113,520원보다 520원 싸다. 다만 쿠팡에는 와우 멤버십 가입 시 5% 캐시 5,676원이 붙어 체감가는 107,844원까지 내려간다. 오늘의집 132,900원, 11번가 152,170원, SSG닷컴 159,000원과 비교하면 11만 원대는 쿠폰가와 쿠팡 두 곳뿐이다.</p>
+<p>파세코 PHH-IP3000W도 비슷하다. 인프라맥스가 정상가 249,000원에서 44%를 내려 139,000원, 쿠폰을 적용하면 129,000원에 판다. 쿠팡 130,150원보다 1,150원 싸다. 쿠팡은 대신 와우 5% 캐시 6,508원이 더해져 체감 123,642원이다. 네이버 멤버십은 새벽배송, 쿠팡은 빠른배송(내일 12.19. 도착 예정)이다.</p>
+<p>신일 욕실 온풍기 SEH-BH18EIV는 2026년 10월에 등록된 신제품이다. 네이버 가격비교에서 확인된 판매처는 쿠팡 1곳이고 표시가는 139,000원이다. 무료배송, 내일(12.19.) 도착 예정에 와우 5% 캐시 6,950원을 더하면 체감 132,050원이다.</p>
+<div class="pc-buy">
+<p class="name">신일 PTC 히터 온풍기 SEH-P2000IF (2kW) — 이 글의 추천</p>
+<p class="line">쿠팡 <strong>113,520원</strong> · 무료배송 · 내일(12/19) 도착 예정 · 타워형 3.91kg · 무상 AS 1년</p>
+<a class="btn" href="https://link.coupang.com/a/jzQej2fAgm" target="_blank" rel="noopener nofollow">신일 SEH-P2000IF 실구매가 확인하기</a>
+<p class="small">와우 멤버십 가입 시 5% 캐시(5,676원, 30일·최대 5만원)가 붙어 체감 107,844원입니다. 카드사 추가 할인은 결제 창에서 확인됩니다.</p>
+</div>
+<p class="pc-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:24%">구분</th><th>신일 SEH-P2000IF<br><span class="sub">113,520원 · 2kW · 타워형</span></th><th>아니면 이 모델<br><span class="sub">같은 돈으로 다른 선택</span></th></tr>
+<tr><td class="h">맞는 사람</td><td class="l">거실·침실·서재 한 곳을 보조 난방으로 데우려는 집. 타워형(높이 86.5cm)이라 자리 차지가 적고 3.91kg이라 방을 옮겨 쓸 수 있습니다. 리모컨·12시간 타이머·3단 온도조절이 필요하고 별점 4.81(리뷰 179개) 후기를 참고하는 사람.</td><td class="l">욕실·화장실까지 한 대로: <strong>신일 무타공 욕실 온풍기 SEH-BH18EIV</strong>(139,000원·1.8kW·IPX4)<br>20평 이상 거실·사무실: <strong>파세코 3kW PTC PHH-IP3000W</strong>(130,150원·3kW)</td></tr>
+<tr><td class="h">아쉬운 사람</td><td class="l">한 대로 거실 전체를 데우려는 사람(2kW는 방 하나 보조 난방용), 욕실처럼 물이 튀는 곳에서 쓰려는 사람. 무상 AS가 1년으로 짧습니다.</td><td class="l">3kW는 시간당 480원으로 2kW(320원)의 1.5배입니다. 욕실용 1.8kW는 거실 전체 난방에는 출력이 부족합니다.</td></tr>
+</table></div>
+<p class="pc-cap">이 표에서 볼 것은 2행이다. 2kW 타워형은 '혼자 쓰는 방'에는 맞고, '집 전체·욕실'에는 다른 모델이 맞다.</p>
+
+<h2>소비전력 2kW·3kW·1.8kW — 한 달 전기요금이 기계값을 넘는 순간</h2>
+<p>소비전력 1kW는 1시간에 1kWh를 쓴다. 1kWh를 160원으로 놓고 계산했다. 주택용 전기요금은 누진제라 사용량이 많아질수록 kWh당 단가가 올라가므로, 아래 숫자는 낮게 잡은 값이다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>모델</th><th>소비전력</th><th>1시간</th><th>하루 4시간</th><th>한 달<br><span class="sub">120시간</span></th><th>겨울 3개월<br><span class="sub">360시간</span></th></tr>
+<tr><td class="h">신일 SEH-BH18EIV</td><td>1.8kW</td><td>288원</td><td>1,152원</td><td class="ok">216kWh · 34,560원</td><td class="ok">648kWh · 103,680원</td></tr>
+<tr><td class="h">신일 SEH-P2000IF</td><td>2.0kW</td><td>320원</td><td>1,280원</td><td class="ok">240kWh · 38,400원</td><td class="ok">720kWh · 115,200원</td></tr>
+<tr><td class="h">파세코 PHH-IP3000W</td><td>3.0kW</td><td>480원</td><td>1,920원</td><td class="warn">360kWh · 57,600원</td><td class="warn">1,080kWh · 172,800원</td></tr>
+</table></div>
+<p class="pc-cap">하루 4시간×30일=120시간, 겨울 3개월=90일×4시간=360시간 · 1kWh 160원 · 최대 출력 기준.</p>
+<p>이 표에서 볼 것은 마지막 열이다. 3kW 파세코의 한 달 전기요금은 57,600원으로 2kW 신일(38,400원)보다 19,200원, 1.8kW 신일(34,560원)보다 23,040원 많다. 겨울 3개월이면 차이는 57,600원과 69,120원으로 벌어진다. 2kW와 1.8kW의 차이는 한 달 3,840원, 겨울 11,520원이다.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-18-evening/chart1.png" alt="PTC 온풍기 3종의 한 달 전기요금 비교 막대 차트" style="width:100%;height:auto;border-radius:8px;margin:8px 0 4px;">
+<p class="pc-cap">하루 4시간·30일·최대 출력 기준. 3kW는 2kW의 1.5배, 1.8kW의 1.67배다. 돈되는 노트 제작.</p>
+<p>이 숫자는 최대 출력으로 계속 돌린 값이다. 설정 온도에 닿으면 발열을 줄이는 자동 온도조절이 들어가 실제 사용량은 이보다 줄어든다. 다만 영하 10도 아래로 떨어지면 다시 최대 출력에 가까워지고, 문틈으로 찬 공기가 들어오는 방이라면 설정 온도에 잘 닿지 않는다.</p>
+<p>전류도 함께 봐야 한다. 220V 기준으로 3kW는 13.6A, 2kW는 9.1A, 1.8kW는 8.2A다. 3kW는 16A 콘센트에 단독으로 꽂아야 하고, 멀티탭에 다른 전열기기를 함께 물리면 차단기가 떨어질 수 있다. 2kW도 9.1A로 여유가 크지 않아 다른 전열기기와 콘센트를 나눠 쓰는 편이 안전하다.</p>
+
+<h2>기계값 차이 vs 전기요금 차이 — 3kW는 26일이면 기계값을 뽑아먹습니다</h2>
+<p>기계값 차이는 생각보다 작다. 신일 SEH-P2000IF(113,520원)와 파세코 PHH-IP3000W(130,150원)의 기계값 차이는 16,630원이다. 두 모델의 시간당 전기요금 차이는 480−320=160원. 16,630÷160=103.9시간이면 기계값 차이를 전기요금으로 뽑아먹는다. 하루 4시간이면 26일, 한 달이면 끝난다.</p>
+<p>반대 방향도 있다. 1.8kW 욕실 온풍기(139,000원)와 2kW 타워형(113,520원)은 기계값이 25,480원 차이다. 그런데 시간당 전기요금은 2kW가 32원 더 비싸다(320−288). 25,480÷32=796시간, 하루 4시간이면 199일이다. 한 겨울(90일) 동안에는 2kW 타워형이 기계값과 전기요금을 합쳐도 더 싸다.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-18-evening/chart2.png" alt="PTC 온풍기 3종 기계값과 겨울 3개월 전기요금 합산 막대 차트" style="width:100%;height:auto;border-radius:8px;margin:8px 0 4px;">
+<p class="pc-cap">기계값(연한 칸)과 겨울 3개월 전기요금(진한 칸)을 합친 값. 3kW 파세코는 진한 칸이 연한 칸보다 크다. 돈되는 노트 제작.</p>
+<p>겨울 3개월(90일×4시간) 기준으로 합치면 신일 SEH-P2000IF 228,720원, 신일 SEH-BH18EIV 242,680원, 파세코 PHH-IP3000W 302,950원이다. 3kW 파세코의 전기요금 172,800원은 기계값 130,150원보다 42,650원 많다. 가장 싼 총비용과 가장 비싼 총비용의 차이는 74,230원이다.</p>
+<p>그래서 기계를 고를 때 순서를 뒤집는 게 낫다. ① 하루 몇 시간, 어느 공간에서 쓸지 정하고 ② 그 공간에 맞는 소비전력을 고르고 ③ 마지막에 가격과 편의 기능을 본다. 할인율과 정상가부터 보면 3kW를 싸게 샀다고 느꼈는데 전기요금에서 다시 내게 된다.</p>
+<p>20평 이상 거실이나 사무실, 업소처럼 넓은 공간을 데울 때는 <a href="https://link.coupang.com/a/jzQvmZpNK0" target="_blank" rel="noopener nofollow"><strong>파세코 3kW PTC PHH-IP3000W 실구매가 확인하기</strong></a>로 이동하면 된다. 표시가는 130,150원이고 이동바퀴·리모컨·12시간 타이머가 기본이다.</p>
+
+<h2>사고 나서 걸릴 수 있는 부분 — 안전장치·무게·무상 AS</h2>
+<p>세 모델 모두 PTC 세라믹 발열체, 리모컨, 12시간 타이머를 단다. 차이는 무게·안전장치·추가 기능에서 갈린다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>항목</th><th>신일 SEH-P2000IF</th><th>파세코 PHH-IP3000W</th><th>신일 SEH-BH18EIV</th></tr>
+<tr><td class="h">소비전력</td><td>2kW</td><td class="warn">3kW</td><td class="ok">1.8kW</td></tr>
+<tr><td class="h">용도</td><td>난방전용(거실·방)</td><td>난방전용(업소·큰 공간)</td><td>욕실용</td></tr>
+<tr><td class="h">형태·크기</td><td>타워형 24.2×24.2×86.5cm</td><td>스탠드형 25.6×26×58.5cm</td><td>벽걸이·스탠드 327×163×305mm</td></tr>
+<tr><td class="h">무게</td><td>3.91kg</td><td>4.5kg</td><td class="ok">2.2kg</td></tr>
+<tr><td class="h">안전장치</td><td>자동전원차단·과열방지·안전망</td><td>전도안전장치·자동전원차단·과열방지·이중안전설계·안전망</td><td class="ok">전도안전장치·자동전원차단·과열방지·자가진단·기울기감지·생활방수(IPX4)</td></tr>
+<tr><td class="h">온도조절</td><td>3단</td><td>3단</td><td>조절 가능</td></tr>
+<tr><td class="h">추가 기능</td><td>저소음·세라믹유리창·좌우회전</td><td>저소음·이동바퀴·이동손잡이</td><td>수건걸이·온도표시·자동송풍·이동손잡이</td></tr>
+<tr><td class="h">무상 AS</td><td>1년</td><td>표기 없음</td><td>표기 없음</td></tr>
+<tr><td class="h">평점·리뷰</td><td>4.81 · 179개</td><td>—</td><td>—</td></tr>
+</table></div>
+<p class="pc-cap">각 상품 정보 표(2026-12-18 16시) 기준. 빈칸(—)은 확인된 값이 없다는 뜻이다.</p>
+<p>안전장치는 1.8kW 욕실 온풍기가 가장 촘촘하다. 기울기 감지·자가진단·생활방수(IPX4)까지 붙는다. 욕실은 물이 튀는 곳이어서 IPX4 등급이 없는 제품을 쓰면 안 된다. 파세코 3kW는 전도안전장치·과열방지·이중안전설계·안전망을 달았고, 무게 4.5kg으로 가장 무겁다. 이동바퀴가 있어 굴려 옮기는 방식이다.</p>
+<p>무게는 2.2kg(욕실)·3.91kg(타워형)·4.5kg(파세코) 순이다. 방을 옮겨 쓴다면 2.2kg와 3.91kg가 부담이 없고, 4.5kg는 바퀴를 굴려야 한다.</p>
+<p>무상 AS는 신일 SEH-P2000IF가 1년으로 표기돼 있다. 파세코와 신일 욕실 온풍기는 상품 정보 표에 AS 기간이 따로 적혀 있지 않아 구매 전 판매자에게 확인하는 편이 좋다. 평점은 신일 SEH-P2000IF가 별점 4.81(리뷰 179개)이다.</p>
+<p>소음 수치(dB)는 세 모델 다 상품 정보 표에 없다. 온풍기는 팬을 돌리기 때문에 바람 소리가 난다. 침실에서 밤새 켜 둘 거라면 소음 후기를 따로 확인해야 한다.</p>
+
+<h2>숨은 유지비 — 콘센트 용량과 건조함까지</h2>
+<ul>
+<li><strong>콘센트·차단기</strong>: 220V 기준으로 3kW 13.6A, 2kW 9.1A, 1.8kW 8.2A다. 3kW는 16A 콘센트에 단독으로 꽂고 멀티탭에 다른 전열기기를 함께 물리지 않는다.</li>
+<li><strong>소모품·필터</strong>: PTC 온풍기는 필터가 없어 소모품 비용이 사실상 0원이다. 대신 흡입구 먼지를 주기적으로 청소해야 출력이 떨어지지 않는다.</li>
+<li><strong>건조함</strong>: 온풍기는 실내 습도를 낮춘다. 가열식 가습기를 함께 쓰면 체감이 나아진다.</li>
+<li><strong>보관 공간</strong>: 타워형은 높이 86.5cm, 파세코는 58.5cm, 욕실 온풍기는 32.7cm다. 여름에 둘 자리는 제품 크기를 보고 정한다.</li>
+<li><strong>전기요금</strong>: 1kWh 160원 가정에서 2kW 하루 4시간이면 한 달 38,400원이다. 누진제 구간을 넘기면 단가가 올라간다.</li>
+</ul>
+<p>소모품 비용이 거의 없어서 사실상 유지비는 전기요금이 전부다. 기계값 1만 원 아끼려고 소비전력이 큰 모델을 고르면 26일 만에 그 차이가 사라진다는 점을 다시 봐두면 좋다.</p>
+
+<h2>이런 분께는 이 모델, 이런 분께는 아닙니다</h2>
+<div class="pc-case">
+<p class="who">거실·침실·서재 보조 난방에는 신일 SEH-P2000IF</p>
+<p>2kW, 113,520원(와우 캐시 5% 기준 체감 107,844원). 타워형 3.91kg으로 방을 옮겨 쓰기 좋고, 무상 AS 1년·별점 4.81(리뷰 179개)이다. 하루 4시간이면 한 달 전기요금 38,400원이 기준선이다.</p>
+</div>
+<div class="pc-case">
+<p class="who">20평 이상·사무실·업소에는 파세코 PHH-IP3000W</p>
+<p>3kW, 130,150원. 스탠드형 4.5kg에 이동바퀴·리모컨·12시간 타이머가 기본이다. 넓은 공간에서 짧게 데울 때 맞고, 15평 이하 원룸·침실에서는 전기요금이 한 달 57,600원까지 올라 부담이 된다.</p>
+</div>
+<div class="pc-case">
+<p class="who">욕실·화장실·드레스룸에는 신일 SEH-BH18EIV</p>
+<p>1.8kW, 139,000원. 생활방수(IPX4)·수건걸이·온도표시·무타공 벽걸이(스탠드 겸용), 무게 2.2kg이다. 한 달 전기요금은 34,560원으로 세 모델 중 가장 낮지만, 1.8kW로 거실 전체를 데우기에는 출력이 부족하다.</p>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-18-evening/action.jpg" alt="타일 벽에 설치한 벽걸이형 PTC 욕실 온풍기와 수건 일러스트" style="display:block;width:100%;max-width:520px;height:auto;border-radius:10px;margin:8px auto 4px;">
+<p class="pc-cap">욕실처럼 물이 튀는 곳은 생활방수(IPX4) 등급이 붙은 제품을 고른다. 그림은 돈되는 노트 제작.</p>
+<div class="pc-case">
+<p class="who">이런 분께는 온풍기를 권하지 않는다</p>
+<p>보일러·난방을 끄고 온풍기 한 대로 집 전체를 데우려는 경우, 전열기기를 여러 개 동시에 켜는 집. 온풍기는 보조 난방이다. 밤새 켜 두는 용도라면 소음과 건조함을 먼저 확인해야 한다.</p>
+</div>
+
+<h2>자주 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<p class="q">Q1. 2kW PTC 온풍기 한 달 전기요금은 얼마인가요?</p><p>하루 4시간·30일 최대 출력 기준으로 240kWh, 1kWh 160원이면 38,400원입니다. 3kW는 57,600원, 1.8kW는 34,560원입니다. 설정 온도에 닿으면 발열을 줄이는 자동 온도조절이 들어가 실제 사용량은 이보다 적습니다. 누진제 구간을 넘기면 단가가 올라가므로 실제 청구액은 달라질 수 있습니다.</p>
+<p class="q">Q2. 욕실 온풍기(SEH-BH18EIV)를 거실에서 써도 되나요?</p><p>욕실용으로 나온 1.8kW 제품이라 거실 전체를 데우기에는 출력이 부족합니다. 대신 생활방수(IPX4)·수건걸이·무타공 벽걸이 설치가 붙어 있어 화장실·드레스룸·세탁실처럼 좁은 공간에 맞습니다. 거실·침실에는 2kW 이상 제품을 권합니다.</p>
+<p class="q">Q3. 3kW PTC 온풍기는 일반 가정에서 써도 되나요?</p><p>전기용량만 보면 220V 기준 13.6A라 쓸 수 있습니다. 다만 16A 콘센트에 단독으로 꽂아야 하고 멀티탭에 다른 전열기기와 함께 꽂으면 차단기가 떨어질 수 있습니다. 20평 이상 넓은 공간이나 사무실·업소용이고, 15평 이하 원룸·침실에서는 2kW면 충분합니다.</p>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"2kW PTC 온풍기 한 달 전기요금은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"하루 4시간·30일 최대 출력 기준으로 240kWh, 1kWh 160원이면 38,400원입니다. 3kW는 57,600원, 1.8kW는 34,560원입니다. 설정 온도에 닿으면 발열을 줄이는 자동 온도조절이 들어가 실제 사용량은 이보다 적습니다. 누진제 구간을 넘기면 단가가 올라가므로 실제 청구액은 달라질 수 있습니다."}},{"@type":"Question","name":"욕실 온풍기(SEH-BH18EIV)를 거실에서 써도 되나요?","acceptedAnswer":{"@type":"Answer","text":"욕실용으로 나온 1.8kW 제품이라 거실 전체를 데우기에는 출력이 부족합니다. 대신 생활방수(IPX4)·수건걸이·무타공 벽걸이 설치가 붙어 있어 화장실·드레스룸·세탁실처럼 좁은 공간에 맞습니다. 거실·침실에는 2kW 이상 제품을 권합니다."}},{"@type":"Question","name":"3kW PTC 온풍기는 일반 가정에서 써도 되나요?","acceptedAnswer":{"@type":"Answer","text":"전기용량만 보면 220V 기준 13.6A라 쓸 수 있습니다. 다만 16A 콘센트에 단독으로 꽂아야 하고 멀티탭에 다른 전열기기와 함께 꽂으면 차단기가 떨어질 수 있습니다. 20평 이상 넓은 공간이나 사무실·업소용이고, 15평 이하 원룸·침실에서는 2kW면 충분합니다."}}]}</script>
+
+<h2>그래서 하나만 고른다면 — 최종 선택 한 줄 표</h2>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>기준</th><th>고를 모델</th><th>가격</th><th>이유</th></tr>
+<tr><td class="h">거실·침실 보조</td><td class="ok">신일 SEH-P2000IF<br>2kW</td><td>113,520원<br><span class="sub">체감 107,844원</span></td><td>가장 낮은 가격, 4.81점·리뷰 179개</td></tr>
+<tr><td class="h">넓은 공간·사무실</td><td>파세코 PHH-IP3000W<br>3kW</td><td>130,150원</td><td>3kW·이동바퀴·12시간 타이머</td></tr>
+<tr><td class="h">욕실·화장실</td><td>신일 SEH-BH18EIV<br>1.8kW</td><td>139,000원</td><td>IPX4·무타공 벽걸이·수건걸이</td></tr>
+</table></div>
+<p class="pc-cap">세 모델 모두 2026년 12월 18일 쿠팡 표시가 기준 무료배송·내일(12/19) 도착 예정이다. 표시가는 조회 시점 기준이며 판매처 사정에 따라 변동될 수 있다.</p>
+<p>욕실·화장실 난방이 목적이면 <a href="https://link.coupang.com/a/jzQw71suCi" target="_blank" rel="noopener nofollow"><strong>신일 무타공 욕실 온풍기 SEH-BH18EIV 실구매가 확인하기</strong></a>에서 표시가 139,000원을 확인하면 된다. 무타공 벽걸이와 스탠드 겸용이고 생활방수(IPX4)다.</p>
+<p>정리하면 이렇다. 기계값만 보면 11만 원대와 14만 원대 차이지만, 전기요금까지 넣으면 3kW가 가장 비싸고 2kW 타워형이 가장 낮다. 지금 사야 한다면 거실·침실에는 신일 SEH-P2000IF, 욕실에는 신일 SEH-BH18EIV, 넓은 공간에는 파세코 PHH-IP3000W다.</p>
+<div class="pc-links">
+<p><strong>이어서 보면 좋은 글</strong></p>
+<ul>
+<li><a href="https://mystory20808.tistory.com/7" target="_blank" rel="noopener">전기요 최저가 비교 — 일신 에어퀄팅 97,780원 vs 한일의료기 99,000원</a> — 겨울 침구 전기요를 같은 방식으로 비교한 글</li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/15-klh-9000uv-vs-13l-8.html" target="_blank" rel="noopener">가열식 가습기 15만원대 비교 — 한 달 전기요금은 8배 차이</a> — 온풍기와 함께 쓰는 가습기의 전기요금</li>
+<li><a href="https://turtlepark88-lab.github.io/price-calc/" target="_blank" rel="noopener">실구매가 계산기</a> · <a href="https://turtlepark88-lab.github.io/installment-calc/" target="_blank" rel="noopener">일시불 vs 무이자 할부 계산기</a> · <a href="https://turtlepark88-lab.github.io/tax-calc/" target="_blank" rel="noopener">연말정산 절세 계산기</a> — 기계값과 전기요금을 직접 넣어 계산</li>
+</ul>
+</div>
+<p class="pc-notice">표기 가격은 2026년 12월 18일 16시 조회 시점 기준이며 판매처 사정에 따라 변동될 수 있습니다. 전기요금은 1kWh 160원·최대 출력·하루 4시간 가정으로 계산한 추정치이고, 주택용 누진제와 실제 설정 온도에 따라 달라집니다. 이 글은 제품을 직접 사용한 후기가 아니라 공개된 가격·스펙 자료로 작성했습니다.</p>
+<p class="pc-src">확인한 자료: 네이버 가격비교 판매처별 최저가·쿠팡 판매처 표시가(2026-12-18 16시, <a href="https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC%20PTC%20%ED%9E%88%ED%84%B0%20%EC%98%A8%ED%92%8D%EA%B8%B0%20SEH-P2000IF" target="_blank" rel="noopener nofollow">신일 SEH-P2000IF</a> · <a href="https://search.shopping.naver.com/search/all?query=%ED%8C%8C%EC%84%B8%EC%BD%94%20PTC%20%ED%9E%88%ED%84%B0%20PHH-IP3000W" target="_blank" rel="noopener nofollow">파세코 PHH-IP3000W</a> · <a href="https://search.shopping.naver.com/search/all?query=%EC%8B%A0%EC%9D%BC%20%EC%98%A8%ED%92%8D%EA%B8%B0%20SEH-BH18EIV" target="_blank" rel="noopener nofollow">신일 SEH-BH18EIV</a>) · 각 상품 정보 표의 소비전력·무게·안전장치 표기 · 쿠팡 판매처 표시가(무료배송·도착 예정일·와우 캐시 적립 문구). 가격은 조회 시점에 따라 달라집니다.</p>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"2026년 PTC 온풍기, 3kW는 전기요금 1.5배로 뜁니다","description":"PTC 온풍기 3종 쿠팡 113,520~139,000원. 소비전력 1.8kW·2kW·3kW 한 달 전기요금 34,560~57,600원, 기계값 차이가 26일이면 사라지는 계산","author":{"@type":"Person","name":"돈되는노트"},"publisher":{"@type":"Organization","name":"돈되는노트"},"datePublished":"2026-12-18T18:00:00+09:00","dateModified":"2026-12-18T18:00:00+09:00","inLanguage":"ko-KR","mainEntityOfPage":{"@type":"WebPage","@id":"https://goldmoneytree-us.blogspot.com/2026/12/2026-ptc-heater-3kw-power-cost.html"}}</script>
+</div>
