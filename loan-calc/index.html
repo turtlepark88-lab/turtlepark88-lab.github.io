@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b3b5c">
-<title>전월세 전환·대출 갈아타기 계산기 | 기금대출 vs 은행 전세대출·주담대 대환 실익 | 돈되는노트</title>
-<meta name="description" content="전세를 반전세로 바꿀 때 월세와 보증금 기회비용, 전세대출 이자, 월세 세액공제까지 넣어 월·연간 실질 주거비 차이를 계산합니다. 기금 버팀목·신생아 특례·디딤돌과 시중은행 대출을 비교하고, 대환 시 이자 절감액·중도상환수수료·인지세·손익분기 개월까지 한 번에 확인하세요.">
-<meta name="keywords" content="전월세 전환 계산기, 전월세 전환율, 법정 전환율 상한, 반전세 계산, 전세대출 금리 비교, 버팀목 전세자금대출, 신생아 특례대출, 디딤돌대출, 주택담보대출 갈아타기, 대환대출 계산기, 중도상환수수료, 인지세, 월세 세액공제">
+<title>전월세 전환·대출 갈아타기 계산기 | 2027 전세대출 보증 70% 한도·대환 실익 | 돈되는노트</title>
+<meta name="description" content="2027년 1월 1일부터 1주택자 전세대출 보증비율이 수도권·규제지역 80%→70%로 내려가 전세 2.5억 한도가 2억→1.75억 원으로 줄어듭니다. 보증금별 2026년·2027년 한도와 갈아타기 손익분기(금리차·중도상환수수료·인지세)를 계산하고, 기금 버팀목·신생아 특례·디딤돌과 시중은행 대출을 비교합니다.">
+<meta name="keywords" content="전월세 전환 계산기, 전월세 전환율, 법정 전환율 상한, 반전세 계산, 2027 전세대출 보증비율, 보증비율 70%, 1주택자 전세대출 한도, 전세대출 금리 비교, 버팀목 전세자금대출, 신생아 특례대출, 디딤돌대출, 주택담보대출 갈아타기, 대환대출 계산기, 중도상환수수료, 인지세, 월세 세액공제">
 <meta name="author" content="돈되는노트">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://turtlepark88-lab.github.io/loan-calc/">
@@ -89,6 +89,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "대환으로 매달 줄어드는 상환액을 부대비용(중도상환수수료+인지세+기타)으로 나눈 값입니다. 원리금균등이면 부대비용 ÷ (기존 월 상환액 − 신규 월 상환액)으로 계산하고, 원금균등처럼 매달 상환액이 달라지면 절감액이 부대비용을 넘어서는 시점을 누적으로 찾습니다. 예를 들어 3억 원을 5.0%에서 3.45%로 바꾸면 월 상환액이 약 26만 원 줄어, 부대비용 200만 원은 8개월 안에 회수됩니다. 남은 기간이 손익분기보다 짧으면 대환은 손해입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 전세대출 보증비율 70%로 내려가면 한도가 얼마나 줄어드나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2027년 1월 1일부터 1주택자 전세대출 보증비율이 수도권·규제지역 80%에서 70%로, 그 외 지역 90%에서 80%로 내려갑니다(금융위원회 2026년 8월 13일 대책·행정지도). 수도권·규제지역은 1주택자 한도 상한 2억 원이 함께 걸려, 전세보증금 2억 5,000만 원이면 한도가 2억 원에서 1억 7,500만 원으로 2,500만 원 줄어듭니다. 보증금 3억 원 이상은 70%와 80%가 모두 2억 원 상한을 넘어 한도 변화가 없습니다. 무주택자는 수도권 80%·그 외 90%가 그대로입니다. 2026년 12월 31일까지 임대차계약을 체결하고 계약금을 납부했거나 보증을 신청했다면 종전 비율을 적용받을 수 있습니다(증액은 변경 규정)."
       }
     }
   ]
@@ -336,6 +344,40 @@
   .blogbox li a:hover, .blogbox li a:focus-visible{border-color:#bcd3e8; text-decoration:none}
   .blogbox li b{font-size:12.5px; letter-spacing:-.2px; color:var(--ink); line-height:1.45; word-break:keep-all}
   .blogbox li span{font-size:11.5px; color:#7a8798; line-height:1.55; word-break:keep-all}
+  /* ---------- 2027 전세대출 보증비율 70% 한도 카드 ---------- */
+  .g70{margin:0 0 18px; padding:16px 16px 15px; border-left:5px solid var(--brand-2)}
+  .g70 h2{font-size:17px; margin:0 0 6px; letter-spacing:-.4px; word-break:keep-all}
+  .g70 .g70-sub{font-size:12.5px; color:var(--ink-soft); margin:0 0 12px; word-break:keep-all; line-height:1.65}
+  .g70 .g70-form{display:grid; grid-template-columns:1fr 1fr; gap:10px 14px; align-items:end}
+  @media (max-width:640px){ .g70 .g70-form{grid-template-columns:1fr} }
+  .g70 .field{margin-bottom:0}
+  .g70 .chipsrow{display:flex; gap:7px; flex-wrap:wrap; margin:11px 0 6px}
+  .g70 .chipsrow .chip{padding:6px 11px; font-size:12px}
+  .g70-res{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:10px 0 10px}
+  @media (max-width:640px){ .g70-res{grid-template-columns:1fr} }
+  .g70-res div{border:1px solid var(--line); border-radius:10px; padding:10px 12px; background:#f9fbfe}
+  .g70-res span{display:block; font-size:11px; color:#7a8798; font-weight:700}
+  .g70-res b{display:block; font-size:19px; font-weight:800; font-variant-numeric:tabular-nums; margin-top:2px; word-break:break-all; letter-spacing:-.4px}
+  .g70-res em{display:block; font-size:10.5px; font-style:normal; color:#8a97a8; margin-top:2px; line-height:1.5}
+  .g70-res .now b{color:var(--ink-soft)}
+  .g70-res .aft b{color:var(--brand)}
+  .g70-res .cut b{color:#b4452b}
+  .g70-res .cut.zero b{color:#0b5d51}
+  .g70 .g70-bar{height:9px; border-radius:5px; background:#e7eef6; overflow:hidden; margin:0 0 10px; display:flex}
+  .g70 .g70-bar i{display:block; height:100%; background:var(--brand)}
+  .g70 .g70-bar u{display:block; height:100%; background:#dba0a0}
+  .g70-note{font-size:12px; color:var(--ink-soft); line-height:1.7; word-break:keep-all; margin:0 0 10px}
+  .g70-note b{color:var(--ink)}
+  .g70-note a{font-weight:700; border-bottom:1px dotted #9db7cf}
+  table.g70t{width:100%; border-collapse:collapse; font-size:12px; font-variant-numeric:tabular-nums; background:#fff; border:1px solid var(--line); border-radius:10px; overflow-x:auto; display:block; margin:2px 0 8px}
+  table.g70t thead, table.g70t tbody{display:table; width:100%; border-collapse:collapse}
+  table.g70t th, table.g70t td{padding:7px 9px; border-bottom:1px solid #eef2f7; text-align:right; white-space:nowrap}
+  table.g70t th{font-size:10.5px; color:#7a8798; font-weight:700; background:#f9fbfe}
+  table.g70t th:first-child, table.g70t td:first-child{text-align:left}
+  table.g70t td.pos{color:#0b5d51; font-weight:700}
+  table.g70t td.neg{color:#b4452b; font-weight:700}
+  .g70-go{appearance:none; font:inherit; width:100%; font-size:13.5px; font-weight:800; cursor:pointer; background:var(--brand); color:#fff; border:none; border-radius:10px; padding:11px 14px; text-align:center; letter-spacing:-.2px}
+  .g70-go:hover{background:#0d4f66}
 </style>
 </head>
 <body>
@@ -363,6 +405,55 @@
 
   <h1 class="page">전세 그대로 vs 반전세, 대출 그대로 vs 갈아타기</h1>
   <p class="intro">주거비는 <strong>월세만 보고 정할 수 없습니다</strong>. 줄어든 보증금의 운용수익, 전세대출 이자, 월세 세액공제가 함께 움직입니다. 대출도 금리 차이만큼 <strong>중도상환수수료·인지세·보증료</strong>가 붙습니다. 두 탭에서 숫자로 비교하세요.</p>
+
+  <!-- ==================== 2027 전세대출 보증비율 70% 한도 ==================== -->
+  <section class="card g70" id="g70" aria-labelledby="g70title">
+    <h2 id="g70title">2027년 1월 1일 전세대출 보증비율 70% — 내 한도 얼마가 줄어드나</h2>
+    <p class="g70-sub">1주택자 보증비율이 수도권·규제지역 <b>80%→70%</b>, 그 외 지역 <b>90%→80%</b>로 내려갑니다. 금융위원회 2026.8.13. 대책·행정지도, 2027.1.1. 시행. 무주택자는 그대로입니다.</p>
+
+    <div class="g70-form">
+      <div class="field wide">
+        <label for="g70Dep">전세보증금</label>
+        <div class="inputwrap"><input class="num" id="g70Dep" inputmode="numeric" value="250,000,000" aria-label="전세보증금"><span class="unit-tail">원</span></div>
+      </div>
+      <div class="field wide">
+        <label for="g70Type">내 조건</label>
+        <div class="inputwrap">
+          <select class="sel" id="g70Type" aria-label="주택 수·지역 조건">
+            <option value="ownMetro" selected>1주택 · 수도권·규제지역 (80%→70%, 한도 2억 상한)</option>
+            <option value="ownOther">1주택 · 그 외 지역 (90%→80%)</option>
+            <option value="noMetro">무주택 · 수도권·규제지역 (80% 유지)</option>
+            <option value="noOther">무주택 · 그 외 지역 (90% 유지)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="chipsrow" role="group" aria-label="보증금 빠른 선택">
+      <button type="button" class="chip" data-g70dep="150000000" aria-pressed="false">1억 5,000만</button>
+      <button type="button" class="chip" data-g70dep="200000000" aria-pressed="false">2억</button>
+      <button type="button" class="chip" data-g70dep="250000000" aria-pressed="true">2억 5,000만</button>
+      <button type="button" class="chip" data-g70dep="300000000" aria-pressed="false">3억</button>
+      <button type="button" class="chip" data-g70dep="400000000" aria-pressed="false">4억</button>
+    </div>
+
+    <div class="g70-res">
+      <div class="now"><span>2026년 12월 31일까지 한도</span><b id="g70Before">200,000,000원</b><em id="g70BeforeSub">보증금 × 80%, 2억 원 상한</em></div>
+      <div class="aft"><span>2027년 1월 1일부터 한도</span><b id="g70After">175,000,000원</b><em id="g70AfterSub">보증금 × 70%, 2억 원 상한</em></div>
+      <div class="cut" id="g70CutBox"><span>줄어드는 금액</span><b id="g70Cut">−25,000,000원</b><em id="g70CutSub">현금으로 메워야 할 금액</em></div>
+    </div>
+    <div class="g70-bar" aria-hidden="true"><i id="g70BarA" style="width:70%"></i><u id="g70BarB" style="width:30%"></u></div>
+
+    <p class="g70-note" id="g70Note"></p>
+
+    <table class="g70t" aria-label="2027년 한도로 갈아탈 때 금리차별 손익분기">
+      <thead><tr><th>금리차 (기존 − 신규)</th><th>월 이자 절감</th><th>수수료 0.6% 회수</th><th>수수료 0% 회수</th></tr></thead>
+      <tbody id="g70BeBody"></tbody>
+    </table>
+    <p class="g70-note" id="g70BeNote"></p>
+
+    <button type="button" class="g70-go" id="g70Go">이 한도로 ②탭 갈아타기 손익분기 계산하기 →</button>
+  </section>
 
   <div class="tabs" role="tablist" aria-label="계산기 선택">
     <button type="button" role="tab" id="tabBtn1" aria-controls="panel1" aria-selected="true">① 전월세 전환·실질 주거비</button>
@@ -561,9 +652,12 @@
       <button class="chip" data-t2preset="newborn" aria-pressed="false">은행 5.2% → 신생아 특례 2.40%</button>
       <button class="chip" data-t2preset="bank" aria-pressed="false">고금리 6.5% → 저금리 4.5%</button>
       <button class="chip" data-t2preset="jeonse" aria-pressed="false">은행 전세 4.63% → 버팀목 3.10%</button>
+      <button class="chip" data-t2preset="g70" aria-pressed="false">1주택 보증 70% (2.5억): 2억→1.75억 · 금리차 0.5%p</button>
+      <button class="chip" data-t2preset="g70fee0" aria-pressed="false">1주택 보증 70% · 수수료 0% (2억)</button>
+      <button class="chip" data-t2preset="g70after" aria-pressed="false">2027년 한도 1.75억으로 갈아타기 (0.5%p)</button>
     </div>
 
-    <p class="preset-note">‘신생아 특례’ 칩은 금리만 바꿉니다. <a href="#fundReq" data-jump="fundReq">기금대출 자격 요건</a>에서 소득·순자산·보증금 상한도 함께 보세요.</p>
+    <p class="preset-note">‘신생아 특례’ 칩은 금리만 바꿉니다. <a href="#fundReq" data-jump="fundReq">기금대출 자격 요건</a>에서 소득·순자산·보증금 상한도 함께 보세요. ‘보증 70%’ 칩은 2027년 1월 1일 한도 축소(1주택자 보증비율 80%→70%)를 반영해 잔액 2억 원(또는 1억 7,500만 원)·만기일시·2년·금리차 0.50%p로 맞춘 예시입니다(<a href="#g70guide">보증비율 70% 안내 ↓</a>).</p>
 
     <div class="grid2" style="align-items:start">
 
@@ -692,6 +786,24 @@
       </ul>
     </nav>
 
+    <h2 class="sect" id="g70guide">2027년 1월 1일 전세대출 보증비율 70% — 달라지는 것</h2>
+    <div class="guide">
+      <p>2027년 1월 1일부터 <b>1주택자 전세대출 보증비율</b>이 수도권·규제지역 80%→70%, 그 외 지역 90%→80%로 내려갑니다(금융위원회 「부동산 시장 안정을 위한 금융 종합대책」 2026.8.13. 및 행정지도). 무주택자는 수도권 80%·그 외 90%가 그대로입니다. 수도권·규제지역 1주택자는 2025년 9월 8일부터 <b>한도 상한 2억 원</b>이 함께 걸려, 전세보증금 2억 5,000만 원이면 한도가 <b>2억 원 → 1억 7,500만 원</b>으로 2,500만 원 줄어듭니다. 줄어든 금액은 현금으로 메워야 합니다.</p>
+      <div class="table-wrap">
+        <table class="mtable">
+          <thead><tr><th>구분</th><th>2026년 12월 31일까지</th><th>2027년 1월 1일부터</th><th>근거·시행일</th></tr></thead>
+          <tbody>
+            <tr><td>1주택자 · 수도권·규제지역</td><td>80% (한도 2억 상한)</td><td class="neg">70% (한도 2억 상한)</td><td>금융위 2026.8.13. · 2027.1.1.</td></tr>
+            <tr><td>1주택자 · 그 외 지역</td><td>90%</td><td class="neg">80%</td><td>같음</td></tr>
+            <tr><td>무주택자</td><td>수도권 80% · 그 외 90%</td><td class="pos">그대로</td><td>같음</td></tr>
+            <tr><td>비거주 1주택자</td><td>신규·만기연장 가능</td><td class="neg">신규·만기연장 원칙 제한</td><td>금융위 카드뉴스 2026.8.20. · 2027.1.1.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>보증금별 한도는 맨 위의 <a href="#g70">“2027년 1월 1일 전세대출 보증비율 70%” 카드</a>에서 직접 계산할 수 있습니다. <b>12월 31일 경과조치</b> — 만기가 2026년 8월 13일 이후~12월 31일에 도래하는 건은 종전 규정으로 연장 심사를 받고, 신규는 12월 31일까지 ① 임대차계약을 체결하고 계약금을 납부한 사실을 증빙하거나 ② 금융회사 전산 접수를 마치면 종전 비율을 적용받을 수 있습니다. 단 만기 연장은 한 번뿐이고 한도 증액은 변경 규정이 적용됩니다.</p>
+      <p><b>갈아타기 손익분기</b> — 대출 2억 원·만기일시 기준으로 중도상환수수료 0.6%(120만 원)와 인지세 차주 부담 7만 5,000원(합계 127만 5,000원)이 들면 금리차 0.25%p 31개월, 0.50%p 16개월, 1.00%p 8개월입니다. 수수료가 0%인 상품(카카오·토스·케이뱅크 전세대출, 버팀목, 계약 성립 후 3년 경과)이면 인지세만 남아 0.25%p 2개월, 0.5%p 1개월, 1.0%p 1개월입니다. 임대차 계약이 1년 남았다면 금리차가 <b>0.64%p</b> 이상이어야 수수료 0.6%를 1년 안에 회수합니다. 자세한 표와 경계값은 <a href="https://goldmoneytree-us.blogspot.com/" target="_blank" rel="noopener">돈되는노트 블로그</a>의 「2027년 전세대출 보증 70%, 1주택자 2500만원 잘린다」에서 확인할 수 있습니다.</p>
+    </div>
+
     <h2 class="sect">기금대출 vs 대형은행, 2026년 12월 금리</h2>
     <div class="table-wrap">
       <table class="mtable">
@@ -777,6 +889,10 @@
         <summary>대환 손익분기 개월은 어떻게 계산하나요?</summary>
         <div class="a"><p>대환으로 매달 줄어드는 상환액을 부대비용(중도상환수수료+인지세+기타)으로 나눈 값입니다. 원리금균등이면 부대비용 ÷ (기존 월 상환액 − 신규 월 상환액)으로 계산하고, 원금균등처럼 매달 상환액이 달라지면 절감액이 부대비용을 넘어서는 시점을 누적으로 찾습니다. 예를 들어 3억 원을 5.0%에서 3.45%로 바꾸면 월 상환액이 약 26만 원 줄어, 부대비용 200만 원은 8개월 안에 회수됩니다. 남은 기간이 손익분기보다 짧으면 대환은 손해입니다.</p></div>
       </details>
+      <details>
+        <summary>2027년 전세대출 보증비율 70%로 내려가면 한도가 얼마나 줄어드나요?</summary>
+        <div class="a"><p>2027년 1월 1일부터 1주택자 전세대출 보증비율이 수도권·규제지역 80%에서 70%로, 그 외 지역 90%에서 80%로 내려갑니다(금융위원회 2026년 8월 13일 대책·행정지도). 수도권·규제지역은 1주택자 한도 상한 2억 원이 함께 걸려, 전세보증금 2억 5,000만 원이면 한도가 2억 원에서 1억 7,500만 원으로 2,500만 원 줄어듭니다. 보증금 3억 원 이상은 70%와 80%가 모두 2억 원 상한을 넘어 한도 변화가 없습니다. 무주택자는 수도권 80%·그 외 90%가 그대로입니다. 2026년 12월 31일까지 임대차계약을 체결하고 계약금을 납부했거나 보증을 신청했다면 종전 비율을 적용받을 수 있습니다(증액은 변경 규정).</p></div>
+      </details>
     </div>
 
     <div class="note-box">
@@ -803,7 +919,7 @@
     </div>
 
     <p class="footnote" id="sources">
-      <b>출처·기준 시점(2026-12-09 확인)</b> — ① 전월세 전환율 상한: 주택임대차보호법 제7조의2, 같은 법 시행령 제9조(연 10%, 기준금리+2.0%p), 한국은행 기준금리 3.25%(2026-11-26 인상). ② 인지세: 인지세법 제3조, 시중은행 대출부대비용 안내(5천만원 초과~1억원 이하 7만원, 1억원 초과~10억원 이하 15만원, 차주 50% 부담). ③ 월세 세액공제: 조세특례제한법 제95조의2, 국세청 안내(총급여 5,500만원 이하 17%, 8,000만원 이하 15%, 연 1,000만원 한도). ④ 기금대출: 주택도시기금 상품안내(버팀목 2026-10-19 고시, 신생아 특례 2026-11-26 고시, 디딤돌 2026-11-23 확인), KB국민은행 기금대출 상품공시. ⑤ 은행 금리: 한국은행 2026년 10월 금융기관 가중평균금리(주담대 4.98%, 전세자금 4.63%), 금융감독원 금융상품통합비교공시 2026년 11월 공시. ⑥ 중도상환수수료: 금융소비자보호법 제20조, 2026년 은행연합회 공시 요율, 주택도시기금 상품안내. ⑦ 보증료: HF 일반전세자금보증·HUG 전세안심보증 안내(2026-10-01 기준).
+      <b>출처·기준 시점(2026-12-09 확인, 2027년 전세대출 보증비율 2026-12-20 추가 확인)</b> — ① 전월세 전환율 상한: 주택임대차보호법 제7조의2, 같은 법 시행령 제9조(연 10%, 기준금리+2.0%p), 한국은행 기준금리 3.25%(2026-11-26 인상). ② 인지세: 인지세법 제3조, 시중은행 대출부대비용 안내(5천만원 초과~1억원 이하 7만원, 1억원 초과~10억원 이하 15만원, 차주 50% 부담). ③ 월세 세액공제: 조세특례제한법 제95조의2, 국세청 안내(총급여 5,500만원 이하 17%, 8,000만원 이하 15%, 연 1,000만원 한도). ④ 기금대출: 주택도시기금 상품안내(버팀목 2026-10-19 고시, 신생아 특례 2026-11-26 고시, 디딤돌 2026-11-23 확인), KB국민은행 기금대출 상품공시. ⑤ 은행 금리: 한국은행 2026년 10월 금융기관 가중평균금리(주담대 4.98%, 전세자금 4.63%), 금융감독원 금융상품통합비교공시 2026년 11월 공시. ⑥ 중도상환수수료: 금융소비자보호법 제20조, 2026년 은행연합회 공시 요율, 주택도시기금 상품안내. ⑦ 보증료: HF 일반전세자금보증·HUG 전세안심보증 안내(2026-10-01 기준). ⑧ 2027년 전세대출 보증비율·비거주 1주택자 제한: 금융위원회 「부동산 시장 안정을 위한 금융 종합대책」(2026.8.13.), 행정지도 「주택담보대출에 대한 리스크 관리 기준」, 금융위 카드뉴스(2026.8.20.), 금융감독원 은행업감독업무시행세칙 개정 사전예고(2026.12.11.).
     </p>
 
   </section>
@@ -1205,7 +1321,10 @@
     didimdol: { bal:300000000, old:5.0, nw:3.45, months:240, elapsed:24, prepay:0.7, extra:0, om:'pi', nm:'pi' },
     newborn:  { bal:400000000, old:5.2, nw:2.40, months:360, elapsed:12, prepay:0.7, extra:0, om:'pi', nm:'pi' },
     bank:     { bal:200000000, old:6.5, nw:4.5,  months:180, elapsed:18, prepay:0.9, extra:0, om:'pi', nm:'pi' },
-    jeonse:   { bal:200000000, old:4.63, nw:3.10, months:24, elapsed:6, prepay:0.0, extra:0, om:'bullet', nm:'bullet' }
+    jeonse:   { bal:200000000, old:4.63, nw:3.10, months:24, elapsed:6, prepay:0.0, extra:0, om:'bullet', nm:'bullet' },
+    g70:      { bal:200000000, old:4.63, nw:4.13, months:24, elapsed:0, prepay:0.60, extra:0, om:'bullet', nm:'bullet' },
+    g70fee0:  { bal:200000000, old:4.63, nw:4.13, months:24, elapsed:0, prepay:0.0,  extra:0, om:'bullet', nm:'bullet' },
+    g70after: { bal:175000000, old:4.63, nw:4.13, months:24, elapsed:0, prepay:0.60, extra:0, om:'bullet', nm:'bullet' }
   };
 
   function setChip(sel, el){
@@ -1247,6 +1366,91 @@
     render2(); setTab(2);
   }
 
+  /* ---------- 2027 전세대출 보증비율 70% 한도 ---------- */
+  var G70 = {
+    ownMetro: { b:0.80, a:0.70, cap:200000000, nm:'1주택 · 수도권·규제지역' },
+    ownOther: { b:0.90, a:0.80, cap:Infinity,   nm:'1주택 · 그 외 지역' },
+    noMetro:  { b:0.80, a:0.80, cap:Infinity,   nm:'무주택 · 수도권·규제지역' },
+    noOther:  { b:0.90, a:0.90, cap:Infinity,   nm:'무주택 · 그 외 지역' }
+  };
+  function calcG70(){
+    var dep = num($('g70Dep').value);
+    var key = $('g70Type').value;
+    var t = G70[key] || G70.ownMetro;
+    var before = Math.min(dep * t.b, t.cap);
+    var after = Math.min(dep * t.a, t.cap);
+    return { dep:dep, key:key, t:t, before:before, after:after, cut:Math.max(0, before - after) };
+  }
+  function pctLabel(p){ return Math.round(p * 100) + '%'; }
+  function renderG70(){
+    var r = calcG70();
+    var t = r.t;
+    var capTxt = t.cap === Infinity ? '' : ', ' + man(t.cap) + '원 상한';
+    $('g70Before').textContent = won(r.before) + '원';
+    $('g70After').textContent = won(r.after) + '원';
+    $('g70BeforeSub').textContent = '보증금 × ' + pctLabel(t.b) + capTxt;
+    $('g70AfterSub').textContent = '보증금 × ' + pctLabel(t.a) + capTxt;
+    $('g70Cut').textContent = r.cut > 0 ? '−' + won(r.cut) + '원' : '0원';
+    $('g70CutBox').className = 'cut' + (r.cut > 0 ? '' : ' zero');
+    $('g70CutSub').textContent = r.cut > 0 ? '현금으로 메워야 할 금액' : '한도 변화 없음';
+    var total = Math.max(r.before, r.after, 1);
+    var pa = Math.max(0, Math.min(100, r.after / total * 100));
+    var pb = Math.max(0, 100 - pa);
+    $('g70BarA').style.width = pa.toFixed(1) + '%';
+    $('g70BarB').style.width = pb.toFixed(1) + '%';
+
+    var note = '';
+    if(r.cut > 0){
+      note = '<b>' + t.nm + '</b> · 보증금 ' + won(r.dep) + '원이면 2026년 한도 <b>' + won(r.before) + '원</b>(' + pctLabel(t.b) + ')이 2027년 1월 1일 <b>' + won(r.after) + '원</b>(' + pctLabel(t.a) + ')으로, <b>' + won(r.cut) + '원</b>이 줄어듭니다.';
+      if(t.cap !== Infinity && r.dep * t.a > t.cap) note += ' 2027년 한도는 70%를 적용한 ' + won(r.dep * t.a) + '원이 아니라 2억 원 상한에서 멈춥니다.';
+      note += ' 줄어든 금액은 2027년 1월 1일 이후 갱신·신규 때 현금으로 메워야 합니다.';
+    } else if(r.before === r.after && r.dep > 0){
+      if(t.b === t.a) note = '<b>' + t.nm + '</b>는 보증비율이 ' + pctLabel(t.b) + '로 그대로라 2027년 한도가 줄지 않습니다.';
+      else note = '<b>' + t.nm + '</b> · 보증금 ' + won(r.dep) + '원은 보증비율이 ' + pctLabel(t.b) + '→' + pctLabel(t.a) + '로 내려가도 ' + (t.cap === Infinity ? '한도 변화가 없습니다.' : '80%·70% 모두 2억 원 상한을 넘어 한도가 그대로입니다.');
+    } else {
+      note = '전세보증금을 입력하세요.';
+    }
+    if(t.b !== t.a) note += ' <b>12월 31일 경과조치</b> — 12월 31일까지 임대차계약 체결·계약금 납부를 증빙하거나 보증을 신청하면 종전 비율(' + pctLabel(t.b) + ')을 적용받을 수 있습니다(증액은 변경 규정).';
+    $('g70Note').innerHTML = note;
+
+    var base = r.before;
+    var stamp = stampDuty(base) / 2;
+    var rows = '';
+    var diffs = [0.25, 0.50, 1.00];
+    for(var i=0;i<diffs.length;i++){
+      var d = diffs[i];
+      var monthly = base * d / 100 / 12;
+      var fee = base * 0.006;
+      var mFee = monthly > 0 ? Math.ceil((fee + stamp) / monthly - 1e-9) : 0;
+      var mZero = monthly > 0 ? Math.ceil(stamp / monthly - 1e-9) : 0;
+      rows += '<tr><td>' + d.toFixed(2) + '%p</td><td>' + won(monthly) + '원</td><td class="' + (mFee <= 12 ? 'pos' : 'neg') + '">' + mFee + '개월</td><td>' + (mZero <= 0 ? '즉시' : mZero + '개월') + '</td></tr>';
+    }
+    $('g70BeBody').innerHTML = rows;
+    $('g70BeNote').innerHTML = '<b>갈아타기 손익분기</b> — 2026년 한도 ' + won(base) + '원·만기일시·2년 기준입니다. 수수료 0.6%(' + won(base * 0.006) + '원) + 인지세 차주 부담 ' + won(stamp) + '원을 매월 이자 절감액으로 나눠 올림했습니다. 금리차 0.50%p면 <b>' + Math.ceil((base * 0.006 + stamp) / (base * 0.005 / 12) - 1e-9) + '개월</b>, 수수료 0%면 <b>' + (stamp <= 0 ? '즉시' : Math.ceil(stamp / (base * 0.005 / 12) - 1e-9) + '개월') + '</b>입니다. 새 보증료는 제외했습니다.';
+    $('g70Go').textContent = '②탭에서 ' + won(r.before) + '원 · 금리차 0.50%p 갈아타기 손익분기 계산하기 →';
+  }
+  function g70ToT2(){
+    var r = calcG70();
+    if(r.before <= 0) return;
+    var oldRate = 4.63;
+    var newRate = Math.round((oldRate - 0.50) * 100) / 100;
+    $('t2Balance').value = won(r.before);
+    $('t2OldRate').value = oldRate.toFixed(2);
+    $('t2NewRate').value = newRate.toFixed(2);
+    $('t2Months').value = 24;
+    $('t2Elapsed').value = 0;
+    $('t2Prepay').value = '0.60';
+    $('t2Extra').value = '0';
+    $('t2OldMethod').value = 'bullet';
+    $('t2NewMethod').value = 'bullet';
+    $('t2StampOn').checked = true;
+    setChip('[data-t2rate]', document.querySelector('[data-t2rate="direct"]'));
+    setChip('[data-t2preset]', null);
+    render2(); setTab(2);
+    var el = $('tabBtn2');
+    if(el && el.scrollIntoView) el.scrollIntoView({ behavior:'smooth', block:'start' });
+  }
+
   /* ---------- 탭 ---------- */
   function setTab(n){
     $('panel1').hidden = n !== 1;
@@ -1273,10 +1477,28 @@
     })(t2Ids[j]);
   }
 
-  ['t1Jeonse','t1NewDep','t1Loan','t2Balance','t2Extra'].forEach(function(id){
+  ['t1Jeonse','t1NewDep','t1Loan','t2Balance','t2Extra','g70Dep'].forEach(function(id){
     var el = $(id);
     el.addEventListener('blur', function(){ var v = num(el.value); el.value = won(v); });
   });
+
+  var g70Chips = document.querySelectorAll('[data-g70dep]');
+  for(var g=0; g<g70Chips.length; g++){
+    (function(el){
+      el.addEventListener('click', function(){
+        $('g70Dep').value = won(parseFloat(el.getAttribute('data-g70dep')));
+        setChip('[data-g70dep]', el);
+        renderG70();
+      });
+    })(g70Chips[g]);
+  }
+  ['g70Dep','g70Type'].forEach(function(id){
+    var el = $(id);
+    var h = function(){ if(id === 'g70Dep') setChip('[data-g70dep]', null); renderG70(); };
+    el.addEventListener('input', h);
+    el.addEventListener('change', h);
+  });
+  $('g70Go').addEventListener('click', g70ToT2);
 
   var chips1 = document.querySelectorAll('[data-t1preset]');
   for(var a=0;a<chips1.length;a++){
@@ -1370,6 +1592,7 @@
   $('copy1').addEventListener('click', function(){ copyText(1); });
   $('copy2').addEventListener('click', function(){ copyText(2); });
 
+  renderG70();
   render1();
   render2();
 })();
