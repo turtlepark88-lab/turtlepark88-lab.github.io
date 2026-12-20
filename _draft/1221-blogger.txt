@@ -1,0 +1,293 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 21일 작성 · 2026년 귀속 연말정산(2027년 1~2월 정산) 기준 · 국세청 보도참고자료(2026년 12월 16일)와 소득세법 제59조의4·같은 법 시행령 제118조의5 기준 · 돈되는노트</p>
+<p>병원비 300만 원을 12월 31일에 카드로 냈는지, 1월 2일에 냈는지에 따라 2026년 연말정산에서 돌려받는 돈이 달라진다. 의료비와 교육비 세액공제는 진료일·수강일이 아니라 <strong>돈을 낸 날</strong>이 속한 과세기간(1월 1일~12월 31일)에 붙는다. 12월 31일을 넘긴 결제는 2027년 귀속으로 넘어가 2026년 공제에서는 빠진다.</p>
+<p>2026년 귀속분에는 달라진 것도 있다. 12월 31일 기준 9세 미만 또는 초등학교 2학년 이하 자녀의 예능 학원비·체육시설 수강료가 교육비 세액공제에 새로 들어왔고, 대학생 자녀가 아르바이트로 100만 원 넘게 벌어도 부모가 등록금 공제를 받을 수 있게 됐다. 이 글은 의료비·교육비 세액공제의 3% 문턱, 700만 원 한도, 3%를 깎는 순서, 12월 31일 마감, 2027년 1월 간소화 일정을 숫자로 정리한다.</p>
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>2026년에 낸 의료비·교육비만 2026년 귀속이다.</strong> 진료일이 아니라 결제(지출)일 기준이라 12월 31일 이후 결제는 2027년으로 넘어간다. 의료비는 총급여 3% 초과분의 15%(미숙아 20%, 난임 30%), 교육비는 지출액의 15%다.</li>
+<li><strong>한도와 순서를 모르면 크게 줄어든다.</strong> 일반 부양가족 의료비는 연 700만 원(최대 105만 원), 취학 전·초·중·고 교육비는 1명당 연 300만 원(45만 원), 대학생은 900만 원(135만 원)이 한도다. 3% 문턱은 일반 의료비에서 먼저 깎아 난임시술비(30%)를 지킨다.</li>
+<li><strong>2026년 귀속부터 초2 이하 예능 학원비·체육시설 수강료가 교육비 공제에 들어왔고, 대학생 자녀 소득요건이 폐지됐다.</strong> 2027년 1월 15일 간소화 서비스가 열리고, 1월 15~17일 누락 의료비 신고센터, 1월 19일까지 일괄제공 동의다.</li>
+</ol>
+</div>
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>2026년 귀속 연말정산에서 12월 31일이 마감인 이유 — 진료일이 아니라 결제일</li>
+<li>2026년에 달라진 의료비·교육비 공제 — 초2 예능 학원비, 대학생 자녀 소득요건 폐지</li>
+<li>의료비 세액공제 공제율·한도와 총급여 3% 문턱</li>
+<li>3% 문턱을 깎는 순서 — 난임 400만 원이 75만 원이 되는 이유</li>
+<li>일반 부양가족 700만 원 한도와 한도가 없는 사람</li>
+<li>난임 30%·미숙아 20%·산후조리원 200만·안경 50만 경계값</li>
+<li>교육비 세액공제 300만·900만·한도 없음, 학자금 대출 상환액</li>
+<li>2027년 1월 간소화 서비스·누락 의료비 신고센터 일정</li>
+</ol>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-21-morning/cover.jpg" alt="12월 마지막 날 달력과 시계, 병원비 영수증, 약국 봉투, 안경, 피아노 건반, 교과서, 계산기가 놓인 책상 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">의료비와 교육비 세액공제는 12월 31일까지 낸 돈이 2026년 귀속이 된다. 그림은 돈되는 노트 제작.</p>
+
+<h2>2026년 연말정산 의료비·교육비 — 12월 31일이 마감인 이유</h2>
+<p>2026년 귀속 연말정산은 2027년 1~2월 회사가 정산한다. 근거는 소득세법 제59조의4 제2항·제3항의 &ldquo;근로소득이 있는 거주자가 &hellip; 해당 과세기간에 대통령령으로 정하는 의료비(교육비)를 지급한 경우&rdquo;다. 과세기간은 1월 1일부터 12월 31일까지(소득세법 제5조)이므로, 진료일·수강일이 아니라 <strong>돈을 지급한 날</strong>이 귀속 연도를 가른다.</p>
+<p>국세청 국세상담센터는 &ldquo;12월에 진료받고 1월에 의료비를 낸 경우 1월이 속한 해에 공제된다&rdquo;는 예시로 이 기준을 안내한다. 11월에 진료받았어도 12월 31일까지 수납하면 2026년 귀속이고, 12월에 진료받았어도 1월 1일 이후 결제하면 2027년 귀속이다. 12월에 결제하고 진료는 1월에 받아도 낸 해에 들어간다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:46%">상황</th><th>귀속 연도</th></tr>
+<tr><td class="h">12월 진료, 12월 31일 이전 결제</td><td class="ok">2026년</td></tr>
+<tr><td class="h">12월 진료, 1월 1일 이후 결제</td><td class="warn">2027년</td></tr>
+<tr><td class="h">12월 31일 카드 승인, 1월 카드 대금 출금</td><td>승인일 기준이면 2026년<br><span class="sub">1월 15일 간소화 자료에서 거래일 확인</span></td></tr>
+<tr><td class="h">12월 결제 후 1월 결제 취소</td><td class="warn">공제 대상에서 빠짐<br><span class="sub">실제로 부담한 금액이 아니므로</span></td></tr>
+<tr><td class="h">12월 31일 현금·계좌이체 수납</td><td>2026년<br><span class="sub">현금영수증 발급일·이체일 기준</span></td></tr>
+</table></div>
+<p class="pc-cap">소득세법 제59조의4 제2항·제3항, 국세청 국세상담센터 안내(진료연도 ✗, 지출연도 ○). 카드 승인일과 대금 출금일 중 어느 쪽을 지출일로 보는지 조문에 명시된 문장은 확인되지 않아, 실무 처리와 확인 방법을 함께 적었다.</p>
+<p>카드로 병원비를 내면 의료비 세액공제와 신용카드 등 사용금액 소득공제에 함께 잡힌다. 같은 결제가 양쪽에 각각 들어가는 것이지, 병원비를 두 번 돌려받는 것은 아니다. 12월 마지막 주에 병원·치과·약국에 미결제 진료비가 남아 있는지 챙겨 볼 이유다.</p>
+
+<h2>2026년에 달라진 의료비·교육비 공제 — 초2 피아노 학원비와 대학생 자녀 소득요건</h2>
+<p>2026년 1월 1일 이후 지급한 교육비부터 두 가지가 바뀌었다(소득세법 제59조의4 제3항, 2025년 12월 23일 공포 법률 제21221호, 부칙 제5조). 첫째, 12월 31일 기준 9세 미만 또는 2학년 이하 초등학생이 예능 학원·체육시설에서 주 1회 이상 월 단위로 수강한 수강료가 교육비 세액공제 대상에 들어왔다. 둘째, 교육비 세액공제에서 기본공제대상자의 소득요건(연 소득금액 100만 원, 근로소득만 있으면 총급여 500만 원)이 폐지됐다. 대학생 자녀가 아르바이트로 500만 원 넘게 벌어도 부모가 자녀 등록금을 교육비 세액공제 받을 수 있다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:17%">항목</th><th>변경 내용</th><th>적용 시점</th><th style="width:19%">근거</th></tr>
+<tr><td class="h">자녀 학원비</td><td class="l">12월 31일 기준 9세 미만 또는 초2 이하 자녀의 예능 학원(음악·미술·무용)·체육시설 수강료 추가</td><td>2026.1.1. 이후 지급 교육비</td><td class="l">소득세법 제59조의4③<br>국세청 2026.12.16.</td></tr>
+<tr><td class="h">자녀 소득요건</td><td class="l">교육비 세액공제의 기본공제대상자 소득요건(소득금액 100만·총급여 500만 원) 폐지</td><td>같음</td><td class="l">같음</td></tr>
+<tr><td class="h">월세액 세액공제</td><td class="l">주소지가 다른 무주택 맞벌이 배우자 각각 공제(부부 합산 연 1,000만 원 한도), 기본공제 자녀 3명 이상이면 주택 면적 100㎡까지</td><td>2026.1.1. 이후 지급 월세</td><td class="l">국세청 2026.12.16.</td></tr>
+<tr><td class="h">보육수당 비과세</td><td class="l">근로자 1인당 월 20만 원 → 6세 이하 자녀 1인당 월 20만 원</td><td>2026.1.1. 지급분</td><td class="l">같음</td></tr>
+<tr><td class="h">신용카드 소득공제</td><td class="l">기본 한도 자녀 수 가산(총급여 7,000만 이하 자녀 1명 350만·2명 이상 400만 원, 7,000만 초과 275만·300만 원)</td><td>2026.1.1. 사용분</td><td class="l">국세청 2026.12.16.</td></tr>
+</table></div>
+<p class="pc-cap">국세청 보도참고자료 「연말정산 꼼꼼하게 챙겨서 혜택으로 돌려받으세요」(2026.12.16.)와 정책브리핑(2026.12.16.) 대조. 월세·보육수당·신용카드 소득공제 변경은 이 글의 범위 밖이다.</p>
+<p>주의할 것은 교육비 공제에서 소득요건이 없어졌다고 해서 자녀의 <strong>인적공제(기본공제 연 150만 원)</strong>까지 받을 수 있는 것은 아니라는 점이다. 인적공제 소득요건은 2026년 귀속까지 종전 기준(소득금액 100만 원, 총급여 500만 원)이 그대로 적용된다. 소득이 있는 부모님의 의료비는 원래부터 나이·소득 제한 없이 공제 대상이었다. 나이·소득 요건을 따지지 않는다는 규정이 의료비 세액공제에만 붙어 있기 때문이다.</p>
+
+<h2>의료비 세액공제 — 총급여 3% 문턱과 공제율·한도 한 표</h2>
+<p>의료비 세액공제는 기본공제대상자를 위해 낸 의료비 가운데 <strong>총급여의 3%를 넘는 금액</strong>에 공제율을 곱해 산출세액에서 뺀다. 여기서 총급여는 비과세 소득을 뺀 급여다. 총급여 5,000만 원이면 150만 원까지는 한 푼도 돌려받지 못하고, 150만 원을 넘는 병원비부터 15%가 붙는다. 총급여 3,000만 원이면 문턱은 90만 원, 1억 원이면 300만 원이다. 실손보험금과 본인부담상한제 사후환급금을 뺀 실제 부담액에서 문턱을 뺀다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:17%">구분</th><th>누구의 의료비</th><th>공제 대상 한도</th><th>공제율</th></tr>
+<tr><td class="h">1호 일반</td><td class="l">배우자, 6세 초과·65세 미만 자녀·부모 등 기본공제대상자</td><td>연 700만 원</td><td>15%</td></tr>
+<tr><td class="h">2호 본인 등</td><td class="l">본인, 1월 1일 기준 6세 이하, 12월 31일 기준 65세 이상, 장애인, 중증·희귀난치성 질환자·결핵환자</td><td class="ok">한도 없음</td><td>15%</td></tr>
+<tr><td class="h">3호 미숙아·선천성</td><td class="l">미숙아·선천성이상아 의료비</td><td class="ok">한도 없음</td><td>20%</td></tr>
+<tr><td class="h">4호 난임시술</td><td class="l">난임시술 비용과 시술 관련 처방 의약품 구입비</td><td class="ok">한도 없음</td><td>30%</td></tr>
+<tr><td class="h">산후조리원</td><td class="l">출산한 산모의 산후조리원 비용</td><td>출산 1회당 200만 원</td><td>15%</td></tr>
+<tr><td class="h">시력 보정용</td><td class="l">안경·콘택트렌즈 구입비(1명당)</td><td>연 50만 원</td><td>15%</td></tr>
+</table></div>
+<p class="pc-cap">국세청 연말정산 종합 안내(특별세액공제·의료비 세액공제), 소득세법 제59조의4 제2항. 3% 문턱은 아래 4단계 순서로 깎는다. 산후조리원·안경도 3% 문턱이 적용되며, 표의 한도는 공제액이 아니라 공제율을 곱하기 전 금액이다.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-21-morning/chart1.png" alt="총급여별 의료비 세액공제 문턱을 막대로 그린 차트 — 총급여 5,000만 원이면 150만 원이다" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">총급여별 의료비 세액공제 문턱(총급여×3%). 총급여 5,000만 원이면 병원비 150만 원까지는 공제가 0원이다. 돈되는 노트 제작.</p>
+<p>의료비로 공제되지 않는 지출도 분명히 정해져 있다. 실손보험 등으로 보전받은 금액, 국민건강보험공단 본인부담상한제 사후환급금, 해외 소재 의료기관에 낸 비용, 간병인에게 준 비용, 미용·성형 수술비, 건강증진을 위한 의약품 구입비가 빠진다. 반대로 건강진단비, 스케일링, 보청기, 장애인 보장구, 의사 처방에 의한 의료기기 구입·임차비, 임신 중 검사비, 분만비용, 치열교정비(&lsquo;저작기능장애&rsquo; 진단서를 붙인 경우)는 의료비에 들어간다.</p>
+
+<h2>3% 문턱은 일반 의료비에서 먼저 뺀다 — 난임 400만 원 단독 75만, 일반 150만과 합치면 120만</h2>
+<p>많은 글이 &ldquo;의료비 합계에서 3%를 한 번에 뺀다&rdquo;고 쓴다. 소득세법은 어느 의료비에서 먼저 깎는지까지 정해 두었다. ① 1호 일반 의료비에서 먼저 총급여 3%를 뺀다(남는 금액은 700만 원 한도). ② 1호가 문턱에 못 미치면 모자란 금액을 2호 본인·6세 이하·65세 이상·장애인 의료비에서 뺀다. ③ 그래도 모자라면 3호 미숙아 의료비에서, ④ 마지막으로 4호 난임시술비에서 뺀다. 공제율이 낮은 15% 묶음부터 문턱을 채우고 30% 난임시술비를 최대한 남겨 두는 순서다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:9%">순서</th><th>의료비 묶음</th><th style="width:38%">3% 문턱 적용</th><th>공제율</th></tr>
+<tr><td>①</td><td class="l">일반 부양가족(1호)</td><td class="l">이 묶음에서 먼저 뺀다(연 700만 원 한도)</td><td>15%</td></tr>
+<tr><td>②</td><td class="l">본인·6세 이하·65세 이상·장애인·중증질환자(2호)</td><td class="l">①이 3%에 못 미치면 그 미달액을 뺀다</td><td>15%</td></tr>
+<tr><td>③</td><td class="l">미숙아·선천성이상아(3호)</td><td class="l">①+②가 3%에 못 미치면 미달액을 뺀다</td><td>20%</td></tr>
+<tr><td>④</td><td class="l">난임시술비(4호)</td><td class="l">①~③이 3%에 못 미치면 미달액을 뺀다</td><td>30%</td></tr>
+</table></div>
+<p class="pc-cap">소득세법 제59조의4 제2항 각 호 단서. &ldquo;본인 의료비에서 3%를 먼저 뺀다&rdquo;고 안내하는 글도 있지만, 일반 의료비가 700만 원을 넘거나 난임시술비가 있으면 공제액이 줄어든다.</p>
+<div class="pc-case">
+<p class="who">경계 사례: 총급여 5,000만 원(문턱 150만 원) × 난임시술비 400만 원</p>
+<p>난임시술비만 썼다면 앞 순서 의료비가 0원이라 미달액 150만 원을 난임시술비에서 뺀다. (400만 원 &minus; 150만 원) &times; 30% = <strong>75만 원</strong>이다.</p>
+<p>같은 해에 일반 부양가족 병원비 150만 원을 함께 썼다면, 그 150만 원이 3% 문턱을 다 채우고 공제 대상은 0원이 된다. 난임시술비 400만 원은 전액 살아남아 400만 원 &times; 30% = <strong>120만 원</strong>이다.</p>
+<p>같은 난임시술비인데 세액공제가 <strong>45만 원</strong> 늘어난다. 3% 문턱을 일반 진료로 채워 두면 공제율이 가장 높은 30% 묶음이 깎이지 않는다.</p>
+</div>
+<p>같은 원리로, 총급여 6,000만 원(문턱 180만 원) 직장인이 본인 진료비 100만 원과 난임시술비 400만 원을 냈다면 조문 순서대로는 본인 100만 원이 미달액 180만 원을 채우고 남은 80만 원을 난임에서 빼, 320만 원 &times; 30% = <strong>96만 원</strong>이다. 난임시술비에서 3%를 먼저 뺀다고 계산하면 (400만 &minus; 180만) &times; 30% + 100만 &times; 15% = 81만 원으로 15만 원 적어진다.</p>
+
+<h2>700만 원 한도 vs 한도 없음 — 같은 1,000만 원도 누가 썼는지에 따라 22만 5,000원 차이</h2>
+<p>일반 부양가족 의료비는 1호로 분류돼 연 700만 원 한도가 붙는다. 배우자, 65세 미만 부모, 초등학생 이상 자녀가 대표적이다. 반면 본인, 1월 1일 기준 6세 이하 자녀, 12월 31일 기준 65세 이상 부모, 장애인, 중증·희귀난치성 질환자·결핵환자는 2호로 한도가 없다. 65세는 2026년 12월 31일, 6세 이하는 2026년 1월 1일 기준이다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>누가 쓴 의료비</th><th>분류·한도</th><th>공제 대상</th><th>세액공제</th></tr>
+<tr><td class="h">배우자(65세 미만) 수술비 1,000만 원</td><td>1호 일반<br>700만 원 한도</td><td>1,000 &minus; 150 = 850<br>→ 한도 700만 원</td><td class="warn">105만 원</td></tr>
+<tr><td class="h">본인 의료비 1,000만 원</td><td>2호 본인<br>한도 없음</td><td>850만 원</td><td class="ok">127만 5,000원</td></tr>
+<tr><td class="h">65세 이상 어머니 병원비 1,000만 원</td><td>2호<br>한도 없음</td><td>850만 원</td><td class="ok">127만 5,000원</td></tr>
+<tr><td class="h">배우자 수술비 1,000만 + 본인 200만 원</td><td>일반 먼저 3% → 700<br>+ 본인 200</td><td>900만 원</td><td class="ok">135만 원</td></tr>
+</table></div>
+<p class="pc-cap">총급여 5,000만 원(문턱 150만 원) 가정. 3% 문턱을 일반 의료비에서 먼저 빼면 한도 700만 원에 걸려 잘려 나갈 금액 안에서 문턱이 빠져 본인 의료비 200만 원이 그대로 살아남는다. &ldquo;본인 의료비에서 3%를 먼저 뺀다&rdquo;고 계산하면 같은 지출의 공제가 112만 5,000원으로 22만 5,000원 줄어든다.</p>
+<p>부양가족 의료비는 그 사람이 기본공제대상자이기만 하면 된다. 의료비 세액공제는 기본공제대상자의 나이와 소득에 제한을 두지 않는다. 소득이 있어 인적공제에 올리지 못한 부모님이라도 생계를 같이하는 등 기본공제대상자 요건을 갖췄다면 그 의료비를 공제받을 여지가 있다. 다만 맞벌이 부부가 같은 자녀의 의료비·교육비를 각각 공제하거나, 형제자매가 같은 부모님 병원비를 중복해서 공제하면 나중에 과다공제로 돌려내야 한다.</p>
+
+<h2>난임 30%·미숙아 20%·산후조리원 200만·안경 50만 — 특수 항목 경계값</h2>
+<p>공제율이 다른 항목은 3% 문턱이 얼마나 깎이는지까지 봐야 한다. 미숙아·선천성이상아 의료비는 한도 없이 20%를 적용하지만, 1호·2호 합계가 3%에 못 미치면 그 미달액을 뺀다. 총급여 5,000만 원(150만 원)에 미숙아 의료비 400만 원만 있으면 (400만 &minus; 150만) &times; 20% = <strong>50만 원</strong>이고, 일반 의료비 150만 원을 함께 쓰면 400만 원 &times; 20% = 80만 원이 된다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>항목</th><th>한도</th><th>공제율</th><th>총급여 5,000만·400만 원 지출 시</th></tr>
+<tr><td class="h">난임시술비</td><td class="ok">한도 없음</td><td>30%</td><td>75만 원<br><span class="sub">일반 150만 원과 합치면 120만 원</span></td></tr>
+<tr><td class="h">미숙아·선천성이상아</td><td class="ok">한도 없음</td><td>20%</td><td>50만 원<br><span class="sub">일반 150만 원과 합치면 80만 원</span></td></tr>
+<tr><td class="h">본인·6세 이하·65세 이상·장애인</td><td class="ok">한도 없음</td><td>15%</td><td>37만 5,000원</td></tr>
+<tr><td class="h">일반 부양가족</td><td>연 700만 원</td><td>15%</td><td>37만 5,000원</td></tr>
+<tr><td class="h">산후조리원</td><td>출산 1회당 200만 원</td><td>15%</td><td>최대 30만 원</td></tr>
+<tr><td class="h">시력보정용 안경·콘택트렌즈</td><td>1명당 연 50만 원</td><td>15%</td><td>최대 7만 5,000원</td></tr>
+</table></div>
+<p class="pc-cap">국세청 연말정산 종합 안내, 국세청 2026.1.23. 보도자료. 산후조리원·안경은 한도 &times; 15%의 최대 공제액이며, 실제로는 총급여 3% 문턱을 넘긴 금액에만 적용된다.</p>
+<p>난임시술비 400만 원을 12월 31일이 아니라 2027년 1월로 미루면 2026년 공제 대상은 (300만 &minus; 150만) = 150만 원이 돼 45만 원으로 줄어든다. 같은 지출인데 <strong>30만 원</strong>을 잃는다. 난임시술비에는 시술과 관련해 처방받은 의약품 구입비도 포함되고, 미숙아·선천성이상아 판정은 소득세법 시행령이 정한 기준을 따른다.</p>
+
+<h2>12월 31일 전에 결제해야 하는 병원비 — 진료일이 아니라 결제일, 실손보험금은 나중에 받아도 뺀다</h2>
+<p>12월에 진료를 받고 수납을 1월로 미루면 그 의료비는 2027년 귀속이 된다. 12월 31일은 병원·약국·치과가 문을 여는지 미리 확인하고, 미결제 진료비가 있으면 그날 안에 정산하는 편이 낫다. 총급여 5,000만 원 직장인이 본인 의료비 400만 원을 냈다면 (400만 &minus; 150만) &times; 15% = <strong>37만 5,000원</strong>을 돌려받는다. 그중 100만 원을 1월 2일에 결제하면 2026년 의료비가 300만 원으로 줄어 22만 5,000원이 되고, <strong>15만 원을 잃는다</strong>.</p>
+<p>실손보험금은 받은 해가 아니라 <strong>지출한 해</strong>의 의료비에서 뺀다. 국세청은 2025년에 지출한 의료비에 대한 실손보험금을 2026년 1월에 받아도 2025년 의료비에서 차감하라고 안내한다. 같은 원리로 2026년에 쓴 의료비에 대해 2027년에 받을 실손보험금도 2026년 의료비에서 빼야 한다. 본인부담상한제 사후환급금도 같은 방식으로 뺀다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:52%">단계(총급여 5,000만 원)</th><th>금액</th></tr>
+<tr><td class="h">병원비 지출</td><td>500만 원</td></tr>
+<tr><td class="h">실손보험금 수령</td><td class="warn">&minus; 120만 원</td></tr>
+<tr><td class="h">실제 부담 의료비</td><td>380만 원</td></tr>
+<tr><td class="h">총급여 3% 문턱</td><td class="warn">&minus; 150만 원</td></tr>
+<tr><td class="h">공제 대상</td><td>230만 원</td></tr>
+<tr><td class="h">세액공제 15%</td><td class="ok">34만 5,000원</td></tr>
+</table></div>
+<p class="pc-cap">소득세법 시행령 제118조의5 제1항, 국세청 2026.1.23. 보도자료. 지방소득세는 별도다.</p>
+<p>실손보험금을 빼지 않고 신고했다가 나중에 받으면 과다공제가 된다. 다만 연말정산이 끝난 뒤 국민건강보험공단의 본인부담상한제 사후환급금이 나와 의료비 세액공제를 수정신고하는 경우에는 가산세가 붙지 않는다. 12월에 결제했다가 1월에 취소한 금액도 실제 부담이 아니므로 공제 대상에서 빠진다.</p>
+
+<h2>교육비 세액공제 — 15%, 취학 전·초중고 300만 원, 대학생 900만 원, 부모님·대학원생은 제외</h2>
+<p>교육비 세액공제는 지출액의 15%를 산출세액에서 뺀다. 의료비와 달리 총급여 3% 문턱이 없다. 근로자 본인은 한도 없이 전액(대학원 포함)이고, 배우자·직계비속·형제자매·입양자는 취학 전 아동과 초·중·고등학생 1명당 연 300만 원, 대학생 1명당 연 900만 원이다. 직계존속(부모님)의 일반 교육비와 자녀의 대학원 등록금은 공제 대상이 아니다. 장애인 특수교육비는 직계존속을 포함해 한도 없이 공제한다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>대상</th><th>공제 대상 금액 한도</th><th>공제율</th><th>최대 공제액</th></tr>
+<tr><td class="h">근로자 본인<br><span class="sub">대학원·학자금 대출 원리금 포함</span></td><td class="ok">한도 없음</td><td>15%</td><td>지출액의 15%</td></tr>
+<tr><td class="h">취학 전 아동·초·중·고등학생</td><td>1명당 연 300만 원</td><td>15%</td><td>45만 원</td></tr>
+<tr><td class="h">대학생(자녀·배우자 등)</td><td>1명당 연 900만 원</td><td>15%</td><td>135만 원</td></tr>
+<tr><td class="h">대학원생(자녀)</td><td class="warn">공제 대상 아님</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td class="h">직계존속(부모님) 일반 교육비</td><td class="warn">공제 대상 아님</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td class="h">장애인 특수교육비<br><span class="sub">직계존속 포함</span></td><td class="ok">한도 없음</td><td>15%</td><td>지출액의 15%</td></tr>
+</table></div>
+<p class="pc-cap">국세청 연말정산 종합 안내(교육비 세액공제), 소득세법 제59조의4 제3항. 2026년 1월 1일 이후 지급한 교육비부터 기본공제대상자의 소득요건이 폐지됐다.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-21-morning/chart2.png" alt="항목별 공제 대상 한도와 최대 세액공제액을 가로 막대로 그린 차트 — 한도의 15%만 돌려받는다" class="pc-img" style="width:100%;height:auto;border-radius:8px;margin:8px 0 4px;">
+<p class="pc-cap">항목별 공제 대상 한도와 최대 세액공제액(한도&times;15%). 한도가 없는 의료비·교육비도 있다. 돈되는 노트 제작.</p>
+<p>교육비로 인정되는 지출은 대상별로 갈린다. <strong>취학 전 아동</strong>은 보육비용(어린이집), 유치원비, 학원·체육시설 수강료, 방과후 수업료(교재대 포함, 재료비 제외), 급식비가 된다. <strong>초·중·고등학생</strong>은 수업료·학교운영지원비, 교과서대, 방과후학교 수강료, 국외교육비(요건을 갖춘 경우), 대학입학전형료, 대학수학능력시험 응시료, 교복구입비(중·고생 50만 원 이내), 현장체험학습비(30만 원 한도)가 들어간다. <strong>대학생</strong>은 등록금·입학금, 국외교육비, 사이버대학·학위취득과정이 대상이다. 사내근로복지기금이나 학교에서 받은 비과세 장학금을 빼고 공제받으면 과다공제다.</p>
+
+<h2>초2 이하 예능 학원비 — 주 1회 이상 월 단위 수강료가 300만 원 한도에 합산된다</h2>
+<p>2026년 귀속부터 12월 31일 기준 9세 미만 또는 초등학교 2학년 이하 자녀가 예능 학원·체육시설에서 받은 수강료가 교육비 세액공제 대상에 들어왔다. 대상은 음악·미술·무용을 가르치는 예능 학원(학원법 시행령 별표2)과 체육시설법상 체육시설, 합기도장·국선도장·공수도장·단학장처럼 재정경제부령이 정한 유사 체육시설, 국가·지방자치단체·청소년수련시설이 허가·등록한 시설이다. 1주 1회 이상 월 단위로 진행하는 교습과정의 수강료만 해당한다. 학교 교육비와 합쳐 학생 1명당 연 300만 원 한도이고 공제율은 15%다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:16%">구분</th><th>공제 대상</th><th>공제 대상 아님</th></tr>
+<tr><td class="h">나이</td><td class="l">12월 31일 기준 9세 미만 또는 초2 이하</td><td class="l">초2를 넘은 자녀의 예능 학원·체육시설 수강료</td></tr>
+<tr><td class="h">기관</td><td class="l">음악·미술·무용 예능학원, 법령상 체육시설(합기도·국선도·공수도·단학 등)</td><td class="l">일반 보습학원·입시학원</td></tr>
+<tr><td class="h">방식</td><td class="l">주 1회 이상, 월 단위 교습과정 수강료</td><td class="l">1회성 특강, 재료비</td></tr>
+<tr><td class="h">증빙</td><td class="l">간소화 조회, 안 뜨면 교육비납입증명서</td><td class="l">현금영수증·카드 내역만 있는 비대상 지출</td></tr>
+</table></div>
+<p class="pc-cap">국세청 2026.12.16. 보도자료, 정책브리핑(2026.12.16.), 소득세법 제59조의4 제3항 제1호 마목.</p>
+<div class="pc-case">
+<p class="who">경계 사례: 초2 자녀를 둔 직장인 — 학교 방과후·급식비 100만 원, 피아노 학원 월 20만 원(연 240만 원)</p>
+<p>피아노 학원비를 빼면 100만 원 &times; 15% = <strong>15만 원</strong>이다.</p>
+<p>피아노 학원비를 더하면 100만 원 + 240만 원 = 340만 원이지만 300만 원 한도에 걸려 300만 원 &times; 15% = <strong>45만 원</strong>이 된다. <strong>30만 원을 더 돌려받는다.</strong> 한도를 넘은 40만 원은 공제되지 않는다.</p>
+</div>
+<p>간소화 서비스에 조회되지 않는 수강료는 학원이나 체육시설에서 <strong>교육비납입증명서</strong>를 발급받아 회사에 제출하면 된다. 1월 15일 간소화 자료가 열리면 예능 학원비가 잡혀 있는지 먼저 보고, 빠져 있으면 증명서를 준비하는 순서다.</p>
+
+<h2>대학생 자녀 아르바이트와 학자금 대출 — 소득요건 폐지, 본인 대출 상환도 15%</h2>
+<p>2026년 귀속부터 교육비 세액공제에서 기본공제대상자 소득요건이 폐지됐다. 대학생 자녀가 아르바이트로 연 소득금액 100만 원(근로소득만 있으면 총급여 500만 원)을 넘게 벌어도 부모가 등록금을 900만 원 한도로 15% 공제받는다. 등록금 800만 원이면 <strong>120만 원</strong>이다. 다만 인적공제(기본공제 연 150만 원)는 종전 소득요건이 그대로 적용돼, 자녀가 총급여 500만 원을 넘으면 교육비는 공제되지만 인적공제는 줄 수 없다.</p>
+<p>학자금 대출을 갚고 있는 직장인은 <strong>본인 교육비 세액공제</strong>를 챙길 수 있다. 한국장학재단 일반상환·취업 후 상환 학자금대출 등 등록금 대출의 원리금 상환액이 대상으로, 공제율 15%에 한도가 없다. 생활비 대출 상환액, 연체로 더 낸 금액, 감면·면제받은 금액, 지방자치단체나 공공기관 지원금으로 갚은 금액은 빠진다. 부모가 대신 갚아도 부모는 공제받지 못한다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:18%">구분</th><th>공제 대상</th><th>공제 대상 아님</th></tr>
+<tr><td class="h">대출 종류</td><td class="l">한국장학재단 일반상환·취업 후 상환 등 등록금 대출</td><td class="l">생활비 대출</td></tr>
+<tr><td class="h">상환 주체</td><td class="l">근로자인 본인이 갚은 원리금</td><td class="l">부모 대납, 지자체·공공기관 지원 상환</td></tr>
+<tr><td class="h">제외 금액</td><td class="l">&minus;</td><td class="l">연체이자·연체료, 감면·면제분</td></tr>
+<tr><td class="h">한도·공제율</td><td class="l">한도 없음, 15%</td><td class="l">&minus;</td></tr>
+</table></div>
+<p class="pc-cap">소득세법 제59조의4 제3항 제2호 라목, 같은 법 시행령 제118조의6. 과거 등록금을 낼 때 이미 부모 또는 본인이 공제받은 등록금은 대출 상환 때 다시 공제할 수 없다.</p>
+<p>예를 들어 등록금 대출 원금 300만 원과 이자 20만 원을 갚았다면 320만 원 &times; 15% = <strong>48만 원</strong>이다. 같은 통장에서 생활비 대출 60만 원과 연체 추가액 2만 원이 함께 빠져나갔더라도 이 두 금액은 공제 대상에서 뺀다. 학자금 대출 원리금 납입 증명서는 연말정산 간소화 서비스에서 조회되며, 안 보이면 한국장학재단에서 발급받는다.</p>
+
+<h2>2027년 1월 달력 — 간소화 1월 15일, 누락 의료비 신고센터 1월 15~17일</h2>
+<p>국세청은 2026년 12월 16일 보도자료에서 2026년 귀속 연말정산 일정을 안내했다. 연말정산 간소화 서비스는 2027년 1월 15일(금) 개통한다. 공제자료는 국민성장펀드 납입액을 포함해 46종이다. 조회되지 않는 의료비는 1월 15~17일 운영하는 <strong>조회되지 않는 의료비 신고센터</strong>를 이용한다. 일괄제공 서비스를 쓰는 회사는 1월 14일까지 근로자 명단을 등록하고, 근로자는 1월 19일까지 홈택스·모바일 홈택스에서 동의해야 한다. 국세청은 1월 20일부터 회사에 자료를 제공하며 자료 생성이 늦어지면 22일까지 걸릴 수 있다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:22%">날짜</th><th>일정</th></tr>
+<tr><td class="h">2026.12.16.</td><td class="l">공제·감면 맞춤형 안내 발송(82만 7,000명·9개 항목, 카카오톡 1차·실패 시 KT 패스)</td></tr>
+<tr><td class="h">2027.1.14.</td><td class="l">일괄제공 서비스 회사 근로자 명단 등록 기한</td></tr>
+<tr><td class="h">2027.1.15.</td><td class="l">연말정산 간소화 서비스 개통(공제자료 46종)</td></tr>
+<tr><td class="h">2027.1.15.~17.</td><td class="l">조회되지 않는 의료비 신고센터 운영</td></tr>
+<tr><td class="h">2027.1.19.</td><td class="l">일괄제공 자료 제공 근로자 동의 기한</td></tr>
+<tr><td class="h">2027.1.20.</td><td class="l">국세청, 일괄제공 회사에 자료 제공(지연 시 22일까지)</td></tr>
+<tr><td class="h">2027.2.1.</td><td class="l">지급명세서 홈택스 제출시스템 개통</td></tr>
+<tr><td class="h">2027.3.10.</td><td class="l">근로소득 지급명세서 제출 기한</td></tr>
+<tr><td class="h">2027.4.9.</td><td class="l">연말정산 환급금 지급 법정 기한</td></tr>
+</table></div>
+<p class="pc-cap">국세청 보도참고자료(2026.12.16.) 참고3. 2027년 1~2월 정산 일정은 회사 사정에 따라 달라질 수 있다.</p>
+<p>12월 16일 국세청은 공제·감면을 받을 가능성이 높은 근로자 82만 7,000명에게 카카오톡으로 맞춤형 안내를 보냈다. 올해는 혼인세액공제·출산세액공제가 안내 항목에 새로 추가돼 9개 항목이다. 다만 안내는 분석 시점 자료로 선별한 것이라, 12월 16일에는 무주택자였지만 12월 30일 주택을 취득하면 월세액 세액공제 요건은 연도 말 기준으로 다시 따져야 한다. 안내를 받았더라도 12월 31일 기준 요건은 본인이 확인해야 한다.</p>
+
+<h2>FAQ — 의료비·교육비에서 자주 묻는 3가지</h2>
+<p><strong>Q. 12월에 진료받고 1월에 카드로 결제하면 어느 해 공제인가요?</strong><br>A. 2027년 귀속입니다. 의료비 세액공제는 진료일이 아니라 돈을 지급한 날이 기준입니다(소득세법 제59조의4 제2항). 2026년 공제를 받으려면 12월 31일까지 결제해야 합니다. 다만 12월 31일 카드 승인 뒤 대금이 1월에 빠져나가는 경우는 승인일 기준으로 2026년에 조회되는 것이 보통이므로, 2027년 1월 15일 간소화 자료에서 거래일을 확인하세요.</p>
+<p><strong>Q. 실손보험금을 2027년에 받으면 2026년 의료비에서 빼지 않아도 되나요?</strong><br>A. 아닙니다. 국세청은 지출한 해의 의료비에서 실손보험금을 차감하도록 안내합니다. 2026년에 쓴 의료비에 대해 2027년에 받은 실손보험금도 2026년 의료비에서 빼야 합니다. 본인부담상한제 사후환급금도 같은 방식으로 뺍니다. 연말정산 뒤에 환급금이 나와 수정신고하는 경우에는 가산세가 적용되지 않습니다.</p>
+<p><strong>Q. 초등학교 2학년 피아노 학원비가 간소화 서비스에 안 뜨면 어떻게 하나요?</strong><br>A. 2026년 귀속부터 12월 31일 기준 9세 미만 또는 2학년 이하 초등학생이 예능학원·체육시설에서 주 1회 이상 월 단위로 수강한 수강료는 교육비 세액공제 대상입니다. 간소화 자료에 조회되지 않으면 학원이나 체육시설에서 교육비납입증명서를 발급받아 회사에 제출하면 됩니다. 학교 교육비와 합쳐 학생 1명당 연 300만 원 한도, 공제율 15%입니다.</p>
+<div class="pc-key">표준세액공제 13만 원도 비교해 보자. 보장성보험료·의료비·교육비·기부금 세액공제나 특별소득공제, 월세액 세액공제를 하나도 신청하지 않으면 연 13만 원의 표준세액공제를 받는다. 다른 공제 없이 의료비 세액공제만 13만 원보다 작게 나온다면, 의료비 공제를 받는 대신 표준세액공제가 더 클 수 있다.</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-21-morning/action.jpg" alt="부부가 식탁에서 병원비 영수증과 학원비 영수증을 두 폴더로 나누며 계산기와 달력 옆에서 점검하는 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:16px 0 4px;">
+<p class="pc-cap">12월 31일과 1월 15일, 두 날짜를 달력에 함께 표시해 두자. 그림은 돈되는 노트 제작.</p>
+<div class="pc-links">
+<strong>하나로 정리하면</strong>
+<ul>
+<li>12월 31일까지 결제한 의료비·교육비가 2026년 귀속 → <strong>1월 1일 이후 결제는 2027년</strong></li>
+<li>의료비: 총급여 3% 초과분&times;15%, 일반 부양가족 700만 원 한도, 미숙아 20%·난임 30%는 한도 없음</li>
+<li>3% 문턱은 일반 → 본인 → 미숙아 → 난임 순서로 깎는다 → <strong>난임 400만 원, 일반 150만과 합치면 120만 원</strong></li>
+<li>교육비: 15%, 취학 전·초중고 300만 원, 대학생 900만 원, 본인·장애인 특수교육비는 한도 없음</li>
+<li>1월 15일 간소화 개통, 1월 15~17일 누락 의료비 신고센터, 1월 19일 일괄제공 동의</li>
+</ul>
+</div>
+<div class="pc-check">
+<p>2026년 12월 21일, 지금 확인할 4가지</p>
+<ul>
+<li>12월 31일 전 결제할 병원비(치과·안과·검진)와 학원비가 남았는지 확인하기</li>
+<li>2026년 병원비에서 실손보험금·본인부담상한제 환급금을 뺀 실제 부담액에 총급여 3% 문턱 적용하기</li>
+<li>초2 이하 자녀의 예능학원·체육시설 수강료와 대학생 자녀 등록금 빠짐없이 챙기기</li>
+<li>1월 15일 간소화 개통 후 누락 확인 — 의료비가 빠졌으면 1월 15~17일 신고센터, 일괄제공은 1월 19일까지 동의</li>
+</ul>
+</div>
+<p>연말정산에서 월세액·연금계좌·고향사랑기부 세액공제까지 함께 계산해 보려면 <a href="https://turtlepark88-lab.github.io/tax-calc/"><strong>3호 연말정산 절세 계산기</strong></a>를 쓰면 된다. 계산기 5종을 한곳에 모은 <a href="https://turtlepark88-lab.github.io/">계산기 허브</a>도 함께 열어 두면 편하다.</p>
+<div class="pc-links">
+<strong>함께 보면 좋은 글</strong>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2026-tax-account-3step-isa.html">2026년 절세 계좌 3단계, ISA 먼저면 99만원 손해</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2026-yearend-card-deduction-25.html">2026년 연말정산 카드 25%, 12월에 세금 11만원 아끼기</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2026-silson-generation-breakeven.html">2026년 실손보험 세대별, 비급여 233만원 넘으면 손해</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-tax-saving-3.html">2027년 연말정산, 31일 전 148만원 환급 3가지</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-jeonse-loan-guarantee-70.html">2027년 전세대출 보증 70%, 1주택자 2500만원 잘린다</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>확인한 자료</strong>
+<ul class="pc-src">
+<li><a href="https://www.nts.go.kr/">국세청</a> — <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874&mi=2303">연말정산 종합 안내(특별세액공제·의료비)</a> · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239024&mi=2304">교육비 세액공제</a> · <a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356780">보도참고자료(2026. 12. 16.)</a> · <a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=5850&nttSn=1348212">자주 하는 연말정산 실수(2026. 1. 23.)</a></li>
+<li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036">정책브리핑 — 올해 달라진 연말정산 혜택(2026. 12. 16.)</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%A0%9C59%EC%A1%B0%EC%9D%984">국가법령정보센터 — 소득세법 제59조의4</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C118%EC%A1%B0%EC%9D%985">소득세법 시행령 제118조의5</a></li>
+<li><a href="https://call.nts.go.kr/">국세상담센터(126)</a> — 의료비 공제 안내</li>
+</ul>
+</div>
+<div class="pc-notice">이 글은 2026년 12월 21일 기준으로 국세청 안내와 소득세법 조문을 정리한 일반 안내다. 실제 공제액은 총급여, 산출세액, 가족의 나이·소득, 지출 증빙에 따라 달라진다. 세액공제는 낸 세금에서 빼는 금액이라 산출세액이 공제액보다 적으면 그만큼만 줄어든다.</div>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"2026년 연말정산 의료비·교육비, 31일 넘기면 15% 날린다","description":"총급여 3% 문턱·700만 원 한도, 12월 31일 결제분까지 의료비·교육비 공제 15%","author":{"@type":"Person","name":"돈되는노트"},"publisher":{"@type":"Organization","name":"돈되는노트"},"datePublished":"2026-12-21T07:30:00+09:00","dateModified":"2026-12-21T07:30:00+09:00","inLanguage":"ko-KR","mainEntityOfPage":{"@type":"WebPage","@id":"https://goldmoneytree-us.blogspot.com/2026/12/2026-yearend-medical-education-credit.html"}}
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"12월에 진료받고 1월에 카드로 결제하면 어느 해 공제인가요?","acceptedAnswer":{"@type":"Answer","text":"2027년 귀속입니다. 의료비 세액공제는 진료일이 아니라 돈을 지급한 날이 기준입니다(소득세법 제59조의4 제2항). 2026년 공제를 받으려면 12월 31일까지 결제해야 합니다. 다만 12월 31일 카드 승인 뒤 대금이 1월에 빠져나가는 경우는 승인일 기준으로 2026년에 조회되는 것이 보통이므로, 2027년 1월 15일 간소화 자료에서 거래일을 확인하세요."}},{"@type":"Question","name":"실손보험금을 2027년에 받으면 2026년 의료비에서 빼지 않아도 되나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 국세청은 지출한 해의 의료비에서 실손보험금을 차감하도록 안내합니다. 2026년에 쓴 의료비에 대해 2027년에 받은 실손보험금도 2026년 의료비에서 빼야 합니다. 본인부담상한제 사후환급금도 같은 방식으로 뺍니다. 연말정산 뒤에 환급금이 나와 수정신고하는 경우에는 가산세가 적용되지 않습니다."}},{"@type":"Question","name":"초등학교 2학년 피아노 학원비가 간소화 서비스에 안 뜨면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"2026년 귀속부터 12월 31일 기준 9세 미만 또는 2학년 이하 초등학생이 예능학원·체육시설에서 주 1회 이상 월 단위로 수강한 수강료는 교육비 세액공제 대상입니다. 간소화 자료에 조회되지 않으면 학원이나 체육시설에서 교육비납입증명서를 발급받아 회사에 제출하면 됩니다. 학교 교육비와 합쳐 학생 1명당 연 300만 원 한도, 공제율 15%입니다."}}]}
+</script>
