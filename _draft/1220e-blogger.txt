@@ -1,0 +1,275 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 20일 작성 · 2027년 1월 1일 시행 금융위원회 행정지도(2026년 8월 13일 대책)와 2026년 12월 11일 금융감독원 세칙 사전예고 기준 · 돈되는노트</p>
+<p>전셋집 보증금이 2억 5,000만 원이고 내 이름으로 집이 한 채 있다면, 지금은 수도권·규제지역 전세대출이 2억 원까지 나온다. 2027년 1월 1일부터는 같은 집, 같은 소득이라도 보증비율이 80%에서 70%로 내려가 한도가 1억 7,500만 원에서 멈춘다. 부족해지는 2,500만 원은 현금으로 메워야 한다. 반대로 12월 31일까지 갱신계약을 맺거나 보증을 신청해 두면 종전 비율을 받을 수 있다. 이 글은 2027년 1월 1일 전세대출 제도 변경 3가지, 12월 31일 경과조치, 갈아타기 손익분기(금리차 0.5%p면 16개월)를 숫자로 정리한다.</p>
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>2027년 1월 1일부터 1주택자 전세대출 보증비율이 수도권·규제지역 80%→70%, 그 외 90%→80%로 내려간다.</strong> 무주택자는 그대로다. 1주택자 한도 상한 2억 원(수도권·규제지역)이 먼저 걸리면 보증금 4억 원처럼 줄어드는 금액이 0원인 경우도 있다.</li>
+<li><strong>수도권·규제지역 아파트를 세 놓고 본인·배우자 모두 실거주한 적이 없으면 신규·만기 연장이 원칙적으로 막힌다.</strong> 세 조건이 모두 맞아야 하고, 가족 임대·계약승계 매입·보증금 미반환 등 예외가 있다.</li>
+<li><strong>12월 31일이 마지막이다.</strong> 만기 도래 건은 종전 규정으로 연장 심사, 신규는 12월 31일까지 임대차계약 체결과 계약금 납부 또는 금융회사 전산 접수를 증빙하면 종전 규정 적용이 가능하다. 단 만기 한 번뿐이고 증액은 새 규정이다.</li>
+</ol>
+</div>
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>2027년 1월 1일 달라지는 전세대출 제도 3가지와 시행일</li>
+<li>1주택자 보증금별 한도 변화 — 1억 5,000만~4억 원 경계표와 2억 원 상한</li>
+<li>비거주 1주택자 제한 조건과 예외 사유, 금융위 추산 6만 건·9조 3,000억 원</li>
+<li>12월 31일 전에 해 두면 종전 규정을 받는 경과조치</li>
+<li>전세대출 갈아타기 손익분기 — 금리차 0.25·0.5·1.0%p와 수수료 0.6%·0%</li>
+<li>2026년 12월 은행 평균금리 4.04~4.93%와 버팀목·청년·신혼·신생아 특례 자격</li>
+</ol>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-20-evening/cover.jpg" alt="지붕 위에 절반만 채워진 막대와 함께 집 모양 저금통, 임대차 계약서, 열쇠, 은행 건물이 놓인 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">보증비율이 내려가면 보증기관이 책임지는 몫이 줄고, 한도와 심사 기준이 함께 바뀐다. 그림은 돈되는 노트 제작.</p>
+
+<h2>2027년 1월 1일 달라지는 전세대출 제도 — 보증비율·비거주 1주택·DSR 한 표</h2>
+<p>금융위원회는 2026년 8월 13일 「부동산 시장 안정을 위한 금융 종합대책」에서 전세대출 보증비율을 낮추고 투기적 목적의 비거주 1주택자 전세대출을 제한하기로 했다. 시행일은 2027년 1월 1일이다. 여기에 2025년 9월 8일부터 이어진 1주택자 2억 원 한도, 2025년 10월 29일부터 적용된 1주택자 전세대출 DSR, 2026년 12월 11일 금융감독원이 예고한 DSR 소득 산정 개편까지 겹친다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:24%">항목</th><th style="width:24%">2026년 12월 31일까지</th><th style="width:26%">2027년 1월 1일부터</th><th>근거·시행일</th></tr>
+<tr><td class="h">1주택자 보증비율<br><span class="sub">수도권·규제지역</span></td><td>80%</td><td class="warn">70%</td><td class="l">금융위 2026.8.13. 대책<br>2027.1.1. 시행</td></tr>
+<tr><td class="h">1주택자 보증비율<br><span class="sub">그 외 지역</span></td><td>90%</td><td class="warn">80%</td><td class="l">같음</td></tr>
+<tr><td class="h">무주택자 보증비율</td><td>수도권 80%·그 외 90%</td><td class="ok">그대로</td><td class="l">같음</td></tr>
+<tr><td class="h">비거주 1주택자<br>전세대출 보증</td><td>신규·만기연장 가능</td><td class="warn">신규·만기연장 원칙 제한</td><td class="l">금융위 카드뉴스 2026.8.20.<br>2027.1.1. 시행</td></tr>
+<tr><td class="h">1주택자 전세대출 한도<br><span class="sub">수도권·규제지역</span></td><td>2억 원</td><td>2억 원</td><td class="l">2025.9.8. 시행</td></tr>
+<tr><td class="h">1주택자 전세대출 DSR</td><td>이자상환분 반영<br>은행 40%</td><td>그대로</td><td class="l">2025.10.29. 시행</td></tr>
+<tr><td class="h">DSR 소득 산정</td><td>최근 1년 소득</td><td>20% 초과 상승 2개년 평균<br>30% 초과 상승 2·3개년 중 작은 값</td><td class="l">금감원 2026.12.11. 사전예고<br>시행 예정 2027.1.25. (확정 전)</td></tr>
+</table></div>
+<p class="pc-cap">정책 목적 전세대출(버팀목, 지자체 협약 전세대출 등)은 1주택자 DSR 적용에서 제외된다. DSR 소득 산정은 2026년 8월 대책에서 2027년 1월 1일로 안내됐으나 금감원 사전예고안은 2027년 1월 25일로 적었다.</p>
+<p>표에서 먼저 볼 것은 보증비율과 대상이다. 보증비율은 보증기관이 은행 대신 갚아 주는 비율이다. 2억 원을 빌릴 때 80%면 보증기관이 1억 6,000만 원, 은행이 4,000만 원을 책임진다. 70%가 되면 보증기관 몫은 1억 4,000만 원으로 줄고 은행이 떠안는 6,000만 원으로 늘어난다. 은행은 이 몫을 감당할 수 있는 차주를 고르려 할 수밖에 없고, 그래서 "보증비율이 10%포인트 내려가면 대출 한도도 정확히 10%포인트 줄어든다"는 말은 틀린 말이다. 한도는 보증비율, 보증기관 자체 한도, 소득 심사 세 가지가 함께 정한다.</p>
+
+<h2>보증비율 80%→70% — 1주택자 2억 5,000만 원은 2,500만 원이 잘린다</h2>
+<p>1주택자가 수도권·규제지역에서 전세대출을 받을 때는 2025년 9월 8일부터 보증기관(HF·HUG·SGI)을 가리지 않고 한도가 2억 원으로 묶여 있다. 보증비율과 이 상한을 함께 적용하면 보증금별 한도는 아래 표처럼 갈린다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>전세보증금<br><span class="sub">1주택자·수도권·규제지역</span></th><th>2026년 한도<br><span class="sub">80%, 2억 원 상한</span></th><th>2027년 1월 1일 한도<br><span class="sub">70%, 2억 원 상한</span></th><th>줄어드는 금액</th></tr>
+<tr><td class="h">1억 5,000만 원</td><td>1억 2,000만 원</td><td>1억 500만 원</td><td class="warn">−1,500만 원</td></tr>
+<tr><td class="h">2억 원</td><td>1억 6,000만 원</td><td>1억 4,000만 원</td><td class="warn">−2,000만 원</td></tr>
+<tr><td class="h">2억 5,000만 원</td><td>2억 원</td><td>1억 7,500만 원</td><td class="warn">−2,500만 원</td></tr>
+<tr><td class="h">3억 원</td><td>2억 원<br><span class="sub">80%는 2억 4,000만 원</span></td><td>2억 원<br><span class="sub">70%는 2억 1,000만 원</span></td><td class="ok">0원</td></tr>
+<tr><td class="h">4억 원</td><td>2억 원<br><span class="sub">80%는 3억 2,000만 원</span></td><td>2억 원<br><span class="sub">70%는 2억 8,000만 원</span></td><td class="ok">0원</td></tr>
+</table></div>
+<p class="pc-cap">2026년 12월 20일 기준. 1주택자의 주택 소재지와 관계없이 수도권·규제지역 전세대출에 2억 원 상한이 적용된다. 실제 한도는 HF·HUG·SGI 보증 규정과 소득·신용 심사에 따라 이보다 낮을 수 있다.</p>
+<p>표의 3억 원·4억 원 줄이 눈에 띈다. 보증금이 3억 원이면 80%로는 2억 4,000만 원이지만 2억 원 상한에 먼저 걸리고, 70%로는 2억 1,000만 원이라 역시 2억 원에서 멈춘다. 4억 원은 80%가 3억 2,000만 원, 70%가 2억 8,000만 원이라 둘 다 상한이다. 반대로 보증금이 3억 원 아래이면 70%가 상한보다 낮아져 차이가 그대로 드러난다. 2억 5,000만 원이면 2억 원에서 1억 7,500만 원으로 2,500만 원이 사라진다.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-20-evening/chart1.png" alt="2026년과 2027년 전세대출 한도를 보증금별로 비교한 가로 막대 차트 — 2억 5천만 원 보증금이 2억 원에서 1억 7천5백만 원으로 줄어든다" class="pc-img" style="width:100%;height:auto;border-radius:8px;margin:8px 0 4px;">
+<p class="pc-cap">보증금별 2026년·2027년 한도 비교. 수도권·규제지역 1주택자는 2억 원 상한이 먼저 걸리는 구간과 보증비율이 먼저 걸리는 구간이 갈린다. 돈되는 노트 제작.</p>
+<p>이 차이는 1주택자가 전세로 사는 경우에 생긴다. 이미 집 한 채를 가진 사람이 다른 동네로 전세를 구할 때, 보유 주택 소재지와 관계없이 수도권·규제지역 전셋집이면 이 규정이 적용된다. 전세대출 원금은 만기에 임대인이 돌려주는 보증금으로 갚는 구조라서, 보증금은 그대로인데 대출만 2,500만 원 줄면 그 차액을 현금으로 메워야 한다. 2027년 1~2월 만기가 오는 1주택자는 지금부터 차액을 계산해 두는 편이 낫다.</p>
+
+<h2>그 외 지역과 무주택자 — 달라지는 사람과 그대로인 사람</h2>
+<p>보증비율 인하는 1주택자에게만 적용된다. 무주택자는 수도권·규제지역 80%, 그 외 지역 90%가 유지된다. 수도권 밖에 집을 가진 1주택자는 90%에서 80%로 내려간다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>구분</th><th>보증금</th><th>2026년 한도</th><th>2027년 한도</th><th>차이</th></tr>
+<tr><td class="h">1주택자·그 외 지역</td><td>2억 5,000만 원</td><td>2억 2,500만 원 (90%)</td><td>2억 원 (80%)</td><td class="warn">−2,500만 원</td></tr>
+<tr><td class="h">1주택자·그 외 지역</td><td>3억 원</td><td>2억 7,000만 원 (90%)</td><td>2억 4,000만 원 (80%)</td><td class="warn">−3,000만 원</td></tr>
+<tr><td class="h">무주택자·수도권·규제지역</td><td>2억 5,000만 원</td><td>2억 원 (80%)</td><td>2억 원 (80%)</td><td class="ok">0원</td></tr>
+<tr><td class="h">무주택자·그 외 지역</td><td>3억 원</td><td>2억 7,000만 원 (90%)</td><td>2억 7,000만 원 (90%)</td><td class="ok">0원</td></tr>
+</table></div>
+<p class="pc-cap">보증비율만 적용한 이론값이다. 그 외 지역은 수도권·규제지역 2억 원 상한이 적용되지 않지만, 보증기관(예: HUG의 1주택자 한도 2억 원)과 HF·SGI 상품별 한도가 따로 걸린다. 실제 한도는 은행·보증기관 상담으로 확인해야 한다.</p>
+<p>무주택자라면 이번 변경으로 보증비율이 달라지지는 않는다. 다만 DSR 소득 산정 개편은 무주택자에게도 적용될 예정이다. 2026년 12월 11일 금융감독원 사전예고안은 최근 1년 소득이 직전 연도보다 20%를 넘게 늘면 최근 2개년 평균, 30%를 넘게 늘면 최근 2개년 평균과 3개년 평균 가운데 작은 값을 쓰도록 했다. 예고안은 시행일을 2027년 1월 25일로 적었고, 2027년 1월 24일까지 은행이 전산 등록 등으로 대출 접수를 마쳤거나 주택매매계약을 맺고 계약금을 낸 사실을 증명하거나 입주자모집공고가 난 사업장의 잔금대출이면 종전 기준을 적용하도록 했다. 확정 공고 전이므로 1월 초 대출을 앞뒀다면 은행에서 적용 시점을 확인해야 한다.</p>
+
+<h2>'집 세 놓고 전세 산다' — 비거주 1주택자, 1월 1일부터 신규·연장 막힌다</h2>
+<p>보증비율보다 무거운 변화가 있다. 금융위원회는 투기적 목적의 비거주 1주택자에 대해 전세대출 보증의 신규취급과 만기연장을 원칙적으로 금지하기로 했다. 세 가지 조건을 모두 충족해야 규제 대상이 된다.</p>
+<ol>
+<li>수도권·규제지역 안의 아파트를 1채 보유한다(부부 합산 기준).</li>
+<li>그 주택을 임대차 중이다. 본인이나 배우자의 직계존비속에게 임대차한 경우는 제외된다.</li>
+<li>본인과 배우자 모두 그 주택에 실거주한 적이 없다.</li>
+</ol>
+<p>가장 많이 틀리는 부분은 지역 기준이다. 내가 전세로 살 집이 아니라 <strong>내가 보유한 아파트의 소재지</strong>가 수도권·규제지역인지가 기준이고, 하루라도 살았던 이력이 있으면 대상이 아니다. 금융위원회는 규제 대상 규모를 수도권·규제지역 아파트를 가진 1주택자의 전세대출 약 6만 건, 9조 3,000억 원으로 추산했다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:40%">예외로 인정되는 사유</th><th>허용 범위</th></tr>
+<tr><td class="h">법적 의무에 따라 실거주가 예정된 경우<br><span class="sub">토지거래허가구역에서 세입자 있는 집을 매수한 경우 등</span></td><td class="ok">신규 취급·만기연장 모두 허용</td></tr>
+<tr><td class="h">세입자가 있는 집을 임대차계약 승계 조건으로 매입해 아직 입주하지 못한 경우</td><td>승계한 임대차계약 종료일까지 만기연장</td></tr>
+<tr><td class="h">임대인이 보증금을 돌려주지 않아 상환이 어렵거나 이사 일정을 조정해야 하는 경우</td><td>만기연장, 퇴거 일정 조정은 6개월 이내 등 단기 연장</td></tr>
+<tr><td class="h">그 밖에 비거주가 불가피하다고 금융회사 여신심사위원회가 인정한 경우</td><td class="ok">신규 취급·만기연장 모두 허용</td></tr>
+</table></div>
+<p class="pc-cap">금융위원회 행정지도 「주택담보대출에 대한 리스크 관리 기준」(2026.8.13. 대책 관련). 예외 인정 여부는 보증기관이 아니라 개별 금융회사가 판단하며 증빙서류가 필요하다.</p>
+<p>보유 주택 수 산정에서 빠지는 예외도 있다. 매도계약을 이미 체결한 주택(지자체에 토지거래허가를 신청 접수한 경우 포함), 어린이집, 준공 후 미분양 주택을 처음 매입한 경우(지자체 특례 확인), 임대사업자가 임대 목적으로 공급한 민간건설임대주택, 상속·채권보전을 위한 경매 참가 등 불가피한 취득, 인구감소지역 주택(취득 당시 기준시가 비수도권 9억 원·그 외 4억 원 이하), 문화재, 그 밖에 이에 준하는 경우다. 이 예외에 해당하면 보유 주택 수를 셀 때 빠지므로 규제 대상에서도 벗어날 수 있다.</p>
+<div class="pc-case">
+<p class="who">경계 사례: 실거주 0일 vs 1일</p>
+<p>수도권 규제지역 아파트를 상속받아 전세를 놓은 A씨가 다른 동네에서 전세대출을 받는다면 세 조건을 모두 채워 규제 대상이 된다. 반면 그 아파트에서 결혼 초 한 달이라도 살았던 B씨는 실거주 이력이 있으므로 대상이 아니다. 금융위원회 설명자료는 "하루라도 실거주한 적이 있으면 대상이 아니"라고 밝혔다. 반대로 가족에게 세를 준 경우는 임대차 자체가 예외다. 다만 이 판단은 증빙으로 증명해야 하므로 보험증권·주민등록 이력 등을 미리 확인하는 편이 좋다.</p>
+</div>
+
+<h2>12월 31일 경과조치 — 무엇을 해 두면 종전 규정을 받나</h2>
+<p>가장 실무적인 부분이 경과조치다. 금융위원회 행정지도에는 세 가지 경과조치가 들어 있다. 2026년 12월 31일이 기준일이고, 하루만 넘겨도 새 규정이 적용된다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:28%">상황</th><th>12월 31일까지</th><th>2027년 1월 1일 이후</th></tr>
+<tr><td class="h">만기 도래<br><span class="sub">발표일 2026.8.13. 이후~12.31. 만기</span></td><td class="ok">종전 규정으로 만기연장 심사</td><td>변경 규정</td></tr>
+<tr><td class="h">만기연장 + 한도 증액</td><td>변경 규정</td><td>변경 규정</td></tr>
+<tr><td class="h">신규 대출</td><td class="l">12월 31일까지 ① 임대차계약을 체결하고 계약금을 이미 납부한 사실을 증명하거나 ② 금융회사가 전산상 등록으로 대출 신청 접수를 완료하면 종전 규정 적용 가능</td><td>변경 규정</td></tr>
+<tr><td class="h">1주택자 보증비율</td><td class="ok">12월 31일까지 보증신청 또는 임대차계약 체결 시 종전 80%·90%</td><td>70%·80%</td></tr>
+</table></div>
+<p class="pc-cap">금융위원회 2026.8.13. 대책 관련 행정지도. 신규 대출의 "그 밖에 이에 준하는 것"에 해당하는지는 거래 은행·보증기관이 판단한다.</p>
+<p>주의할 점이 셋이다. 첫째, 경과조치는 <strong>만기 한 번</strong>을 살려 줄 뿐이다. 12월에 갱신해도 2년 뒤 다음 만기에는 그 시점 기준으로 다시 심사한다. 둘째, 만기연장이라도 대출금액을 늘리면 새 규정이 적용된다. 셋째, 계약서에 찍힌 날짜만 믿으면 안 된다. 금융위 행정지도는 "임대차계약 체결 + 계약금 납부 증명" 또는 "금융회사 전산 접수 완료"를 조건으로 걸었고, 보증기관 내규는 보증신청 접수 시점을 본다. 계약과 동시에 은행과 보증기관에 "12월 31일 이전 접수"를 확인하고 접수증을 남겨야 한다. 계약서 없이 임대차가 이어지는 묵시적 갱신은 은행 실무에서 새 계약 시작일 두 달 전을 갱신일로 보는 경우가 있어, 이 경우에도 미리 문의하는 편이 안전하다.</p>
+<div class="pc-check">
+<p>2026년 12월 20일, 지금 확인할 4가지</p>
+<ul>
+<li>내 전세대출 만기가 2027년 1월~2월이면 12월 31일 이전 만기연장 또는 보증신청 일정을 잡기</li>
+<li>수도권·규제지역 아파트를 세 놓고 전세 살고 있다면 세 조건(보유·임대·무실거주)에 맞는지 확인하기</li>
+<li>1월에 전세 계약·대출을 계획 중이면 12월 31일까지 계약금 납부와 은행 전산 접수를 마칠 수 있는지 확인하기</li>
+<li>2027년 1월 25일 DSR 소득 산정 개편(예고) 대상이면 1월 24일 이전 접수 일정 확인하기</li>
+</ul>
+</div>
+
+<h2>갈아타기 손익분기 — 금리 0.5%p면 16개월, 수수료 0%면 1개월</h2>
+<p>이미 전세대출을 쓰고 있다면 갈아타기가 답일 수 있다. 다만 금리 차이만 보고 옮기면 수수료와 인지세에서 손해를 본다. 대출 2억 원을 기준으로 중도상환수수료 0.6%(120만 원)와 인지세 차주 부담 7만 5,000원, 합계 127만 5,000원이 들 때와 수수료가 0%일 때를 나눠 계산했다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>금리차<br><span class="sub">기존 − 새 금리</span></th><th>연 이자 절감</th><th>월 절감</th><th>수수료 0.6%<br><span class="sub">127만 5,000원</span></th><th>수수료 0%<br><span class="sub">7만 5,000원</span></th></tr>
+<tr><td class="h">0.25%p</td><td>50만 원</td><td>4만 1,667원</td><td class="warn">31개월</td><td>2개월</td></tr>
+<tr><td class="h">0.50%p</td><td>100만 원</td><td>8만 3,333원</td><td>16개월</td><td class="ok">1개월</td></tr>
+<tr><td class="h">1.00%p</td><td>200만 원</td><td>16만 6,667원</td><td class="ok">8개월</td><td class="ok">1개월</td></tr>
+</table></div>
+<p class="pc-cap">대출 2억 원·만기일시상환 가정. 개월 수는 비용 ÷ 월 절감액을 올림한 값이다. 새 보증료와 기존 보증료 환급은 제외했다. 새 보증료를 연 0.1%(20만 원)로 가정해 더하면 0.5%p는 18개월, 1.0%p는 9개월이 된다.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-20-evening/chart2.png" alt="금리차에 따른 전세대출 갈아타기 본전 회수 개월을 그린 선 그래프 — 수수료 0.6%는 1년 선을 0.64%p에서 넘는다" class="pc-img" style="width:100%;height:auto;border-radius:8px;margin:8px 0 4px;">
+<p class="pc-cap">금리차 0.20~1.50%p 구간의 본전 회수 개월. 수수료가 0.6%면 금리차가 0.64%p를 넘어야 1년 안에, 0.32%p를 넘어야 2년 안에 회수한다. 돈되는 노트 제작.</p>
+<p>표를 뒤집어 보면 기준이 하나 나온다. 수수료 0.6%를 내고 1년 안에 본전을 뽑으려면 금리차가 <strong>0.64%p</strong> 이상이어야 한다. 임대차 계약이 2년 남았다면 <strong>0.32%p</strong> 이상이면 된다. 금리차 0.25%p로는 31개월이 걸려 2년 만기 안에 회수하지 못한다. 수수료가 0%인 상품(카카오뱅크·토스뱅크·케이뱅크 전세대출, 버팀목, 대출계약 성립 후 3년이 지난 대출)이라면 인지세 7만 5,000원만 들기 때문에 금리차가 조금만 나도 1~2개월 안에 회수한다.</p>
+<div class="pc-case">
+<p class="who">계산식</p>
+<p>• 연 이자 절감 = 대출잔액 × 금리차</p>
+<p>• 회수 개월 = (중도상환수수료 + 인지세 차주 부담 + 새 보증료) ÷ (연 이자 절감 ÷ 12)</p>
+<p>• 2억 원·금리차 1%p·수수료 0.6%: (120만 + 7만 5,000) ÷ (200만 ÷ 12) = 7.65개월 → 8개월</p>
+</div>
+
+<h2>지금 전세대출 금리 — 은행 평균 4.04~4.93%, 버팀목은 1.9~3.5%</h2>
+<p>갈아타기 전에 내 금리와 새 금리의 차이를 알아야 한다. 은행연합회 소비자포털이 2026년 11월 25일 공시한 2026년 10월 신규취급분 전세대출 평균금리는 아래와 같다. 대출금액 가중평균이라 같은 은행 안에서도 신용점수와 보증기관, 우대금리에 따라 1%p 넘게 갈린다. 다음 공시는 2026년 12월 29일이다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>은행</th><th>평균금리<br><span class="sub">2026년 10월 취급분</span></th><th>은행</th><th>평균금리<br><span class="sub">2026년 10월 취급분</span></th></tr>
+<tr><td class="h">하나은행</td><td class="ok">4.04%</td><td class="h">카카오뱅크</td><td>4.56%</td></tr>
+<tr><td class="h">우리은행</td><td class="ok">4.31%</td><td class="h">토스뱅크</td><td>4.56%</td></tr>
+<tr><td class="h">KB국민은행</td><td>4.63%</td><td class="h">케이뱅크</td><td>4.61%</td></tr>
+<tr><td class="h">IBK기업은행</td><td>4.68%</td><td class="h">NH농협은행</td><td>4.79%</td></tr>
+<tr><td class="h">신한은행</td><td class="warn">4.93%</td><td class="h">9개 은행 범위</td><td>4.04~4.93%</td></tr>
+</table></div>
+<p class="pc-cap">은행연합회 소비자포털 2026.11.25. 공시, 2026년 10월 신규취급분 가중평균. 금융감독원 금융상품통합비교공시의 최저금리(2026.12.14. 기준)는 NH농협 3.65%, 우리 4.08%, KB 4.44%, 신한 4.57%, 토스 4.61%, 카카오 4.69%, 케이 4.70%, 하나 4.93%로 우대 조건을 모두 채운 값이다.</p>
+<p>평균금리만 보면 하나은행이 4.04%로 가장 낮고 신한은행이 4.93%로 가장 높다. 다만 신한·우리·KB는 신용점수 구간별 격차가 커서 700점 아래로 내려가면 평균표보다 차이가 더 벌어진다. 같은 은행 안에서도 보증기관(HF·HUG·SGI)에 따라 금리가 달라 하나은행은 HUG 보증 평균이 5.00%로 은행 전체 평균보다 0.96%p 높았고, KB국민은행은 우대금리 최대 폭이 1.40%p라 아무 우대도 못 받으면 연 6%대까지 올라간다. 갈아타기 상담 때는 "HF 보증 금리"와 "HUG 보증 금리"를 따로 물어야 한다.</p>
+<p>정책 전세대출은 이보다 1~2%p 낮다. 주택도시기금 버팀목은 2026년 10월 19일 기준 일반 연 2.5~3.5%, 청년전용 2.2~3.3%, 신혼부부전용 1.9~3.3%이고, 신생아 특례 버팀목은 1.3~4.3%다. 소득·자산 요건이 맞는다면 시중은행 전세대출을 유지할 이유가 거의 없다.</p>
+
+<h2>버팀목·청년·신혼·신생아 특례 — 내가 받을 수 있는지 경계부터</h2>
+<p>정책 전세대출은 소득·자산·보증금 상한을 하나라도 넘으면 한도가 줄어드는 것이 아니라 신청 자체가 막힌다. 네 상품을 한 표에 놓고 비교했다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>상품</th><th>부부합산 소득</th><th>보증금 상한</th><th>한도</th><th>비율·금리</th></tr>
+<tr><td class="h">일반 버팀목</td><td>5,000만 원<br><span class="sub">2자녀 6,000·신혼 7,500</span></td><td>수도권 3억·그 외 2억</td><td>수도권 1억 2,000만·그 외 8,000만</td><td>70%<br>2.5~3.5%</td></tr>
+<tr><td class="h">청년전용</td><td>5,000만 원<br><span class="sub">2자녀 6,000</span></td><td>3억 원</td><td>1억 5,000만 원<br><span class="sub">25세 미만 단독 1.2억</span></td><td>80%<br>2.2~3.3%</td></tr>
+<tr><td class="h">신혼부부전용</td><td>7,500만 원</td><td>수도권 4억·그 외 3억</td><td>수도권 2억 5,000만·그 외 1억 6,000만<br><span class="sub">HF 보증 2억 2,200만</span></td><td>80%<br>1.9~3.3%</td></tr>
+<tr><td class="h">신생아 특례</td><td>1억 3,000만 원<br><span class="sub">맞벌이 2억</span></td><td>수도권 5억·그 외 4억</td><td>2억 4,000만 원</td><td>80%<br>1.3~4.3%</td></tr>
+</table></div>
+<p class="pc-cap">주택도시기금 2026년 10월 19일 기본금리 고시·2026년 12월 안내 기준, 대출 대상 주택이 지방이면 0.2%p 인하. 공통 요건은 만 19세 이상 무주택 세대주(단독세대주는 만 25세 이상), 부부합산 순자산 3억 4,500만 원 이하(2026년 기준), 임차 전용면적 85㎡ 이하(읍·면 100㎡), 계약 후 보증금 5% 이상 지급, 2년 만기·최장 10년(신생아 특례 12년).</p>
+<p>신청 기한은 임대차계약서상 잔금지급일과 주민등록상 전입일 중 빠른 날부터 3개월 이내다. 갱신 계약은 갱신일부터 3개월 이내다. 3개월은 돈이 나온다는 뜻이 아니라 신청 기한이라, 기금e든든에서 대출 희망일을 신청일부터 최소 30일 이후로 잡는 점을 감안해야 한다. 2026년 10월 19일부터는 신혼부부전용에서 부부합산 소득이 7,500만 원을 넘어도 신청인 본인 소득이 5,000만 원 이하이고 임대차계약서상 임차인이면 신청할 수 있고, 이때 보증금 구간별 최고금리에 0.3%p를 더한다.</p>
+
+<h2>갈아타기 전에 걸리는 것 — 보증기관·증액·중도상환수수료</h2>
+<p>금리만 낮으면 갈아탈 수 있는 것은 아니다. 보증기관이 다르면 상품 자체가 막히고, 보증금을 올리려면 새 규정을 적용받는다. 갈아타기 전에 아래 다섯 가지를 확인해야 한다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:20%">항목</th><th>걸리는 점</th><th>대응</th></tr>
+<tr><td class="h">보증기관</td><td class="l">HF 대출은 HF 상품으로만 옮길 수 있고 HUG는 HUG끼리다. 카카오뱅크·케이뱅크·토스뱅크는 HF만 취급하고 HUG는 카카오뱅크로 갈아타기가 되지 않는다.</td><td class="l">기존 보증기관과 보증서 종류를 먼저 확인</td></tr>
+<tr><td class="h">증액</td><td class="l">보증금이 오르지 않았다면 기존 잔액까지만 이동한다. 금리를 낮춰도 대출금액을 늘릴 수 없다.</td><td class="l">보증금 인상 계획이 있으면 별도로 새 신청</td></tr>
+<tr><td class="h">중도상환수수료</td><td class="l">2026년 공시 전세대출 고정금리 대표 요율 KB 0.96%·신한 0.85%·우리 0.76%·하나 0.59%·NH 0.93%. 카카오·토스·케이와 버팀목·신생아 특례는 0%.</td><td class="l">0.64%p 기준 넘는지 계산, 3년 경과 대출은 면제</td></tr>
+<tr><td class="h">인지세·보증료</td><td class="l">대출 2억 원이면 인지세 15만 원 중 차주 부담 7만 5,000원. 새 보증료는 HF 연 0.02~0.40%, HUG 전세대출보증 0.031%+전세반환보증 0.097~0.211%.</td><td class="l">기존 보증료 일할 환급액과 함께 비교</td></tr>
+<tr><td class="h">기간</td><td class="l">임대차 잔여기간이 짧으면 갈아타도 회수 전에 이사해야 한다.</td><td class="l">회수 개월보다 잔여기간이 길어야 이득</td></tr>
+</table></div>
+<p class="pc-cap">중도상환수수료·보증료는 은행연합회 2026년 공시와 HF·HUG 안내 기준. 실제 적용은 약정서와 보증기관 심사에 따른다. 중도상환수수료 계산식은 상환금액 × 요율 × 잔존일수 ÷ 대출기간(또는 3년 중 짧은 기간)이다.</p>
+<p>중도상환수수료는 금융소비자보호법 제20조 제1항 제4호 나목에 따라 대출계약이 성립한 날부터 3년이 지나면 부과할 수 없다. 전세대출은 통상 2년 만기라 첫 만기 시점에는 아직 3년이 지나지 않아 수수료가 남아 있을 수 있다. 대환·재대출은 기존 계약과 새 계약의 유지기간을 합쳐 3년을 세므로, 이미 오래 유지한 대출이거나 수수료 0% 상품인지 약정서와 앱에서 먼저 확인해야 한다. 잔존일수에 비례해 수수료가 줄어드는 구조라 갈아타는 시점이 늦을수록 수수료는 작아지지만 그만큼 절감 기간도 짧아진다. 두 효과가 함께 움직이므로 실제 적용 요율을 앱에서 확인한 뒤 계산해야 한다.</p>
+
+<h2>이런 사람은 갈아타고, 이런 사람은 기다린다</h2>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th style="width:44%">내 상황</th><th>판단</th><th>이유</th></tr>
+<tr><td class="h">금리차 0.5%p 이상, 잔여 1년 이상, 수수료 0%(인터넷은행·3년 경과)</td><td class="ok">갈아타기 유리</td><td class="l">인지세 7만 5,000원만 들고 1~2개월 내 회수</td></tr>
+<tr><td class="h">금리차 0.5%p, 수수료 0.6%, 잔여 2년</td><td class="ok">갈아타기 유리</td><td class="l">16개월 회수, 남은 8개월 이득. 새 보증료 0.1% 가정해도 18개월</td></tr>
+<tr><td class="h">금리차 0.25%p, 수수료 0.6%</td><td class="warn">기다리기</td><td class="l">31개월 회수로 임대차 2년 안에 못 뽑는다</td></tr>
+<tr><td class="h">2027년 1~2월 만기, 비거주 1주택자(세 조건 해당)</td><td class="ok">12월 31일 전 갱신·보증신청</td><td class="l">기한을 넘기면 신규·만기연장이 원칙 제한</td></tr>
+<tr><td class="h">2027년에 보증금을 올려 갱신할 1주택자</td><td class="warn">1월 1일 전 증액 검토</td><td class="l">증액은 새 보증비율·새 규정 적용</td></tr>
+<tr><td class="h">무주택자</td><td>금리·보증료만 비교</td><td class="l">보증비율 80%·90% 그대로, DSR 소득 산정만 1월 25일 예고</td></tr>
+</table></div>
+<p class="pc-cap">주택 소재지, 만기, 소득 심사에 따라 결과가 달라질 수 있다. 표의 금리차는 기존 대출 금리와 새 상품 적용금리의 차이다.</p>
+
+<h2>자주 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<p class="q">Q1. 2027년 1월 1일부터 무주택자도 전세대출 보증비율이 줄어드나요?</p>
+<p>A. 아닙니다. 보증비율 인하는 1주택자에만 적용됩니다. 무주택자는 수도권·규제지역 80%, 그 외 지역 90%가 그대로입니다. 다만 DSR 소득 산정 개편은 대출 종류를 가리지 않고 적용될 예정이라 소득이 급증한 해에는 2027년 1월 24일까지 대출 접수를 마치면 종전 기준으로 심사받을 수 있습니다(금감원 2026년 12월 11일 사전예고, 확정 전).</p>
+<p class="q">Q2. 12월 31일 전에 계약서만 쓰면 2027년에도 종전 비율을 받나요?</p>
+<p>A. 금융위 행정지도상 신규 대출은 12월 31일까지 임대차계약을 체결하고 계약금을 이미 납부한 사실을 증명하거나 금융회사가 전산상 등록으로 대출 신청 접수를 완료해야 종전 규정을 적용받을 수 있습니다. 계약만 하고 보증신청을 하지 않으면 2027년 1월 1일 이후 새 비율이 적용될 수 있으므로 계약과 동시에 은행·보증기관에 접수하고 증빙을 남겨야 합니다.</p>
+<p class="q">Q3. 갈아타기 중도상환수수료는 얼마이고 언제 면제되나요?</p>
+<p>A. 은행연합회 2026년 공시 기준 시중은행 전세대출 고정금리 대표 요율은 KB국민 0.96%, 신한 0.85%, 우리 0.76%, 하나 0.59%, NH농협 0.93%이고, 카카오뱅크·토스뱅크·케이뱅크 전세대출과 버팀목·신생아 특례 버팀목은 0%입니다. 금융소비자보호법 제20조 제1항 제4호 나목에 따라 대출계약 성립일부터 3년이 지나면 중도상환수수료를 부과할 수 없습니다.</p>
+</div>
+
+<h2>12월 20일 지금 확인할 순서 4가지</h2>
+<ol>
+<li><strong>만기부터 본다.</strong> 전세대출 만기가 2026년 12월~2027년 2월이면 12월 31일 이전 갱신·보증신청을 잡는다. 발표일(2026년 8월 13일) 이후~12월 31일 만기 도래 건은 종전 규정으로 연장 심사를 받는다.</li>
+<li><strong>내 집과 임대 상태를 본다.</strong> 수도권·규제지역 아파트 1채를 세 놓고 본인·배우자 모두 실거주한 적이 없으면 1월 1일부터 신규·만기연장이 제한된다. 예외 사유에 해당하면 은행에 증빙을 미리 제출한다.</li>
+<li><strong>금리차를 본다.</strong> 기존 금리와 새 상품 적용금리의 차가 0.64%p를 넘으면 수수료 0.6%라도 1년 안에 회수한다. 0.5%p면 16개월, 0.25%p면 31개월이다. 수수료가 0%인 인터넷은행·버팀목이면 1~2개월이다.</li>
+<li><strong>정책대출을 본다.</strong> 부부합산 소득 5,000만 원(신혼 7,500만·신생아 1.3억), 순자산 3억 4,500만 원 이하라면 버팀목·신생아 특례가 시중은행보다 1~2%p 낮다. 신청 기한은 잔금일·전입일 중 빠른 날부터 3개월이다.</li>
+</ol>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-20-evening/action.jpg" alt="부부가 식탁에서 두 장의 대출 조건표를 계산기와 열쇠 옆에 두고 비교하며 달력에 표시하는 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">계약일과 접수일을 달력에 함께 적어 두는 것이 12월 31일 경과조치를 챙기는 가장 확실한 방법이다. 그림은 돈되는 노트 제작.</p>
+<p>내 전세대출 한도와 갈아타기 손익분기를 숫자로 직접 계산해 보려면 <a href="https://turtlepark88-lab.github.io/loan-calc/"><strong>4호 전월세·대출 갈아타기 계산기</strong></a>를 쓰면 된다. 전월세 전환·대출 갈아타기 실익을 계산하고, 기금 버팀목과 시중은행 전세대출을 나란히 비교한다. 계산기 5종을 한곳에 모은 <a href="https://turtlepark88-lab.github.io/">계산기 허브</a>도 함께 열어 두면 편하다.</p>
+<div class="pc-links">
+<strong>함께 보면 좋은 글</strong>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/loan-refinance-breakeven-4months.html">2027 주담대 갈아타기, 4개월 손익분기 못 넘으면 손해입니다</a> — 주담대·신용대출의 중도상환수수료와 인지세 계산</li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2026-tax-account-3step-isa.html">2026년 절세 계좌 3단계, ISA 먼저면 99만원 손해</a> — 연금저축·IRP·ISA의 세액공제 한도와 순서</li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-tax-saving-3.html">2027년 연말정산, 31일 전 148만원 환급 3가지</a> — 연금계좌·월세·고향사랑기부 순서</li>
+<li><a href="https://mystory20808.tistory.com/25">티스토리 — 2027년 IRP 계좌 비교, 수수료 0%와 0.28%의 실제 차이</a></li>
+<li><a href="https://mystory20808.tistory.com/18">티스토리 — 2026년 연말정산, 월세 60만원 직장인이 챙긴 283만원</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>확인한 자료</strong>
+<ul class="pc-src">
+<li><a href="https://www.fsc.go.kr/">금융위원회</a> — 「부동산 시장 안정을 위한 금융 종합대책」(2026. 8. 13.) 및 관련 행정지도 「주택담보대출에 대한 리스크 관리 기준」 · <a href="https://fsc.go.kr/no040101?cnId=3387">카드뉴스(2026. 8. 20.)</a> · <a href="https://better.fsc.go.kr/">better.fsc.go.kr</a></li>
+<li><a href="https://www.fss.or.kr/">금융감독원</a> — 은행업감독업무시행세칙 개정 사전예고(2026. 12. 11.) · <a href="https://www.korea.kr/">대한민국 정책브리핑</a> — 가계부채 점검회의(2026. 12. 10.)</li>
+<li><a href="https://enhuf.molit.go.kr/">주택도시기금 e든든</a> — 버팀목 전세자금대출·신생아 특례 버팀목 안내 · <a href="https://www.hf.go.kr/">한국주택금융공사</a> · <a href="https://www.khug.or.kr/">주택도시보증공사</a></li>
+<li><a href="https://consumer.kfb.or.kr/">전국은행연합회 소비자포털</a> — 2026. 11. 25. 전세대출 평균금리 공시 · 중도상환수수료율 비교공시</li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B8%88%EC%9C%B5%EC%86%8C%EB%B9%84%EC%9E%90%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C20%EC%A1%B0">법제처 국가법령정보센터 — 금융소비자보호법 제20조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%B8%EC%A7%80%EC%84%B8%EB%B2%95/%EC%A0%9C3%EC%A1%B0">인지세법 제3조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%B8%EC%A7%80%EC%84%B8%EB%B2%95/%EC%A0%9C6%EC%A1%B0">제6조</a></li>
+</ul>
+</div>
+<div class="pc-notice">이 글은 2026년 12월 20일 기준 금융위원회 행정지도, 금융감독원 사전예고안, 은행연합회·주택도시기금 공시로 작성한 일반 정보입니다. 보증비율·한도·금리는 보증기관과 은행 심사, 소득·신용, 주택 소재지에 따라 달라지며, 특정 상품이나 대출을 권유하지 않습니다. DSR 소득 산정 개편은 2027년 1월 25일 시행 예정(확정 전)이므로 확정 공고를 확인하세요.</div>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"2027년 전세대출 보증 70%, 1주택자 2500만원 잘린다","description":"1월 1일부터 1주택자 전세대출 보증비율 80→70%로 2,500만 원이 잘립니다","author":{"@type":"Person","name":"돈되는노트"},"publisher":{"@type":"Organization","name":"돈되는노트"},"datePublished":"2026-12-20T18:00:00+09:00","dateModified":"2026-12-20T18:00:00+09:00","inLanguage":"ko-KR","mainEntityOfPage":{"@type":"WebPage","@id":"https://goldmoneytree-us.blogspot.com/2026/12/2027-jeonse-loan-guarantee-70.html"}}
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"2027년 1월 1일부터 무주택자도 전세대출 보증비율이 줄어드나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 보증비율 인하는 1주택자에만 적용됩니다. 무주택자는 수도권·규제지역 80%, 그 외 지역 90%가 그대로입니다. 다만 DSR 소득 산정 개편은 대출 종류를 가리지 않고 적용될 예정이라 소득이 급증한 해에는 2027년 1월 24일까지 대출 접수를 마치면 종전 기준으로 심사받을 수 있습니다(금감원 2026년 12월 11일 사전예고, 확정 전)."}},{"@type":"Question","name":"12월 31일 전에 계약서만 쓰면 2027년에도 종전 비율을 받나요?","acceptedAnswer":{"@type":"Answer","text":"금융위 행정지도상 신규 대출은 12월 31일까지 임대차계약을 체결하고 계약금을 이미 납부한 사실을 증명하거나 금융회사가 전산상 등록으로 대출 신청 접수를 완료해야 종전 규정을 적용받을 수 있습니다. 계약만 하고 보증신청을 하지 않으면 2027년 1월 1일 이후 새 비율이 적용될 수 있으므로 계약과 동시에 은행·보증기관에 접수하고 증빙을 남겨야 합니다."}},{"@type":"Question","name":"갈아타기 중도상환수수료는 얼마이고 언제 면제되나요?","acceptedAnswer":{"@type":"Answer","text":"은행연합회 2026년 공시 기준 시중은행 전세대출 고정금리 대표 요율은 KB국민 0.96%, 신한 0.85%, 우리 0.76%, 하나 0.59%, NH농협 0.93%이고, 카카오뱅크·토스뱅크·케이뱅크 전세대출과 버팀목·신생아 특례 버팀목은 0%입니다. 금융소비자보호법 제20조 제1항 제4호 나목에 따라 대출계약 성립일부터 3년이 지나면 중도상환수수료를 부과할 수 없습니다."}}]}
+</script>
