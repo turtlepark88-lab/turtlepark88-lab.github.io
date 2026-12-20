@@ -1385,7 +1385,7 @@
   function renderG70(){
     var r = calcG70();
     var t = r.t;
-    var capTxt = t.cap === Infinity ? '' : ', ' + man(t.cap) + '원 상한';
+    var capTxt = t.cap === Infinity ? '' : ', ' + (t.cap / 100000000) + '억 원 상한';
     $('g70Before').textContent = won(r.before) + '원';
     $('g70After').textContent = won(r.after) + '원';
     $('g70BeforeSub').textContent = '보증금 × ' + pctLabel(t.b) + capTxt;
