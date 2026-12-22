@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<title>copy</title>
+<style>html,body{margin:0;height:100%}#b{display:block;width:100%;height:100%;border:0;font-size:28px;background:#e8f5e9;cursor:pointer}</style>
+<body><button id="b" onclick="cp()">복사</button>
+<script>
+var t=decodeURIComponent(location.hash.slice(1));
+function cp(){
+  var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.left='-9999px';
+  document.body.appendChild(ta);ta.focus();ta.select();
+  var ok=false;try{ok=document.execCommand('copy');}catch(e){}
+  ta.remove();
+  if(!ok&&navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('b').textContent='복사됨 '+t.length;},function(){document.getElementById('b').textContent='실패';});return;}
+  document.getElementById('b').textContent=(ok?'복사됨 ':'실패 ')+t.length;
+}
+</script></body></html>
