@@ -1,0 +1,189 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 19일 토요일 07:30 · 2026년 사용분 기준 · 국세청 2026.12.16. 안내와 법제처 조세특례제한법 제126조의2 확인 · 돈되는 노트</p>
+<p>카드 내역서를 열어 보면 '이만큼 썼으니 연말정산 때 돌려받겠지' 싶은데, 막상 계산해 보면 기대보다 적은 경우가 많아요. 이유는 공제가 총급여 25%를 넘어서 쓴 돈에서만 시작되고, 신용카드는 15%, 체크카드·현금영수증은 30%로 차이가 나기 때문이에요. 12월은 카드 소비를 줄이지 않아도 결제 수단만 바꿔 세금을 줄일 수 있는 마지막 달입니다.</p>
+<div class="pc-summary">
+<p class="t">12월에 딱 이 3가지만 기억하세요</p>
+<ol>
+<li>내 총급여의 25%를 카드·현금영수증으로 넘겼는지부터 봅니다. 못 넘겼으면 공제는 0원이에요.</li>
+<li>문턱을 넘겼다면 12월에 쓸 돈은 신용카드 대신 체크카드·현금영수증으로 냅니다. 공제율이 15%와 30%로 두 배 차이예요.</li>
+<li>기본한도는 총급여 7천만 원 이하 무자녀 300만 원, 자녀 1명 350만 원, 2명 이상 400만 원. 추가한도는 7천만 원 이하 300만 원이에요.</li>
+</ol>
+</div>
+<div class="pc-check">
+<p>12월 31일 전에 체크할 것</p>
+<ul>
+<li>급여명세서로 2026년 예상 총급여와 25% 문턱 계산하기</li>
+<li>카드사 앱에서 신용·체크·전통시장·대중교통·문화 사용액 나눠 보기</li>
+<li>현금영수증을 받을 휴대전화번호·카드 미리 등록하기</li>
+<li>기본한도가 찼는지, 추가한도가 남았는지 확인하기</li>
+</ul>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-19-morning/cover.jpg" alt="겨울밤 책상 위에 놓인 빨간 신용카드와 초록 체크카드, 영수증과 계산기 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">카드 두 장의 차이가 12월 세금을 가릅니다. 그림은 돈되는 노트 제작.</p>
+
+<h2>연말정산 카드 공제, 왜 "많이 쓰면 다 유리"가 아닐까요</h2>
+<p>카드 소득공제를 계산할 때는 순서를 바꾸면 안 돼요. ① 총급여의 25%를 넘겼는지 확인하고 ② 넘긴 금액에 결제수단별 공제율을 곱한 다음 ③ 기본한도와 추가한도에서 잘라요. 카드를 많이 쓰면 공제가 커지는 것 같지만, 문턱을 못 넘기거나 한도를 채운 뒤라면 더 써도 소득공제는 늘지 않습니다.</p>
+<p>예를 들어 총급여 5,000만 원인 직장인이 연간 카드값을 1,000만 원 썼다면 25% 문턱인 1,250만 원에 못 미쳐 소득공제는 0원이에요. 반대로 1,250만 원을 넘겨 300만 원을 더 썼다면 그 300만 원에만 공제율이 붙어요. 여기에 2026년부터는 자녀 수에 따라 기본한도가 달라지고, 전통시장·대중교통·문화체육에는 추가한도가 따로 붙어서 내 상황을 표로 직접 대조해 봐야 해요.</p>
+
+<h2>내 총급여 25% 문턱부터 확인해 보세요 — 4천만 원이면 1천만 원입니다</h2>
+<p>첫 단추는 총급여 확인이에요. 여기서 총급여는 비과세 소득을 뺀 2026년 근로소득이에요. 12월 급여와 성과급까지 들어가니, 1월에 본 지난해 연말정산 금액이 아니라 2026년 급여명세서 누계로 계산하세요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>2026년 총급여</th><th>25% 문턱(최저사용금액)</th><th>이 금액까지는 공제 0원</th></tr>
+<tr><td class="h">4,000만 원</td><td>1,000만 원</td><td>950만 원을 써도 0원</td></tr>
+<tr><td class="h">5,000만 원</td><td>1,250만 원</td><td>1,200만 원을 써도 0원</td></tr>
+<tr><td class="h">6,000만 원</td><td>1,500만 원</td><td>1,400만 원을 써도 0원</td></tr>
+<tr><td class="h">7,000만 원</td><td>1,750만 원</td><td>1,700만 원을 써도 0원</td></tr>
+</table></div>
+<p class="pc-cap">문턱은 '총급여의 25%를 초과하는 금액'만 계산 대상입니다. 딱 25%와 같아도 초과분이 없어 공제는 0원이에요.</p>
+<p>문턱에는 신용카드, 체크카드·직불카드·선불카드, 현금영수증 사용액을 모두 더해요. 다만 국세·지방세, 전기·수도·가스·통신요금, 아파트관리비, 보험료, 상품권 구입비, 교육비, 자동차 구입비, 현금서비스, 국외 사용은 빠집니다. 생각보다 빠지는 항목이 많으니 카드사 앱 합계를 그대로 믿지 말고 항목별로 확인하는 게 좋아요.</p>
+
+<h2>신용카드와 체크카드, 12월 결제부터 바꿔야 하는 이유</h2>
+<p>같은 5,000,000원을 넘겨 써도 신용카드는 15%, 체크카드·현금영수증은 30%를 공제해요. 총급여 5,000만 원인 직장인이 1,750만 원을 썼다면 문턱 1,250만 원을 뺀 500만 원이 계산 대상이에요. 신용카드로만 냈을 때보다 체크카드로 냈을 때 소득공제가 750,000원 더 생기고, 15% 과세표준 구간의 소득세로는 112,500원(지방소득세 포함 123,750원) 차이가 나요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>1,750만 원을 모두</th><th>소득공제</th><th>소득세 15%</th><th>지방세 포함 16.5%</th></tr>
+<tr><td class="h">신용카드로 결제</td><td>750,000원</td><td>112,500원</td><td>123,750원</td></tr>
+<tr><td class="h">체크카드·현금영수증으로 결제</td><td class="ok">1,500,000원</td><td>225,000원</td><td>247,500원</td></tr>
+<tr><td class="h">차이</td><td class="ok">+750,000원</td><td class="ok">+112,500원</td><td class="ok">+123,750원</td></tr>
+</table></div>
+<p class="pc-cap">총급여 5,000만 원·무자녀·기본한도 300만 원·과세표준 15% 구간 가정. 소득공제는 세금을 직접 깎아 주는 세액공제가 아니라 과세표준을 줄이는 제도라서, 실제 절세액은 내 소득세율을 곱해야 합니다.</p>
+<div class="pc-case">
+<p class="who">11월까지 1,400만 원 썼고, 12월에 300만 원 더 쓴다면</p>
+<p>이미 문턱 1,250만 원을 넘긴 상태예요. 12월 300만 원을 신용카드로 내면 연간 소득공제는 675,000원, 체크카드로 내면 1,125,000원이 됩니다. 12월 한 달 결제 수단만 바꿔도 소득공제 450,000원, 소득세 67,500원(지방세 포함 74,250원)이 더 남아요.</p>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-19-morning/chart1.png" alt="문턱 초과 사용액이 늘 때 신용카드 15%와 체크카드 30% 소득공제가 벌어지는 선 그래프" class="pc-img" style="width:100%;height:auto;border-radius:8px;margin:8px 0 4px;">
+<p class="pc-cap">체크·현금영수증은 초과 사용액 1,000만 원에서 기본한도 300만 원에 먼저 닿고, 신용카드는 2,000만 원을 넘어야 닿아요. 돈되는 노트 제작.</p>
+
+<h2>한도 표를 보면 무자녀와 자녀 1명·2명 이상 차이가 보입니다</h2>
+<p>2026년 귀속부터는 자녀 수에 따라 기본한도가 달라져요. 기본공제 대상 자녀가 1명이면 50만 원, 2명 이상이면 최대 100만 원이 늘어나는 식이에요. 총급여 7천만 원을 넘으면 늘어나는 폭이 절반으로 줄어들고, 추가한도도 300만 원에서 200만 원으로 낮아집니다.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>총급여</th><th>자녀 없음</th><th>자녀 1명</th><th>자녀 2명 이상</th><th>추가한도</th></tr>
+<tr><td class="h">7천만 원 이하</td><td>300만 원</td><td class="ok">350만 원</td><td class="ok">400만 원</td><td>300만 원</td></tr>
+<tr><td class="h">7천만 원 초과</td><td>250만 원</td><td>275만 원</td><td>300만 원</td><td>200만 원</td></tr>
+</table></div>
+<p class="pc-cap">2026년 1월 1일 이후 사용분부터 적용. 추가한도는 7천만 원 이하에서 전통시장·대중교통·문화체육을 합쳐 300만 원, 7천만 원 초과는 전통시장·대중교통만 합쳐 200만 원이에요.</p>
+<p>자녀 수별로 기본한도를 채우는 데 얼마나 써야 하는지도 보세요. 총급여 5,000만 원(문턱 1,250만 원) 기준으로 체크카드 30%는 2,250만~2,583만 원, 신용카드 15%는 3,250만~3,917만 원이에요. 같은 한도를 채우려고 신용카드로만 긁었다면 체크카드보다 1,000만 원 이상 더 쓴 셈이 되는 거죠.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-19-morning/chart2.png" alt="자녀 수별로 기본한도에 도달하는 체크카드와 신용카드 연간 사용액 비교 그래프" class="pc-img" style="width:100%;height:auto;border-radius:8px;margin:8px 0 4px;">
+<p class="pc-cap">총급여 5,000만 원·무자녀 300만·자녀 1명 350만·자녀 2명 이상 400만 원 기준. 돈되는 노트 제작.</p>
+<p>전통시장·대중교통·문화체육은 기본한도와 별도로 추가한도가 있지만, 아무나 300만 원을 더 받는 건 아니에요. 기본한도를 이미 채운 사람이 그 항목에 쓴 금액의 40%·30%를 계산해 기본한도 초과분에 얹는 구조입니다. 기본한도가 남아 있으면 추가한도는 늘지 않아요. 기본한도를 다 채운 뒤 전통시장에 750만 원을 쓰면 40%가 300만 원이라 추가한도에 딱 닿고, 그 이상 써도 300만 원에서 멈춥니다.</p>
+
+<h2>12월에 남은 돈, 이 순서로 결제하면 됩니다 — 체크리스트</h2>
+<ol>
+<li><strong>1단계: 총급여 25% 계산하기.</strong> 2026년 급여명세서 누계에서 비과세를 빼고 25%를 곱하세요. 12월 성과급이 100만 원 더 나오면 문턱도 25만 원 올라가니 상여를 뺀 값과 넣은 값을 둘 다 적어 두세요.</li>
+<li><strong>2단계: 카드별 사용액 나누기.</strong> 카드사 앱에서 신용카드, 체크카드, 전통시장, 대중교통, 문화체육 사용액을 따로 봅니다. 국세청 간소화 서비스는 2027년 1월 15일 열리니 그 전에는 카드사 앱으로 미리 확인하세요.</li>
+<li><strong>3단계: 문턱 미달이면 지출을 멈추기.</strong> 세금 아끼려고 안 살 물건을 사면 남는 게 없어요. 어차피 살 물건이 있고 12월 31일 전에 살 수 있다면 그때 결제하세요. 상품권은 사용액에서 빠지니 실제 물건이나 서비스로 사야 합니다.</li>
+<li><strong>4단계: 문턱을 넘겼으면 체크카드·현금영수증 꺼내기.</strong> 12월에 쓸 돈은 체크카드나 현금영수증으로 결제하세요. 현금영수증은 휴대전화번호나 현금영수증 카드를 미리 등록해야 발급되고, 발급된 금액만 사용액에 들어갑니다.</li>
+<li><strong>5단계: 한도가 남았는지 보기.</strong> 기본한도가 덜 찼으면 일반 체크카드가 유리하고, 이미 찼으면 전통시장 40%·대중교통 40%·문화체육 30%만 추가로 계산됩니다. 총급여 7천만 원을 넘으면 문화체육 30%는 별도로 받을 수 없어요.</li>
+<li><strong>6단계: 2027년 1월에 대조하기.</strong> 1월 15일 간소화 서비스에서 카드 사용 내역을 내려받아 카드사 앱과 비교하세요. 전통시장·대중교통·문화체육 분류가 빠진 거래가 있으면 카드사에서 확인서를 받아 회사에 내는 방법이 있어요.</li>
+</ol>
+<div class="pc-key">12월 31일은 '승인일' 기준입니다. 12월 31일에 긁었어도 2027년 1월에 취소하면 2026년 사용액에서 조정돼요. 연말 선물·여행·장보기를 미뤄 두었다면 결제일을 확인하세요.</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-19-morning/action.jpg" alt="상점 계산대에서 초록 체크카드를 내밀고 지갑에는 빨간 신용카드가 남은 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">12월에는 새 소비를 만들기보다 이미 살 물건의 결제 수단을 바꾸는 것이 먼저다. 그림은 돈되는 노트 제작.</p>
+
+<h2>이런 소비는 카드 공제에서 빠집니다 — 아파트 관리비·보험료·상품권</h2>
+<p>카드를 썼다고 해서 모두 사용액에 들어가는 건 아니에요. 아래 항목은 소득공제 대상 신용카드등사용금액에서 빠지거나 일부만 들어갑니다. 12월에 결제할 돈이 이 목록에 걸린다면 결제 수단을 바꿔도 공제는 늘지 않아요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>빠지는 항목</th><th>내가 헷갈리기 쉬운 예</th></tr>
+<tr><td class="h">세금·공과금</td><td>국세·지방세, 건강보험료·국민연금 같은 공적 보험료</td></tr>
+<tr><td class="h">생활 요금</td><td>전기료, 가스료, 수도료, 전화·인터넷·TV 수신료, 아파트관리비</td></tr>
+<tr><td class="h">통행·보험·금융</td><td>고속도로 통행료(하이패스), 보험료, 현금서비스, 금융 수수료</td></tr>
+<tr><td class="h">상품권·교육</td><td>상품권 구입비, 유치원·초중고·대학·보육시설 교육비</td></tr>
+<tr><td class="h">자동차·부동산</td><td>신차 구입비, 취득세 등 재산 구입비. 중고차는 구입금액의 10%만 인정</td></tr>
+<tr><td class="h">기타</td><td>국외 사용, 사업 관련 비용, 면세점·선상·항공기 면세물품 등</td></tr>
+</table></div>
+<p class="pc-cap">조세특례제한법 시행령 제121조의2와 국세청 연말정산 안내 기준. 세부 범위는 개별 거래와 시행령 개정에 따라 달라질 수 있으니 카드사 확인서와 국세청 간소화 자료를 대조하세요.</p>
+<p>특히 아파트관리비와 통신비 자동이체는 매달 카드로 나가니 사용액에 포함된다고 생각하기 쉬운데, 2026년 현재 카드 소득공제에서는 빠집니다. 관리비와 통신비는 신용카드보다 체크카드로 바꾸는 것만으로는 공제가 늘지 않아요. 대신 카드사 실적·할인 조건을 따로 챙기는 게 낫습니다.</p>
+
+<h2>경계선 이야기 — 7천만 원 1원 차이와 3,000만 원 한도</h2>
+<p>숫자가 딱 경계에 걸린 사람은 결과가 크게 달라져요. 대표적으로 ① 총급여 4,000만 원의 문턱 1,000만 원 ② 총급여 7,000만 원과 7,000만 1원 ③ 체크카드 2,250만 원·신용카드 3,250만 원의 기본한도 도달선을 보면 됩니다.</p>
+<h3>문턱 1,000만 원 앞뒤 — 10,000,000원과 10,000,001원</h3>
+<p>총급여 4,000만 원이면 9,999,999원을 써도 문턱 미달로 공제는 0원이에요. 10,000,000원과 같아도 초과분이 없어 0원입니다. 10,000,001원이면 1원 초과분에 신용 15%는 0.15원, 체크 30%는 0.30원이 붙어요. 1만 원을 넘겨 10,010,000원이면 1,500원·3,000원, 100만 원을 넘겨 11,000,000원이면 150,000원·300,000원이 됩니다.</p>
+<h3>총급여 7,000만 원과 7,000만 1원 — 1원에 한도 150만 원</h3>
+<p>총급여 70,000,000원과 70,000,001원을 비교해 보세요. 25% 문턱은 17,500,000원과 17,500,000.25원으로 0.25원 차이지만, 기본한도는 300만 원에서 250만 원으로, 추가한도는 300만 원에서 200만 원으로 줄어요. 문화체육 30%도 7천만 원 이하에서는 따로 받지만, 초과하면 결제수단 공제율(신용 15%·체크 30%)로 계산되고 추가한도에서 빠집니다. 한도를 다 채우는 사람이면 소득공제가 600만 원에서 450만 원으로 150만 원 줄고, 16.5% 기준 세금 247,500원이 사라져요.</p>
+<h3>한도 도달선 — 2,250만 원 vs 3,250만 원</h3>
+<p>총급여 5,000만 원·무자녀라면 체크카드 30%로 기본한도 300만 원을 채우는 데 연간 총 사용액 2,250만 원이면 돼요. 신용카드 15%로는 3,250만 원이 필요합니다. 체크카드로 2,250만 원을 넘겨 더 써도 일반 사용분은 300만 원에서 멈추고, 그 뒤에는 전통시장·대중교통·문화체육의 추가한도만 남아요.</p>
+
+<h2>FAQ와 마무리 — 12월 31일 전에 할 일 세 가지</h2>
+<h3>자주 묻는 질문</h3>
+<p><strong>Q. 총급여 25%를 못 넘으면 카드 공제는 0원인가요?</strong><br>그렇습니다. 카드·현금영수증 사용액 합계가 총급여의 25%를 넘어야 초과분이 생기고, 그 초과분에 공제율을 곱해요. 딱 25%만 채워도 공제는 0원이에요.</p>
+<p><strong>Q. 12월에 체크카드로 바꾸면 1~11월에 신용카드로 쓴 돈도 30%로 바뀌나요?</strong><br>아니요. 결제한 날의 카드 종류로 따로 계산해요. 12월에 바꾼 뒤 결제한 금액부터 30%가 붙고, 예전 신용카드 사용분은 15%로 그대로 남습니다.</p>
+<p><strong>Q. 신용카드와 체크카드 소득공제 한도는 각각 따로 있나요?</strong><br>하나로 합쳐서 계산해요. 신용·체크·현금영수증 사용액을 모두 더해 기본한도 300만~400만 원을 적용하고, 그 한도를 넘는 금액은 전통시장·대중교통·문화체육 추가한도에서 따로 봅니다.</p>
+<h3>2027년에는 대중교통 40%가 사라집니다</h3>
+<p>2027년 1월 1일 이후 사용분부터는 대중교통 40% 추가공제가 없어지고 결제수단 공제율(신용 15%·체크 30%)만 적용돼요. 추가한도도 7천만 원 이하 200만 원, 초과 100만 원으로 100만 원씩 줄고, 문화체육 30%는 총급여 요건 없이 적용됩니다. 2026년 12월 31일까지 탄 버스·지하철 요금은 2027년 초 정산 때 종전처럼 40%를 받을 수 있어요. 이 개편은 2026년 12월 2일 국회를 통과해 2027년 1월 1일 시행 예정이고, 공포·시행령에 따라 세부가 달라질 수 있습니다.</p>
+국세청은 연말정산 간소화 서비스를 2027년 1월 15일에 열고, 일괄제공 서비스 동의 마감은 2027년 1월 19일이라고 안내했어요. 회사가 일괄제공을 이용한다면 그 전에 홈택스에서 동의 여부를 확인하세요.
+<div class="pc-check">
+<p>12월 31일 전에 할 일 세 가지</p>
+<ul>
+<li>2026년 예상 총급여와 25% 문턱 계산하기</li>
+<li>문턱을 넘겼으면 12월 결제분부터 체크카드·현금영수증으로 바꾸기</li>
+<li>기본한도·추가한도 확인하고 2027년 1월 간소화 자료와 대조하기</li>
+</ul>
+</div>
+<div class="pc-case">
+<p class="who">상황별 한 줄 정리</p>
+<p>아직 문턱을 못 넘었다면 억지로 사지 말고 실제 살 것만 12월 31일 전에 결제하세요. 문턱을 넘겼고 기본한도에 여유가 있다면 체크카드·현금영수증이 답이고, 기본한도가 꽉 찼다면 전통시장 40%·대중교통 40%·문화체육 30%를 확인하세요.</p>
+</div>
+<div class="pc-links">
+<strong>함께 보면 좋은 글</strong>
+<ul>
+<li><a href="https://turtlepark88-lab.github.io/tax-calc/">3호 연말정산 절세 계산기</a> — 카드·연금저축·IRP·월세·고향사랑기부를 한 번에 계산</li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2026-yearend-card-deduction-25.html" target="_blank" rel="noopener">같은 내용을 수치·표 중심으로 정리한 Blogger 글</a></li>
+<li><a href="https://mystory20808.tistory.com/18">2027년 연말정산, 31일 전 148만원 환급 3가지</a></li>
+<li><a href="https://mystory20808.tistory.com/16">2027년 연봉별 실수령액</a></li>
+<li><a href="https://mystory20808.tistory.com/25">2027년 퇴직연금 IRP 수수료 비교</a></li>
+<li><a href="https://mystory20808.tistory.com/23">2027년 대중교통 공제 폐지</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>확인한 자료</strong>
+<ul class="pc-src">
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95/%EC%A0%9C126%EC%A1%B0%EC%9D%982">법제처 국가법령정보센터 — 조세특례제한법 제126조의2</a> (시행 2026. 9. 18.)</li>
+<li><a href="https://nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356780">국세청 2026.12.16. 보도자료 — 연말정산 꼼꼼하게 챙겨서 혜택으로 돌려받으세요</a></li>
+<li><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794&mi=2304">국세청 연말정산 종합 안내</a> · <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036">정책브리핑 2026.12.16.</a></li>
+</ul>
+</div>
+<div class="pc-notice">이 글은 2026년 12월 18일 기준 법령과 국세청 자료로 작성한 일반 안내예요. 총급여, 부양가족, 카드 사용처에 따라 실제 공제액은 달라지며, 소득세율은 과세표준 1,400만~5,000만 원 구간 15%(지방소득세 포함 16.5%)를 가정했어요. 최종 신고는 국세청 간소화 서비스와 회사 담당자 확인을 거치세요.</div>
+</div>
