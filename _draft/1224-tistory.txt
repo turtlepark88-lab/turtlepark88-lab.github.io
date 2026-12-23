@@ -1,0 +1,192 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 23일 작성 · 2027년 1월 1일 시행 기준 · 법인세법 제27조의2·소득세법 제33조의2·법률 제22148호·22151호·국회 의안정보·재정경제부 자료 확인 · 돈되는 노트</p>
+<p>내년 1월부터 법인차나 업무용 승용차의 감가상각비 한도가 차종에 따라 달라져요. 전기차·수소차는 연 1,000만 원으로 200만 원 늘고, 가솔린·디젤·하이브리드는 700만 원으로 100만 원 줄어요. 올해 12월 31일까지 차를 받거나 렌트·리스를 시작했다면 800만 원 한도가 그대로 남아요. 연말에 계약만 해 두고 차는 내년에 받는다면 새 한도가 적용될 수 있어서 일정부터 확인해야 해요.</p>
+<p>12월 22일 공표된 법인세법(법률 제22148호)과 소득세법(법률 제22151호)이 2027년 1월 1일부터 시행돼요. 2016년부터 10년 동안 하나였던 800만 원 한도가 처음으로 둘로 나뉘었어요. 아래에서 내 차가 어느 쪽인지, 첫 해에 얼마를 인정받고 얼마가 다음 해로 넘어가는지, 렌트·리스는 어떻게 계산하는지 차근차근 짚어 볼게요.</p>
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>2027년 1월 1일 이후 취득·임차분은 전기·수소차 1,000만 원, 그 밖(하이브리드 포함) 700만 원이에요.</strong> 2026년 12월 31일까지 취득·임차한 차는 종전 800만 원이 그대로 유지돼요(부칙 경과조치).</li>
+<li><strong>5년 정액법이라 6,000만 원 차는 연 감가상각비가 1,200만 원이에요.</strong> 첫 해 인정이 800만 원에서 700만 원으로 줄고 이월이 400만 원에서 500만 원으로 늘어, 첫 해 과세소득이 100만 원 더 붙어요.</li>
+<li><strong>한도 없이 전액 인정되는 차값은 4,000만 원에서 일반 3,500만 원으로 내려가고, 전기·수소차는 5,000만 원으로 올라가요.</strong> 하이브리드·플러그인 하이브리드는 700만 원 쪽이고, 소규모 요건법인은 차종과 상관없이 400만 원이에요.</li>
+</ol>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-24-morning/cover.jpg" alt="눈 내린 사무실 주차장에서 은색 세단과 충전 중인 전기차 사이에 서서 달력과 서류판을 든 남성 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">내년 1월부터 전기·수소차는 1,000만 원, 그 밖의 차는 700만 원 한도가 적용됩니다. 그림은 돈되는 노트 제작.</p>
+
+<h2>내년부터 업무용 승용차 감가상각 한도가 차종 따라 갈려요</h2>
+<p>업무용 승용차는 차를 사서 5년 동안 나눠 비용으로 넣는 감가상각비에 매년 한도가 걸려 있어요. 지금까지는 차종과 상관없이 1대당 연 800만 원이었는데, 내년부터 전기차·수소차는 1,000만 원, 나머지 차는 700만 원으로 갈려요. 새 차뿐 아니라 중고차를 취득하거나 장기렌트·리스로 빌리는 차에도 적용되는 기준이에요.</p>
+<p>법인세법 제27조의2 제3항 제2호에 가목과 나목이 새로 생겼어요. 가목은 환경친화적 자동차법 제2조 제3호 전기자동차와 제6호 수소전기자동차에 1,000만 원, 나목은 그 밖의 업무용승용차에 700만 원이에요. 개인사업자도 소득세법 제33조의2 제2항에 같은 금액이 들어갔어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>구분</th><th>올해까지 취득·임차</th><th>2027년 1월 1일 이후</th><th>차이</th></tr>
+<tr><td class="h">전기차·수소전기차</td><td>800만 원</td><td class="ok">1,000만 원</td><td>+200만 원</td></tr>
+<tr><td class="h">가솔린·디젤·하이브리드</td><td>800만 원</td><td class="warn">700만 원</td><td>−100만 원</td></tr>
+<tr><td class="h">요건법인(소규모 법인)</td><td>400만 원</td><td>400만 원</td><td>그대로</td></tr>
+</table></div>
+<p class="pc-cap">법인세법 제27조의2 제3항 제2호·제5항(법률 제22148호, 2027. 1. 1. 시행) 기준. 처분손실 한도도 차종별로 같은 금액이 적용됩니다.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-24-morning/chart1.png" alt="업무용 승용차 한도 막대그래프 — 2026년 취득·임차 800만 원, 2027년 전기·수소 1,000만 원, 그 밖 700만 원, 요건법인 400만 원" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">전기·수소 1,000만 원과 그 밖 700만 원의 격차는 300만 원입니다. 돈되는 노트 제작.</p>
+
+<h2>올해 말까지 사거나 빌린 차는 800만 원 그대로예요</h2>
+<p>핵심은 2026년 12월 31일이에요. 법인세법 부칙 제7조는 시행 전에 취득하거나 임차한 업무용승용차에 종전 규정을 적용한다고 정했어요. 소득세법 부칙 제19조도 같아요. 그래서 올해 안에 차를 받거나 렌트·리스를 시작하면 내년 이후에도 800만 원 한도가 그대로 남아요.</p>
+<p>기준은 계약서에 도장 찍은 날이 아니라 차를 실제로 받은 날(리스는 개시일)이에요. 조문에는 '취득' 시점을 어떻게 보는지 따로 적혀 있지 않아서, 차량 인도·등록이 1월로 넘어가면 내년 취득으로 볼 여지가 커요. 계약금을 냈어도 인도가 늦어지면 새 한도 대상이 될 수 있다는 거죠.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>이런 경우</th><th>적용 한도</th></tr>
+<tr><td class="h">12월에 계약하고 12월 30일 인도·등록</td><td class="ok">800만 원 유지</td></tr>
+<tr><td class="h">12월에 계약·잔금까지 냈는데 1월 5일 인도</td><td class="warn">2027년 한도(차종별)</td></tr>
+<tr><td class="h">12월에 리스 계약하고 1월 2일 개시</td><td class="warn">2027년 한도(차종별)</td></tr>
+</table></div>
+<p class="pc-cap">법인세법 부칙 제7조·소득세법 부칙 제19조 문언과 중앙경제(2026. 12. 15.)·렉슬 해설을 종합한 실무 해석입니다. 서류상 날짜만 앞당기면 나중에 부인될 수 있으니 실제 일정대로 처리하세요.</p>
+
+<h2>한도 안에 들어오는 차값, 얼마부터 넘칠까요?</h2>
+<p>업무용 승용차는 정액법으로 내용연수 5년을 꼭 써야 해요. 그래서 한 해 감가상각비는 차값을 5로 나눈 금액이에요. 이걸 거꾸로 계산하면 한도에 걸리지 않고 전액 인정되는 차값이 나와요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>구분</th><th>연 한도</th><th>한도 안에 드는 차값</th></tr>
+<tr><td class="h">2026년 취득·임차</td><td>800만 원</td><td>4,000만 원</td></tr>
+<tr><td class="h">2027년 그 밖의 차</td><td>700만 원</td><td>3,500만 원</td></tr>
+<tr><td class="h">2027년 전기·수소차</td><td>1,000만 원</td><td>5,000만 원</td></tr>
+<tr><td class="h">요건법인</td><td>400만 원</td><td>2,000만 원</td></tr>
+</table></div>
+<p class="pc-cap">업무사용비율 100%·업무전용자동차보험 가입을 전제로 한 단순 계산입니다. 실제 인정액은 업무사용비율만큼 줄어듭니다.</p>
+<p>3,500만 원 이하 차를 산다면 어느 시점에 사도 한도 때문에 손해 볼 일은 없어요. 문제는 그 위예요. 4,000만 원 차는 연 감가상각비가 800만 원이라, 올해 사면 800만 원 전액이 인정되지만 내년에 일반차로 사면 700만 원만 인정되고 100만 원이 다음 해로 넘어가요.</p>
+
+<h2>6천만 원 차로 직접 계산해 봤어요</h2>
+<p>6,000만 원짜리 차를 업무에만 쓴다고 해볼게요. 5년 정액법이라 연 감가상각비는 1,200만 원이에요. 올해 취득하면 800만 원을 비용으로 넣고 400만 원을 내년으로 넘겨요. 내년에 가솔린·하이브리드로 취득하면 700만 원만 넣고 500만 원을 넘기죠. 첫 해에 인정받지 못한 100만 원만큼 소득이 더 잡혀요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>취득·임차</th><th>연 감가상각비</th><th>첫 해 인정</th><th>이월</th></tr>
+<tr><td class="h">2026년 (800만 원 한도)</td><td>1,200만 원</td><td>800만 원</td><td>400만 원</td></tr>
+<tr><td class="h">2027년 일반차 (700만 원 한도)</td><td>1,200만 원</td><td class="warn">700만 원</td><td>500만 원</td></tr>
+<tr><td class="h">2027년 전기·수소차 (1,000만 원 한도)</td><td>1,200만 원</td><td class="ok">1,000만 원</td><td>200만 원</td></tr>
+</table></div>
+<p class="pc-cap">취득가액 6,000만 원, 업무사용비율 100%, 업무전용자동차보험 가입 가정. 법인세율 10%(과세표준 2억 원 이하)에 지방소득세 10%를 더한 11%로 단순 계산하면 첫 해 법인세는 일반차 11만 원 늘고 전기·수소차는 22만 원 줄어듭니다.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-24-morning/chart2.png" alt="6,000만 원 차 첫 해 감가상각비 누적 막대 — 2026년 800만 원 인정·400만 원 이월, 2027년 그 밖 700만 원·500만 원, 전기·수소 1,000만 원·200만 원" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">5년 동안 인정받는 금액은 2026년 취득 4,000만 원, 2027년 일반 3,500만 원, 2027년 전기·수소 5,000만 원입니다. 돈되는 노트 제작.</p>
+<p>5년이 지난 뒤를 보면 더 차이가 나요. 2026년에 산 차는 1~5년 차에 800만 원씩(합계 4,000만 원)을 인정받고 6~8년 차에 남은 2,000만 원을 마무리해요. 2027년 일반차는 5년간 3,500만 원만 인정받고 2,500만 원을 6~9년 차에 나눠 돌려받아요. 전기·수소차는 5년간 5,000만 원을 다 인정받고 1,000만 원을 6년 차에 마무리해요.</p>
+
+<h2>하이브리드차는 700만 원 쪽이에요</h2>
+<p>하이브리드차 주인이라면 특히 헷갈릴 수 있어요. 법에서 1,000만 원을 주는 대상은 환경친화적 자동차법 제2조 제3호 전기자동차와 제6호 수소전기자동차뿐이에요. 하이브리드자동차는 같은 조 제5호에 따로 정의돼 있어서 이쪽에 안 들어가고, 나목의 700만 원을 받아요. 플러그인 하이브리드도 마찬가지로 봐야 해요.</p>
+<p>차 살 때 '친환경차'라고 붙어 있어도 세법상 전기·수소차가 아니면 1,000만 원 한도는 못 받아요. 차량등록증이나 제원표에서 연료 종류를 확인해 두세요.</p>
+
+<h2>렌트·리스로 타는 차는 어떻게 계산하나요?</h2>
+<p>렌트·리스 차도 똑같이 한도가 걸리는데, 한도에 들어가는 금액은 월 납입금 전액이 아니에요. 렌터카는 임차료의 70%가 감가상각비 상당액이에요. 리스는 임차료에서 보험료·자동차세·수선유지비를 뺀 금액이고, 수선유지비를 구분하기 어려우면 (임차료−보험료−자동차세)의 7%를 수선유지비로 친다고 봐요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>한도</th><th>연 임차료가 이보다 적으면 전액 인정</th><th>월로 환산하면</th></tr>
+<tr><td class="h">800만 원</td><td>1,142만 8,571원</td><td>95만 2,381원</td></tr>
+<tr><td class="h">700만 원</td><td>1,000만 원</td><td>83만 3,333원</td></tr>
+<tr><td class="h">1,000만 원</td><td>1,428만 5,714원</td><td>119만 476원</td></tr>
+</table></div>
+<p class="pc-cap">장기렌트 기준(임차료의 70%를 감가상각비 상당액으로 계산). 이 금액을 넘으면 초과분이 다음 해로 이월됩니다.</p>
+<p>월 100만 원짜리 장기렌트(연 1,200만 원)라면 감가상각비 상당액이 840만 원이에요. 올해 시작은 800만 원 인정·40만 원 이월, 내년 일반차는 700만 원 인정·140만 원 이월, 전기·수소차는 1,000만 원 한도 안이라 840만 원을 다 인정받아요. 월세가 83만 3,000원을 넘으면 내년 일반차는 일부가 이월된다고 보면 돼요.</p>
+<p>한도가 차량 가격이 아니라 감가상각비 상당액에 걸린다는 점을 많이 놓쳐요. 월 납입금만 비교하지 말고 렌트와 리스의 계산 차이까지 같이 봐야 해요.</p>
+
+<h2>계약일이 아니라 차를 받은 날이 기준이에요</h2>
+<p>부칙은 "시행 전에 취득하거나 임차한 업무용승용차"라고만 적혀 있어요. 계약일·인도일·등록일 중 무엇을 취득일로 보는지는 법에 딱 정해져 있지 않아요. 그래서 연말에 계약이 걸쳐 있다면 차량 인도와 등록 일정을 먼저 확인하는 게 안전해요.</p>
+<p>리스는 계약서의 개시일과 차량 인도일이 다를 수 있으니 둘 다 확인하고, 계약서와 인수증을 함께 보관하세요. 내년에 기존 렌트·리스를 갱신하거나 재계약하면 새로운 임차로 봐서 바뀐 한도가 적용될 수 있어요.</p>
+
+<h2>업무용으로만 다 탔는데 왜 덜 인정되나요?</h2>
+<p>감가상각비 한도보다 먼저 챙길 것이 업무사용비율과 보험이에요. 업무용승용차 관련비용은 업무에 쓴 비율만큼만 업무사용금액으로 인정돼요. 법인은 업무전용자동차보험에 가입하지 않았거나 전용번호판을 안 달면 업무사용금액이 0원이 돼서 관련비용 전액이 손금불산입돼요.</p>
+<p>운행기록부를 안 쓰면 관련비용이 1,500만 원 이하일 때는 100%로 봐 주지만, 넘으면 1,500만 원을 관련비용으로 나눈 비율만큼만 인정돼요. 유류비·보험료·자동차세·통행료에는 별도 한도가 없고, 업무사용비율만 적용된다는 점도 기억해 두세요.</p>
+
+<h2>한도 넘은 금액이 사라지는 건 아니에요</h2>
+<p>한도를 넘어서 못 넣은 금액은 없어지지 않고 다음 해부터 돌려받아요. 다음 해부터 그 차의 감가상각비가 한도에 못 미치는 만큼, 미달하는 금액을 한도로 이월액을 비용으로 넣을 수 있어요. 5년 상각이 끝난 뒤에도 한도 안에서 계속 인정돼요.</p>
+<p>차를 팔 때 생기는 처분손실도 한도가 같은 방식이에요. 내년 개정으로 처분손실 한도도 전기·수소차 1,000만 원, 그 밖의 차 700만 원, 요건법인 400만 원으로 바뀌고, 올해 취득·임차한 차는 800만 원 기준을 유지해요. 다만 이월은 세금을 없애 주는 게 아니라 내는 시기를 늦추는 것이라, 그해 세금은 늘어나요.</p>
+
+<h2>왜 이런 제도가 나왔을까요?</h2>
+<p>정부는 8월 3일 세제개편안에서 전기차·수소차는 차값이 비싸 감가상각비를 충분히 못 받는 불이익이 있어 한도를 1,000만 원으로 올리고, 그에 따른 세수 감소는 내연차 한도를 700만 원으로 낮춰 보전하겠다고 설명했어요. 기후변화 대응을 위해 친환경차 사용을 촉진하겠다는 취지예요.</p>
+<p>국회는 2026년 12월 2일 본회의에서 법인세법 개정안(대안, 의안 2223415)을 재석 253명 중 찬성 167명, 반대 86명으로 가결했고, 같은 날 소득세법 개정안(의안 2223414)도 통과시켰어요. 이후 2026년 12월 22일 공표돼 내년 1월 1일부터 시행돼요. 2016년 제도가 생긴 뒤 10년 만에 한도가 바뀐 거예요.</p>
+
+<h2>복식부기 개인사업자·소규모 법인은 따로 챙기세요</h2>
+<p>개인사업자도 복식부기의무자라면 소득세법 제33조의2로 똑같이 차종별 한도를 적용받아요. 소규모 요건법인은 차종과 상관없이 종전처럼 연 400만 원 한도예요. 같은 사업연도에 올해 취득한 차(800만 원), 내년에 취득한 일반차(700만 원), 내년에 취득한 전기차(1,000만 원)가 섞여 있을 수 있으니 차량별로 한도를 따로 관리해야 해요.</p>
+<p>법인세·소득세 신고 때 내는 업무용승용차 관련비용 명세서에도 차량별 취득일과 적용 한도를 적어 두면 나중에 세무조정에서 헷갈리지 않아요.</p>
+
+<h2>연말 전에 사는 게 유리한 경우 vs 기다리는 게 나은 경우</h2>
+<div class="pc-check">
+<p>계약 전에 챙길 체크리스트</p>
+<ul>
+<li>내 차가 전기·수소차인지, 하이브리드인지, 가솔린·디젤인지 확인했나요?</li>
+<li>차를 받는 날(리스는 개시일)이 12월 31일 전인가요, 내년인가요?</li>
+<li>12월 31일까지 인도 가능한 재고차가 있는지 물어봤나요?</li>
+<li>계약서에 인도 예정일과 취소·차액 부담 조항이 있나요?</li>
+<li>업무전용자동차보험과 운행기록부는 준비됐나요?</li>
+</ul>
+</div>
+<p><strong>연내 취득 추천:</strong> 3,500만 원이 넘는 가솔린·디젤·하이브리드 차를 사려는데 12월 31일 전에 인도받을 수 있다면 올해 취득이 낫어요. <strong>기다리는 쪽 추천(서두르지 않는 경우):</strong> 전기차·수소차를 보는 중이라면 내년 취득이 1,000만 원 한도로 유리해요. 3,500만 원 이하 차는 어느 시점이든 한도와 상관없어요.</p>
+<div class="pc-key">한 줄 정리: 내년에 받는 업무용차는 일반 700만 원, 전기·수소 1,000만 원 한도예요. 12월 31일은 계약일이 아니라 차를 받거나 임차를 시작하는 날의 마지막이에요.</div>
+
+<h2>자주 묻는 질문</h2>
+<div class="pc-faq">
+<p><strong>Q. 12월 31일에 차를 인도받으면 800만 원 한도를 받나요?</strong><br>A. 네. 부칙이 2027년 1월 1일 시행 전에 취득하거나 임차한 차에는 종전 규정을 적용한다고 정했어요. 12월 31일까지 차량 인도와 등록이 끝나면 800만 원 한도가 유지돼요. 반대로 12월에 계약서를 썼어도 인도가 1월로 넘어가면 2027년 취득으로 볼 여지가 커요. 딜러나 렌터카 회사에 인도 예정일과 리스 개시일을 날짜로 받아 두세요.</p>
+<p><strong>Q. 전기차를 이미 올해 샀는데 내년부터 1,000만 원이 적용되나요?</strong><br>A. 아니에요. 경과조치는 취득 시점을 기준으로 하기 때문에 2026년에 취득하거나 임차한 전기차는 2027년에도 800만 원 한도예요. 1,000만 원 한도는 2027년 1월 1일 이후에 새로 취득하거나 임차한 전기·수소차부터 적용돼요. 같은 차라도 올해 받느냐 내년에 받느냐로 한 해 200만 원 차이가 나요.</p>
+<p><strong>Q. 장기렌트를 월 100만 원에 쓰면 한도에 걸리나요?</strong><br>A. 연 임차료 1,200만 원의 70%인 840만 원이 감가상각비 상당액이에요. 2026년 취득·임차(800만 원 한도)라면 800만 원을 인정하고 40만 원을 이월해요. 2027년 이후 일반차(700만 원 한도)라면 700만 원 인정에 140만 원 이월이고, 전기·수소차(1,000만 원 한도)라면 840만 원 전액이 인정돼요. 월 임차료 83만 3,000원을 넘으면 2027년 일반차는 이월이 생긴다고 보면 돼요.</p>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-24-morning/action.jpg" alt="책상에서 차 열쇠와 계산기 옆에 장부를 쓰고 도장을 찍는 남성, 뒤 달력이 12월에서 1월로 넘어가는 사무실 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:16px 0 4px;">
+<p class="pc-cap">연말에 받는지, 내년에 받는지가 한도를 가릅니다. 그림은 돈되는 노트 제작.</p>
+
+<h2>한 줄 정리</h2>
+<p>연말에 업무용 차 계약을 앞뒀다면 딜러나 렌터카사에 차를 받는 날(리스 개시일)을 꼭 물어보세요. 12월 31일 전이면 800만 원 한도를 받고, 내년으로 넘어가면 일반차 700만 원, 전기·수소차 1,000만 원이 적용돼요.</p>
+<p>신차·중고차의 현금·카드·대출 조건을 비교하려면 <a href="https://turtlepark88-lab.github.io/car-calc/"><strong>5호 자동차 결제 계산기</strong></a>, 다섯 계산기를 모은 <a href="https://turtlepark88-lab.github.io/">허브</a>에서 바로 열 수 있어요.</p>
+<div class="pc-links">
+<strong>함께 보면 좋은 글</strong>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-business-car-depreciation-limit.html" target="_blank" rel="noopener">같은 내용을 수치·표 중심으로 정리한 Blogger 글</a></li>
+<li><a href="https://mystory20808.tistory.com/47">2027년 하이브리드 세금 폭탄, 1월부터 106만원 더 낸다</a></li>
+<li><a href="https://mystory20808.tistory.com/48">2027년 생맥주값 오르나요? 20ℓ 한 통에 세금 2,534원 더 붙어요</a></li>
+<li><a href="https://mystory20808.tistory.com/33">2027년 1월 급여명세서, 8,320원이 먼저 빠지고 혜택은 2028년</a></li>
+<li><a href="https://mystory20808.tistory.com/31">2027년 정년연장, 60세에 나오면 5년이 그냥 빕니다</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>확인한 자료</strong>
+<ul class="pc-src">
+<li><a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010102&amp;lsId=001563">국가법령정보센터 — 법인세법(법률 제22148호, 2026. 12. 22. 공포)·부칙 제7조</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=001565">소득세법(법률 제22151호)·부칙 제19조</a></li>
+<li><a href="https://lawtrack.kr/law/001563/002702">법인세법 제27조의2</a> · <a href="https://lawtrack.kr/law/001565/003302">소득세법 제33조의2</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=005002&lsNm=%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11">법인세법 시행령 제50조의2</a> · <a href="https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000316871">소득세법 시행령 제78조의3</a> · <a href="https://law.go.kr/LSW/lsLinkProc.do?joNo=002702&lsNm=%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99&mode=11">법인세법 시행규칙 제27조의2</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%99%98%EA%B2%BD%EC%B9%9C%ED%99%94%EC%A0%81%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%98%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EB%B3%B4%EA%B8%89%20%EC%B4%89%EC%A7%84%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0/%EC%A0%9C2%EC%A1%B0">환경친화적 자동차의 개발 및 보급 촉진에 관한 법률 제2조</a></li>
+<li><a href="https://www.moef.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000032335&fileSn=8">재정경제부 — 2026년 세제개편안 문답자료(2026. 8. 3.)</a> · <a href="https://likms.assembly.go.kr">국회 의안정보시스템(의안 2223415·2223414)</a></li>
+<li><a href="https://joongangnews.kr/View.aspx?No=4358299">중앙경제(2026. 12. 15.)</a> · <a href="https://www.kbmaeil.com/article/20261215500097">경북매일(2026. 12. 15.)</a> · <a href="https://lexle.co.kr/guide/tax/seungyongcha-2026-chwideuk">렉슬 해설(2026. 12. 22. 갱신)</a></li>
+</ul>
+</div>
+<div class="pc-notice">2026년 12월 23일 기준 법인세법(법률 제22148호)·소득세법(법률 제22151호)과 시행령으로 정리한 일반 안내예요. 세부 월할·이월 계산은 시행령 개정 결과를 확인해야 하고, 개별 사안은 세무대리인과 상담하세요. 표기 금액은 조회 시점 기준입니다.</div>
+</div>
