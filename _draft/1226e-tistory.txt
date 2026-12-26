@@ -1,0 +1,236 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 26일 기준 · 2026년 12월 26일 오후까지 확인한 법령·정부 발표 · 돈되는 노트</p>
+<p>내년 1월 급여명세서부터 4대보험 공제가 또 늘어요. 국민연금은 9.5%에서 10.0%로 오르고, 장기요양보험료는 0.9448%에서 0.9994%로 5.78% 올라요. 월급 300만 원 직장인이면 4대보험 본인부담이 월 291,520원에서 299,840원으로, 한 달에 8,320원, 1년이면 9만 9,840원 더 빠져요.</p>
+<p>반대로 건강보험료율은 7.19%로 그대로예요. 고용보험도 1.8%에서 2.0%로 오른다던데, 12월 26일 현재는 입법예고만 끝난 추진안이에요. 오늘은 12월 26일(토), 확정된 것과 아직 아닌 것을 나눠서 내 월급에서 얼마가 빠지는지, 지역가입자·프리랜서는 왜 두 배인지, 그리고 4월·7월에 또 오르는 부분까지 짚어 볼게요.</p>
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>국민연금 9.5%→10.0%는 확정(1월 급여부터), 장기요양 0.9448%→0.9994%는 12월 22일 국무회의 의결(1월분부터), 건강보험 7.19%는 동결이에요.</strong> 월급 300만 원 직장인은 월 8,320원, 연 9만 9,840원을 더 내요.</li>
+<li><strong>지역가입자·프리랜서는 소득 300만 원 기준 월 16,640원, 연 199,680원으로 정확히 2배예요.</strong> 국민연금은 기준소득월액 상한 659만 원까지만 반영돼요.</li>
+<li><strong>고용보험 2.0%는 아직 공포 전이에요.</strong> 급여명세서 고용보험이 300만 원 기준 27,000원이면 현행 0.9%, 30,000원이면 인상안 1.0%예요.</li>
+</ol>
+</div>
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>2027년 4대보험, 무엇이 오르고 무엇이 그대로인가요</li>
+<li>월급 300만 원 직장인은 한 달에 8,320원 더 내요</li>
+<li>국민연금 10%, 왜 오르나요</li>
+<li>지역가입자·프리랜서는 두 배예요</li>
+<li>월 보수별로 얼마나 더 빠지나요</li>
+<li>장기요양보험료, 12월 22일 국무회의를 지나갔어요</li>
+<li>고용보험 2.0%, 급여명세서에 0.9%가 찍히면 아직이에요</li>
+<li>건강보험료는 그대로인데 4월에 오를 수 있어요</li>
+<li>요율표에 없는 추가 공제 시점 — 7월과 매월</li>
+<li>연말정산으로 돌려받는 금액은요</li>
+<li>오늘(12월 26일) 확인할 체크리스트</li>
+<li>자주 묻는 질문 3가지</li>
+</ol>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-26-evening/cover.jpg" alt="겨울 창가 옆 사무실 책상 — 1월 달력, 색 막대로만 표시된 급여명세서, 계산기, 커피잔, 우산·방패·하트·동전 아이콘이 붙은 유리병 네 개에 동전이 떨어지는 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">2027년 1월 급여명세서부터 국민연금·장기요양 공제액이 오른다. 그림은 돈되는 노트 제작.</p>
+
+<h2>2027년 4대보험, 무엇이 오르고 무엇이 그대로인가요</h2>
+<p>2027년 4대보험은 한꺼번에 움직이지 않아요. 국민연금은 법이 이미 공포돼 확정됐고, 건강보험은 동결, 장기요양은 국무회의를 통과해 공포만 남았고, 고용보험은 아직 입법예고 단계예요. 표로 먼저 보면 이렇게 돼요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>보험</th><th>2026년</th><th>2027년</th><th>지금 상태(12월 26일)</th></tr>
+<tr><td class="h">국민연금</td><td>9.5%</td><td class="warn">10.0%</td><td class="ok">확정 · 1월 급여부터</td></tr>
+<tr><td class="h">건강보험</td><td>7.19%</td><td>7.19% 동결</td><td class="ok">확정 · 9월 8일 건정심</td></tr>
+<tr><td class="h">장기요양</td><td>0.9448%</td><td class="warn">0.9994%</td><td>12월 22일 국무회의 의결 · 공포 전</td></tr>
+<tr><td class="h">고용보험(실업급여)</td><td>1.8%</td><td>현행 1.8% · 개정안 2.0%</td><td class="warn">추진 · 입법예고 후 공포 전</td></tr>
+<tr><td class="h">산재보험</td><td>업종별</td><td>업종별</td><td>사업주 전액(근로자 부담 없음)</td></tr>
+</table></div>
+<p class="pc-cap">국민연금법 제88조·부칙 제4조, 국민건강보험법 시행령 제44조, 노인장기요양보험법 시행령 제4조, 고용보험료징수법 시행령 제12조.</p>
+<p>직장인은 국민연금·건강보험·장기요양을 사업주와 절반씩 내요. 근로자 몫은 국민연금 5.0%, 건강보험 3.595%, 장기요양 0.4997%(건강보험료의 13.90%의 절반), 고용보험 0.9%예요.</p>
+
+<h2>월급 300만 원 직장인은 한 달에 8,320원 더 내요</h2>
+<p>월 보수 300만 원을 기준으로 항목별로 뜯어보면 이래요. 2027년에 오르는 건 국민연금 7,500원과 장기요양 820원 두 가지예요. 건강보험료는 그대로, 고용보험은 현행 0.9%가 유지된다고 보고 계산했어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>항목(월)</th><th>2026년</th><th>2027년</th><th>차이</th></tr>
+<tr><td class="h">국민연금</td><td>142,500원</td><td>150,000원</td><td class="warn">+7,500원</td></tr>
+<tr><td class="h">건강보험</td><td>107,850원</td><td>107,850원</td><td>0원</td></tr>
+<tr><td class="h">장기요양</td><td>14,170원</td><td>14,990원</td><td class="warn">+820원</td></tr>
+<tr><td class="h">고용보험</td><td>27,000원</td><td>27,000원</td><td>0원</td></tr>
+<tr><td class="h">합계</td><td>291,520원</td><td class="warn">299,840원</td><td class="warn">+8,320원</td></tr>
+</table></div>
+<p class="pc-cap">월 보수 300만 원=기준소득월액 가정, 구성항목별 10원 단위 반올림. 장기요양은 반올림 전 이론값이 14,172원→14,991원(+819원)이다.</p>
+<p>장기요양보험료는 건강보험료에 비율을 곱해서 정해요. 300만 원이면 건강보험료 총액이 215,700원인데, 여기에 2026년은 13.14%를 곱해 28,344원, 2027년은 13.90%를 곱해 29,982원이에요. 그 절반이 근로자 몫이라 14,170원에서 14,990원으로 820원 오르는 거예요. 보건복지부는 1만 4,172원에서 1만 4,991원으로 819원 오른다고 설명했어요.</p>
+<p>1년으로 따지면 8,320원 × 12 = 9만 9,840원이에요. 고용보험까지 2.0%가 되면 한 달 11,320원, 1년 135,840원이 돼요. 이 중 국민연금 인상분 연 9만 원은 적립금으로 들어가는 돈이고, 없어지는 돈은 장기요양 연 9,840원이에요.</p>
+
+<h2>국민연금 10%, 왜 오르나요</h2>
+<p>국민연금 보험료율은 1998년 9%가 된 뒤 28년 동안 그대로였어요. 2025년 4월 2일 공포된 국민연금법 개정안(법률 제20903호)이 2026년부터 매년 0.5%포인트씩 올리기로 했고, 2026년은 9.5%를 내고 있어요. 부칙 제4조가 2026년부터 2032년까지 연도별 비율을 정하고, 2033년부터는 13%를 내요.</p>
+<p>2027년은 근로자와 사업주가 각각 5.0%예요. 2033년에는 각각 6.5%가 돼요. 월 300만 원 기준 근로자 부담은 2027년 150,000원, 2033년 195,000원이에요. 같은 법은 명목소득대체율을 43%로 올리고 국가가 연금 급여 지급을 보장하도록 정했어요. 월 300만 원에서 7,500원이 더 빠지는 건 없어지는 돈이 아니라 노후 연금으로 쌓이는 돈이라는 뜻이에요.</p>
+
+<h2>지역가입자·프리랜서는 두 배예요</h2>
+<p>직장인은 사업주가 절반을 내주지만, 지역가입자와 자영업자, 프리랜서는 전액 본인이 내요. 그래서 같은 소득이면 인상분이 두 배로 떨어져요. 소득월액 300만 원(재산 부과 없음) 가정으로 보면 이래요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>소득월액 300만 원</th><th>2026년</th><th>2027년</th><th>증가(월)</th><th>증가(연)</th></tr>
+<tr><td class="h">국민연금 9.5%→10.0%</td><td>285,000원</td><td>300,000원</td><td class="warn">+15,000원</td><td>+180,000원</td></tr>
+<tr><td class="h">건강보험 7.19% 동결</td><td>215,700원</td><td>215,700원</td><td>0원</td><td>0원</td></tr>
+<tr><td class="h">장기요양 13.14%→13.90%</td><td>28,340원</td><td>29,980원</td><td class="warn">+1,640원</td><td>+19,680원</td></tr>
+<tr><td class="h">지역가입자 합계</td><td>529,040원</td><td>545,680원</td><td class="warn">+16,640원</td><td>+199,680원</td></tr>
+<tr><td class="h">직장인 본인부담 합계</td><td>291,520원</td><td>299,840원</td><td>+8,320원</td><td>+99,840원</td></tr>
+</table></div>
+<p class="pc-cap">지역가입자는 소득월액만 반영(재산 부과 없음) 가정. 실제 건강보험료는 소득과 재산 부과점수로 정해져 재산이 있으면 달라질 수 있다.</p>
+<p>국민연금 인상분만 보면 지역가입자는 연 18만 원, 장기요양까지 더하면 연 19만 9,680원이에요. 직장인 본인부담 증가분 연 9만 9,840원의 두 배예요. 국민연금은 기준소득월액 상한 659만 원·하한 41만 원(2026년 7월~2027년 6월)이 있어서, 그보다 많이 벌어도 연금 보험료가 313,030원에서 329,500원으로 16,470원만 늘어요. 2027년 7월에 새 상한·하한이 고시될 예정이고, 2027년 7월부터 적용될 새 상한은 아직 미정이에요.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-26-evening/chart1.png" alt="막대그래프 — 월 보수 250만·300만·400만·500만·659만 원에서 직장인 확정 증가액과 고용보험 2% 반영 시, 지역가입자 증가액 13,870·16,640·22,190·27,730·36,550원(직장인의 2.0배)" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">월 보수별 2026→2027 4대보험 월 부담 증가액. 지역가입자는 소득월액만 반영한 가정이다. 돈되는 노트 제작.</p>
+
+<h2>월 보수별로 얼마나 더 빠지나요</h2>
+<p>직장인 본인부담을 월 보수별로 정리했어요. 확정된 인상분(A)과 고용보험 2.0%까지 반영한 경우(B)를 나눠 봤어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>월 보수</th><th>2026년</th><th>2027년 확정(A)</th><th>증가(월)</th><th>고용보험 2.0% 반영 시(B)</th><th>증가(월)</th></tr>
+<tr><td class="h">250만 원</td><td>242,940원</td><td>249,870원</td><td>+6,930원</td><td>252,370원</td><td>+9,430원</td></tr>
+<tr><td class="h">300만 원</td><td>291,520원</td><td class="warn">299,840원</td><td class="warn">+8,320원</td><td>302,840원</td><td>+11,320원</td></tr>
+<tr><td class="h">400만 원</td><td>388,700원</td><td>399,790원</td><td>+11,090원</td><td>403,790원</td><td>+15,090원</td></tr>
+<tr><td class="h">500만 원</td><td>485,870원</td><td>499,740원</td><td>+13,870원</td><td>504,740원</td><td>+18,870원</td></tr>
+<tr><td class="h">600만 원</td><td>583,040원</td><td>599,680원</td><td>+16,640원</td><td>605,680원</td><td>+22,640원</td></tr>
+<tr><td class="h">659만 원(상한)</td><td>640,380원</td><td>658,650원</td><td>+18,270원</td><td>665,240원</td><td>+24,860원</td></tr>
+<tr><td class="h">700만 원</td><td>660,750원</td><td>679,130원</td><td>+18,380원</td><td>686,130원</td><td>+25,380원</td></tr>
+</table></div>
+<p class="pc-cap">직장가입자 근로자 본인부담. 700만 원 행은 국민연금만 기준소득월액 상한 659만 원을 적용하고 건강보험·장기요양·고용보험은 700만 원 기준.</p>
+<p>700만 원과 659만 원의 차이가 작은 게 눈에 띄죠. 국민연금이 659만 원을 넘으면 더 오르지 않기 때문이에요. 700만 원이면 연금 인상분은 16,470원으로 659만 원과 같고, 나머지 보험에서 110원이 더 붙어요.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-26-evening/chart2.png" alt="왼쪽 막대그래프 — 월 보수 300만·400만·500만·659만 원의 2026년과 2027년 확정·추진 4대보험 본인부담(300만 원 29만·30만·30만). 오른쪽 꺾은선 — 국민연금 보험료율 2026년 9.5%에서 2027년 10.0%, 2033년 13.0%까지 오르는 로드맵" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">왼쪽은 직장인 본인부담(원/월), 오른쪽은 국민연금 보험료율(근로자+사업주). 돈되는 노트 제작.</p>
+
+<h2>장기요양보험료, 12월 22일 국무회의를 지나갔어요</h2>
+<p>장기요양보험료율은 0.9448%에서 0.9994%로 5.78%(0.0546%포인트) 올라요. 10월 30일 제5차 장기요양위원회가 결정했고, 11월 10일부터 12월 14일까지 입법예고를 거쳐 12월 22일 국무회의에서 의결됐어요. 시행령 제4조는 2027년 1월 1일부터 시행되고, 직장가입자와 지역가입자 모두 1월분 소득월액부터 새 요율을 적용받아요. 12월 26일 현재 관보 공포만 남았어요.</p>
+<p>보건복지부는 세대당 월평균 장기요양보험료가 19,029원에서 20,129원으로 1,100원(5.8%) 오를 것으로 봤어요. 월 보수별 직장인 본인부담은 이래요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>월 보수</th><th>2026년</th><th>2027년</th><th>증가(월)</th></tr>
+<tr><td class="h">200만 원</td><td>9,450원</td><td>9,990원</td><td>+540원</td></tr>
+<tr><td class="h">300만 원</td><td>14,170원</td><td>14,990원</td><td>+820원</td></tr>
+<tr><td class="h">400만 원</td><td>18,900원</td><td>19,990원</td><td>+1,090원</td></tr>
+<tr><td class="h">500만 원</td><td>23,620원</td><td>24,990원</td><td>+1,370원</td></tr>
+</table></div>
+<p class="pc-cap">직장가입자 근로자 본인부담(건강보험료 총액×장기요양보험료율÷2, 10원 단위 반올림).</p>
+
+<h2>고용보험 2.0%, 급여명세서에 0.9%가 찍히면 아직이에요</h2>
+<p>고용보험 실업급여 보험료율은 지금 1.8%, 근로자와 사업주가 각각 0.9%를 내요. 정부는 2.0%(각 1.0%)로 올리는 시행령 개정안을 2026년 9월 22일 입법예고했어요(고용노동부공고 제2026-450호). 의견 제출은 11월 2일에 끝났고, 개정안 부칙은 2027년 1월 1일 시행을 적고 있어요. 그런데 12월 26일 현재 국무회의 의결과 공포 기록이 확인되지 않아요. 기사에 나오는 '고용보험 2%'는 아직 확정된 요율이 아니에요.</p>
+<p>왜 올리려는 걸까요. 입법예고문은 2025년 고용보험기금 단기 재정수지가 5,920억 원 적자이고 실업급여 계정은 1조 7,622억 원 적자라고 밝혔어요. 육아휴직급여 확대 같은 모성보호 지출이 늘어난 것도 이유로 들었어요.</p>
+<p>개정안이 그대로 시행되면 월 300만 원 근로자는 27,000원에서 30,000원으로 한 달 3,000원, 1년 3만 6,000원을 더 내요. 사업주는 여기에 고용안정·직업능력개발사업 보험료를 더해요. 150명 미만 사업장은 1.15%에서 1.25%가 돼요. 급여명세서에서 300만 원 기준 고용보험이 27,000원이면 아직 0.9%, 30,000원이면 1.0%가 적용된 거예요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>사업 규모(상시근로자)</th><th>사업주 합계 현행</th><th>사업주 합계 개정안</th></tr>
+<tr><td class="h">150명 미만</td><td>1.15%</td><td>1.25%</td></tr>
+<tr><td class="h">150명 이상 우선지원대상기업</td><td>1.35%</td><td>1.45%</td></tr>
+<tr><td class="h">150명 이상 1,000명 미만</td><td>1.55%</td><td>1.65%</td></tr>
+<tr><td class="h">1,000명 이상·국가·지방자치단체</td><td>1.75%</td><td>1.85%</td></tr>
+</table></div>
+<p class="pc-cap">고용보험료징수법 시행령 제12조, 고용노동부공고 제2026-450호. 근로자 부담은 규모와 무관하게 0.9%→1.0%.</p>
+<p>요율 말고도 2027년 1월 1일부터 고용보험료를 매달 그 달의 월 보수로 계산하는 제도(법률 제21472호)가 시행돼요. 상여나 성과급이 많은 달에는 고용보험료가 그만큼 커질 수 있어요. 구직급여 하한은 내년 최저임금 10,700원에 연동돼 하루 68,480원으로 확정됐고, 주 6일 지급 법안(의안 2223756)은 국회 표결을 기다리고 있어요. 고용보험법(법률 제21473호)은 가입 기준을 근로시간에서 보수 중심으로 바꾸는데, 세부 기준 금액은 시행령 공포 전이에요.</p>
+
+<h2>건강보험료는 그대로인데 4월에 오를 수 있어요</h2>
+<p>2027년 건강보험료율은 7.19%로 동결됐어요. 2026년 9월 8일 제15차 건강보험정책심의위원회가 결정했고, 지역가입자 재산보험료부과점수당 금액도 211.5원 그대로예요. 최근 5년 연속 흑자와 2025년 말 준비금 30조 2,000억 원, 정부 지원 1조 1,000억 원 증액, 반도체 호황에 따른 수입 증가가 배경이에요.</p>
+<p>그래도 4월에 보험료가 오를 수 있어요. 직장가입자 보수월액은 전년도 보수총액이 확정되면 다시 계산돼 4월분부터 정산돼요. 2026년에 월급이 오른 사람은 2027년 4월에 2026년 기준으로 더 내고, 4월부터 다음 해 3월까지 월 보험료도 오른 보수월액으로 부과돼요. 3월 10일까지 보수총액을 신고하지만, 최근에는 국세청 간이지급명세서로 연계정산되는 경우가 많아요.</p>
+
+<h2>요율표에 없는 추가 공제 시점 — 7월과 매월</h2>
+<p>요율표에는 없지만 2027년에 보험료를 더 무겁게 만드는 시점이 있어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>시점</th><th>내용</th></tr>
+<tr><td class="h">2027년 4월</td><td class="l">2026년 보수총액으로 건강보험·장기요양 연말정산 → 4월분 보험료 반영, 4월~다음 해 3월 보수월액 적용</td></tr>
+<tr><td class="h">2027년 7월</td><td class="l">국민연금 기준소득월액 정기결정(2026년 소득 반영, 2027년 7월~2028년 6월 적용)과 새 상·하한 고시</td></tr>
+<tr><td class="h">2027년 1월부터 매월</td><td class="l">고용보험 월별보험료 = 그 달 월 보수 × 요율. 상여·성과급이 많은 달에 커진다</td></tr>
+<tr><td class="h">2027년 3월 15일</td><td class="l">사업주가 2026년 고용보험 보수총액 신고</td></tr>
+</table></div>
+<p class="pc-cap">국민건강보험법 시행령 제35조, 고용보험료징수법(법률 제21472호) 제16조의3·제16조의10, 보건복지부고시 제2026-31호.</p>
+<p>국민연금 기준소득월액 상한은 2026년 7월부터 2027년 6월까지 659만 원, 하한은 41만 원이고, 2027년 7월에 새 상한·하한이 고시돼요. 매년 3월 말까지 고시해 7월부터 1년간 적용하는 구조예요.</p>
+
+<h2>연말정산으로 돌려받는 금액은요</h2>
+<p>국민연금 보험료는 소득세법 제51조의3에 따라 전액 소득공제되고, 건강보험료와 장기요양보험료 본인부담금도 제52조 특별소득공제 대상이에요. 더 낸 만큼 과세표준이 줄어요. 다만 소득공제는 세율을 곱한 만큼만 세금이 줄어요.</p>
+<p>월 300만 원 직장인은 과세표준이 대체로 2,000만~2,200만 원대라 세율 15% 구간이에요. 2027년에 연 9만 9,840원을 더 내면 세금은 약 1만 5,000원(99,840 × 15% = 14,976원) 줄어요. 세율 6% 구간이면 5,990원, 24% 구간이면 23,962원 줄어요. 실질 부담은 연 84,864원 안팎이고, 고용보험 2.0%까지 시행되면 연 135,840원을 더 내고 세금은 20,376원 줄어요. 회사 연말정산에서 자동 반영돼요.</p>
+
+<h2>오늘(12월 26일) 확인할 체크리스트</h2>
+<div class="pc-check">
+<p>1월 급여명세서 받기 전에 확인하세요</p>
+<ul>
+<li>1월 급여명세서 국민연금이 월 보수의 5.0%인지(300만 원이면 150,000원)</li>
+<li>장기요양보험료가 14,990원으로 올랐는지</li>
+<li>고용보험이 27,000원이면 현행 0.9%, 30,000원이면 인상안 1.0%</li>
+<li>내 기준소득월액이 659만 원 상한을 넘는지</li>
+<li>지역가입자는 1월 고지서에서 국민연금·건강보험·장기요양이 함께 오르는지</li>
+<li>2026년에 월급이 올랐다면 2027년 4월 건강보험료 정산액 확인</li>
+<li>2027년 7월 국민연금 정기결정 고지서 확인</li>
+<li>연말정산 소득공제에 국민연금·건강보험·장기요양 보험료가 들어갔는지</li>
+</ul>
+</div>
+
+<h2>자주 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<div class="q">Q. 내년 1월 급여명세서에서 뭐가 달라지나요?</div><p>A. 국민연금이 4.75%에서 5.0%로 올라요. 월 300만 원이면 142,500원이 150,000원으로 7,500원 늘어요. 장기요양보험료도 14,170원에서 14,990원으로 820원 늘고요. 건강보험료는 7.19% 그대로라 107,850원, 고용보험은 아직 0.9%라 27,000원이에요. 합치면 291,520원에서 299,840원, 한 달에 8,320원, 1년이면 9만 9,840원 더 빠져요.</p>
+<div class="q">Q. 고용보험료 2%로 오른다던데 지금 급여에서 떼나요?</div><p>A. 아직 아니에요. 1.8%에서 2.0%로 올리는 시행령 개정안은 2026년 9월 22일 입법예고만 마쳤고, 12월 26일 현재 국무회의 의결과 공포 전이에요. 급여명세서에 고용보험이 월 보수 300만 원 기준 27,000원(0.9%)으로 찍히면 현행이고, 30,000원(1.0%)으로 찍히면 인상안이 적용된 거예요.</p>
+<div class="q">Q. 지역가입자나 프리랜서는 왜 더 많이 내나요?</div><p>A. 직장인은 국민연금·건강보험·장기요양을 사업주와 절반씩 나눠 내지만 지역가입자와 프리랜서는 전액 본인이 내요. 소득월액 300만 원 기준으로 보면 직장인은 한 달 8,320원, 지역가입자는 16,640원이 올라 정확히 2배예요. 국민연금은 기준소득월액 상한 659만 원(2026년 7월~2027년 6월)이 있어서 그보다 많이 벌어도 연금 보험료 인상분은 월 16,470원에서 멈춰요.</p>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-26-evening/action.jpg" alt="사무실 책상에서 급여명세서를 돋보기로 들여다보는 직장인, 체크박스가 있는 메모지, 노트북의 상승 화살표 그래프, 동전 더미, 우산·방패·하트·동전병 아이콘이 떠 있는 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:16px 0 4px;">
+<p class="pc-cap">1월 급여명세서에서 국민연금 5.0%, 장기요양 0.9994%, 고용보험 0.9% 여부를 먼저 확인한다. 그림은 돈되는 노트 제작.</p>
+
+<div class="pc-links">
+<strong>함께 보면 좋은 글</strong>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-4-insurance-rate-hike-jan.html">같은 주제를 숫자·표로 정리한 Blogger 글 — 2027년 4대보험 인상, 월급 300만 원 연 10만 원 더 뺀다</a></li>
+<li><a href="https://mystory20808.tistory.com/16">2027 연봉 실수령액, 식대 20만원 있고 없고 2만 7천원</a> — 2027년 연봉별 실수령액</li>
+<li><a href="https://mystory20808.tistory.com/21">2027년 월급명세서, 국민연금만 오른 줄 알았는데</a> — 1월 급여명세서에서 달라지는 항목</li>
+<li><a href="https://mystory20808.tistory.com/44">퇴직 후 건보료 22만원, 임의계속가입 놓치면 360만원 손해</a> — 건강보험료와 피부양자 기준</li>
+<li><a href="https://mystory20808.tistory.com/53">2027년 결혼세액공제 사라지나요? 31일 지나면 100만원 못 받아요</a></li>
+<li><a href="https://mystory20808.tistory.com/52">2027년 기름값 오르나요? 유류세 인하 31일 끝나면 122원 더 내요</a> · <a href="https://mystory20808.tistory.com/47">2027년 하이브리드차 개소세 감면 종료, 106만원 더 낸다</a></li>
+<li><a href="https://turtlepark88-lab.github.io/tax-calc/">2027년 4대보험·연말정산 계산기</a> · <a href="https://turtlepark88-lab.github.io/">계산기 5종 허브</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>확인한 자료</strong>
+<ul class="pc-src">
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EB%B2%95">국가법령정보센터 — 국민연금법(제88조·부칙 제4조)</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%B2%95">국민건강보험법</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9">국민건강보험법 시행령(제44조)</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%85%B8%EC%9D%B8%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EB%B3%B4%ED%97%98%EB%B2%95">노인장기요양보험법</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%85%B8%EC%9D%B8%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EB%B3%B4%ED%97%98%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9">노인장기요양보험법 시행령(제4조)</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%20%EB%B0%8F%20%EC%82%B0%EC%97%85%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EB%B3%B4%ED%97%98%EC%9D%98%20%EB%B3%B4%ED%97%98%EB%A3%8C%EC%A7%95%EC%88%98%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0">고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%20%EB%B0%8F%20%EC%82%B0%EC%97%85%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EB%B3%B4%ED%97%98%EC%9D%98%20%EB%B3%B4%ED%97%98%EB%A3%8C%EC%A7%95%EC%88%98%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9">같은 법 시행령(제12조)</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95">고용보험법</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95">소득세법(제51조의3·제52조)</a></li>
+<li><a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794935">정책브리핑 — 장기요양보험료율 0.9994% 확정(2026. 12. 22.)</a> · <a href="https://www.yna.co.kr/view/AKR20261221138500530">연합뉴스 2026. 12. 22.</a> · <a href="https://www.etoday.co.kr/news/view/2663614">이투데이 2026. 12. 22.</a> · <a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=03968806645681144">이데일리 2026. 12. 22.</a> · <a href="https://www.newsis.com/view/NISX20261222_0003918831">뉴시스 2026. 12. 22.</a> · <a href="https://www.mt.co.kr/policy/2026/12/22/2026122210071578108">머니투데이 2026. 12. 22.</a></li>
+<li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148971474">정책브리핑 — 2027년 건보료율 7.19% 동결(2026. 9. 8.)</a> · <a href="https://www.yna.co.kr/view/AKR20260908089851530">연합뉴스 2026. 9. 8.</a></li>
+<li><a href="https://nps.or.kr/pnsinfo/databbs/getOHAF0275M1Detail.do?pstId=LA202500000000030589">국민연금공단 — 국민연금법 일부개정법률 공포 안내</a> · <a href="https://www.nps.or.kr/pnsgdnc/newgdnc/getOHAE0001M1.do?menuId=MN24000897&amp;pstId=ZZ202600000000000147">국민연금공단 — 기준소득월액 상·하한액 조정 안내</a> · <a href="https://www.mohw.go.kr/menu.es?mid=a10714010100">보건복지부 — 가입대상 및 연금보험료</a></li>
+<li><a href="https://www.moleg.go.kr/lawinfo/makingInfo.mo?lawCd=2000000331294&amp;lawSeq=88792&amp;lawType=TYPE5&amp;mid=a10104010000">법제처 — 고용보험료징수법 시행령 개정안 입법예고(공고 제2026-450호)</a> · <a href="https://moel.go.kr/common/downloadFile.do?bbs_id=18&amp;bbs_seq=20260900688&amp;file_ext=pdf&amp;file_seq=20260901363">고용노동부 입법예고 원문(PDF)</a> · <a href="https://lawble.me/items/108273">노인장기요양보험법 시행령 개정안 입법예고(공고 제2026-846호)</a></li>
+<li><a href="https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?articleNo=10945802&amp;mode=view">국민건강보험 — 연말정산내역 조회 안내</a> · <a href="https://www.4insure.or.kr/ptl/totalinfo/tab01/page04.html">4대 사회보험 제도 안내</a> · <a href="https://www.jejutwn.com/news/article.html?no=465831">제주타운 2026. 12. 23.</a> · <a href="https://silsok-note.com/four-insurances-rates-2027/">실속노트 2026. 12. 24.</a></li>
+</ul>
+</div>
+<div class="pc-notice">2026년 12월 26일 기준으로 2026년 12월 26일 오후까지 확인한 법령·정부 발표·보도로 정리한 일반 안내예요. 국민연금 10.0%와 건강보험 7.19% 동결은 확정이고, 장기요양 0.9994%는 12월 22일 국무회의 의결 후 12월 26일 현재 공포 전, 고용보험 2.0%는 입법예고 후 공포 전인 추진안이에요. 금액은 가정에 따른 단순 계산이라 실제 급여명세서와 원 단위에서 다를 수 있어요.</div>
+<p class="pc-meta">2026년 12월 26일 기준 · 2026년 12월 26일 오후까지 확인 · 국민연금법 제88조·부칙 제4조 · 노인장기요양보험법 시행령 제4조 · 고용보험료징수법 시행령 제12조 · 돈되는 노트</p>
+</div>
