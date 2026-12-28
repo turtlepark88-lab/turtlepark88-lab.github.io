@@ -1,0 +1,258 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 28일 기준 · 2026년 12월 28일 확인 · 상속세 및 증여세법 제83조 제2항(2027년 1월 1일 시행) · 돈되는 노트</p>
+<p>내년 1월 1일부터 국세청이 상속세·증여세를 조사할 때 거래소에 코인 거래 내역을 한꺼번에 요청할 수 있게 됐어요. 2026년 12월 22일 공포된 상속세 및 증여세법 개정(법률 제22150호)이 제83조 제2항과 제84조 제4호를 새로 넣었어요. 거래소는 요청받은 자료를 바로 제출해야 하고요.</p>
+<p>이 소식만 보면 '코인 세금이 2027년부터 시작되는 건가?' 싶은데, 매매차익에 붙는 소득세는 2029년 1월 1일로 2년 미뤄졌어요(소득세법 법률 제22151호). 반대로 상속·증여세는 2022년부터 이미 코인을 과세 대상으로 보고 있었고요. 이번에 바뀐 건 그 상속·증여세 조사에서 거래소 자료를 한 번에 모아볼 수 있는 길이 열렸다는 점이에요.</p>
+<p>그래서 오늘은 ① 2027년 1월 1일부터 달라지는 점, ② 매매차익 세금과 뭐가 다른지, ③ 부모님한테 코인을 받으면 세금이 얼마인지, ④ 신고 기한을 놓치면 얼마를 더 내는지를 순서대로 정리해 드릴게요.</p>
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>2027년 1월 1일부터 국세청이 거래소(가상자산사업자)에 코인 과세자료를 일괄 조회하고 질문·조사할 수 있어요.</strong> 근거는 상증세법 제83조 제2항·제84조 제4호 신설(법률 제22150호)이에요.</li>
+<li><strong>상속·증여세는 2022년부터 이미 과세 중이에요.</strong> 국세청 고시 거래소 5곳의 평가기준일 전후 1개월 일평균가액 평균으로 평가하고, 세율은 10~50% 누진, 신고는 상속 6개월·증여 3개월이에요.</li>
+<li><strong>매매차익 소득세(250만 원 공제 후 22%)가 2029년으로 유예됐어도 상속·증여세는 그대로예요.</strong> 10년 안에 받은 증여는 합산되고, 부모가 성년 자녀에게 1억 원어치 코인을 주면 485만 원, 신고를 안 하면 600만 원부터 내요.</li>
+</ol>
+</div>
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>2027년 1월 1일, 거래소가 국세청에 코인 내역을 보여주게 돼요</li>
+<li>매매차익 세금은 2029년인데, 상속·증여세는 왜 2027년이죠?</li>
+<li>누구 코인이 조회되나요?</li>
+<li>거래소도 질문·조사 대상에 들어갔어요</li>
+<li>코인 상속·증여세, 원래 내고 있었어요</li>
+<li>코인은 어떤 가격으로 평가하나요?</li>
+<li>부모가 자녀에게 코인 1억 원어치 주면 세금은?</li>
+<li>배우자·자녀가 물려받으면 세금이 얼마예요?</li>
+<li>신고 기한을 놓치면 20%가 더 붙어요</li>
+<li>문의·조사 들어오면 이렇게 대응하세요</li>
+<li>2027년 전에 챙겨볼 체크리스트</li>
+<li>자주 묻는 질문 3가지</li>
+</ol>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-28-evening/cover.jpg" alt="눈 내리는 겨울 밤 책상 위 스마트폰의 가상자산 차트와 동전 모양 토큰, 상속 문서와 돋보기, 원장 노트, 창밖의 눈 덮인 도시 풍경을 그린 수채 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">2027년 1월 1일부터 국세청이 상속·증여세 조사에서 거래소 자료를 한꺼번에 요청할 수 있어요. 그림은 돈되는 노트 제작.</p>
+
+<h2>2027년 1월 1일, 거래소가 국세청에 코인 내역을 보여주게 돼요</h2>
+<p>바뀌는 조항은 두 개예요. 상속세 및 증여세법 제83조 제2항은 국세청장이 세무서장등이 제76조에 따른 상속세·증여세를 결정하거나 경정하기 위해 조사할 때 가상자산사업자에게 가상자산 과세자료를 일괄 조회할 수 있게 했어요. 제84조 제4호는 세무공무원의 질문·조사 대상에 가상자산사업자를 추가했고요. 조항 제목도 '(금융재산 일괄 조회)'에서 '(금융재산 등 일괄 조회)'로 바뀌었어요.</p>
+<p>이 법은 2026년 12월 2일 국회 본회의를 통과해 12월 22일 공포됐고, 부칙 제1조에 따라 2027년 1월 1일부터 시행돼요. 국세청은 조회할 때 인적사항·사용 목적·요구 자료 내용을 적은 문서로 요청해야 하고(제83조 제4항), 거래소는 지체 없이 제출해야 해요(제83조 제3항). 말로 슥 물어보는 게 아니라 서면으로 남는 절차라는 뜻이에요.</p>
+<p>여기서 가상자산사업자는 가상자산 이용자 보호 등에 관한 법률 제2조 제2호가 정한 곳이에요. 코인 매매, 코인끼리 교환, 이전, 보관·관리, 중개·알선을 영업으로 하는 사업자이고, 특정금융정보법 제7조에 따라 금융정보분석원에 신고가 수리돼야 해요. 업비트·빗썸·코빗·코인원·고팍스 같은 원화 거래소가 대표적이고, 보관·관리업자나 중개업자도 해당될 수 있어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>항목</th><th>2026년까지</th><th>2027년 1월 1일부터</th></tr>
+<tr><td class="h">일괄 조회 기관</td><td>금융회사</td><td class="warn">금융회사 + 가상자산사업자</td></tr>
+<tr><td class="h">조회 자료</td><td>금융재산 과세자료</td><td class="warn">금융재산 + 가상자산 과세자료</td></tr>
+<tr><td class="h">제출 의무</td><td>금융회사등의 장</td><td>금융회사등의 장 또는 가상자산사업자</td></tr>
+<tr><td class="h">질문·조사 대상</td><td>납세의무자·거래상대방 등</td><td class="warn">위 대상 + 가상자산사업자</td></tr>
+</table></div>
+<p class="pc-cap">상속세 및 증여세법 제83조 제2항·제84조 제4호(법률 제22150호, 2027. 1. 1. 시행).</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-28-evening/chart1.png" alt="가로 타임라인 — 2022년 상속·증여세 과세 시작, 2026년 12월 22일 법률 공포, 2027년 1월 1일 거래소 일괄조회·질문조사 시행과 가명자료 제출 시작, 2028년 12월 31일 의제취득가액 기준일, 2029년 1월 1일 매매·대여 소득 과세 시행, 2029년 6월 30일 준비 자료 파기" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">상속·증여세는 2027년 조회, 매매차익 과세는 2029년 시작이에요. 돈되는 노트 제작.</p>
+
+<h2>매매차익 세금은 2029년인데, 상속·증여세는 왜 2027년이죠?</h2>
+<p>가장 많이 헷갈리는 지점이에요. 2026년 12월 22일 공포된 소득세법 개정(법률 제22151호)으로 가상자산 양도·대여 소득 과세는 2027년 1월 1일에서 2029년 1월 1일로 2년 미뤄졌어요. 2020년에 도입된 뒤 네 번째 유예예요. 기본공제 250만 원, 세율 20%에 개인지방소득세 2%를 더한 22% 구조는 그대로이고요.</p>
+<p>대신 유예 기간이 그냥 비어 있는 건 아니에요. 결손금 3년 이월공제(제46조의3)가 새로 생겨서 2029년 이후에 난 손실부터 넘길 수 있고, 2029년 1월 1일 전부터 들고 있던 코인의 취득가액은 2028년 12월 31일 시가와 실제 취득가액 중 큰 금액으로 정해요(제37조 제5항). 이 기준일이 바뀐 것도 눈여겨봐요. 거래소 자료 제출은 오히려 앞당겨져서 2027년 1월 1일부터 시작해요.</p>
+<p>정리하면 이래요. 이번에 확정된 건 상속·증여세 조사 때 쓸 수 있는 거래소 일괄 조회·질문·조사권이에요. 소득세법 제164조의4 제1항이 거래소에 자료 제출을 요구하는데, 2027년 1월 1일부터 2028년 12월 31일까지의 거래분은 가명처리한 준비 자료로 반기마다 내요. 국세청은 이 자료를 과세 준비 외 목적으로 쓰지 못하고 2029년 6월 30일까지 파기해야 해요. 이 기간에는 미제출 제재도 적용되지 않고요(부칙 제12조). 반면 상속·증여세는 2022년 1월 1일부터 이미 과세 중이고, 이번 상증세법 개정으로 2027년 1월 1일부터 거래소 일괄 조회와 질문·조사권이 열린 거예요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>구분</th><th>매매·대여 소득세</th><th>상속·증여세</th></tr>
+<tr><td class="h">어떤 세금</td><td class="l">코인을 팔거나 빌려줘서 생긴 차익</td><td class="l">코인을 물려받거나 증여받은 재산</td></tr>
+<tr><td class="h">과세 시작</td><td class="l">2029년 1월 1일(2년 유예)</td><td class="l">2022년 1월 1일부터 과세 중</td></tr>
+<tr><td class="h">세율·공제</td><td class="l">250만 원 공제 후 22%(지방세 포함)</td><td class="l">10~50% 누진, 지방소득세 없음</td></tr>
+<tr><td class="h">자료 제출</td><td class="l">거래소 가명자료 2027년 1월 1일부터</td><td class="l">거래소 일괄 조회 2027년 1월 1일부터</td></tr>
+</table></div>
+<p class="pc-cap">소득세법 제164조의4·부칙 제12조(법률 제22151호), 상속세 및 증여세법 제83조 제2항(법률 제22150호).</p>
+<p>참고로 개인지방소득세 2%의 시행일을 2029년으로 맞추는 지방세법 개정안은 2026년 12월 21일 국회 행정안전위원회를 통과한 것으로 보도됐어요. 본회의 의결 여부는 12월 28일 기준으로 확인하지 못했으니 나중에 다시 확인해 보세요.</p>
+
+<h2>누구 코인이 조회되나요?</h2>
+<p>조회 대상은 제83조 제1항 각 호에 해당하는 사람이에요. 첫째는 직업·연령·재산 상태·소득신고 상황 등으로 볼 때 상속세·증여세 탈루 혐의가 있다고 인정되는 사람이고, 둘째는 국세청이 납세자별 재산 과세자료를 관리하는 상속인·피상속인·증여자·수증자예요(제85조 제1항).</p>
+<p>그래서 돌아가신 부모님 계정만 들여다보는 게 아니에요. 상속인이나 코인을 받은 자녀 본인의 거래소 계정도 조회 범위에 들어갈 수 있어요. 자녀가 부모에게서 받은 코인을 다른 거래소로 옮기거나 현금화한 내역도 거래내역과 잔고 자료에 함께 남아요. 부칙에 별도 적용례가 없어서 2026년에 이뤄진 상속·증여도 2027년 이후 조사분부터 조회 대상이 될 수 있고요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>대상</th><th>어떤 사람인가요?</th></tr>
+<tr><td class="h">탈루 혐의자</td><td class="l">직업·연령·재산·소득신고 상황 등으로 상속·증여세 탈루 혐의가 인정되는 사람</td></tr>
+<tr><td class="h">상속인·피상속인</td><td class="l">국세청이 재산 과세자료를 관리하는 상속인과 사망한 피상속인</td></tr>
+<tr><td class="h">증여자·수증자</td><td class="l">코인을 준 사람과 받은 사람</td></tr>
+</table></div>
+<p class="pc-cap">상속세 및 증여세법 제83조 제1항·제2항, 제85조 제1항.</p>
+
+<h2>거래소도 질문·조사 대상에 들어갔어요</h2>
+<p>제84조는 세무공무원이 상속세·증여세 조사와 직무 수행에 필요한 경우 질문하거나 장부·서류를 조사하거나 제출을 명할 수 있는 대상을 정해요. 기존에는 납세의무자, 재산을 주고받은 관계의 사람, 지급명세서 제출 의무자가 들어 있었고, 이번에 제4호로 가상자산사업자가 새로 붙었어요.</p>
+<p>이 조항 덕분에 국세청은 일괄 조회로 받은 자료가 부족하면 거래소에 직접 질문하거나 장부·서류를 조사할 수 있어요. 계정의 실제 이용자, 지갑 주소, 입출금 경로, 거래 후 잔고 같은 걸 바로 요구할 수 있는 거죠. 다만 직무 수행에 필요한 범위로 한정되고, 권한 남용 금지 조항이 뒤에 붙어 있어요.</p>
+<p>국회 대안 설명에 따르면 그동안은 거래소별로 개별 자료를 요청해야 했던 걸 한 번에 모을 수 있게 한 거예요. 국내 신고 사업자라면 피상속인이 여러 거래소를 썼더라도 자료가 한꺼번에 모일 수 있고, 상속인이 몰랐던 계정이 조사 과정에서 드러날 수도 있어요.</p>
+
+<h2>코인 상속·증여세, 원래 내고 있었어요</h2>
+<p>많이들 '2027년부터 코인에도 세금이 붙는다'고 오해하는데, 상속·증여세는 2022년 1월 1일부터 이미 과세 대상이었어요. 상증세법 제60조 제1항 제2호가 가상자산의 시가를 제65조 제2항의 평가 방법으로 평가한 가액으로 본다고 정하고, 시행령 제60조 제2항이 구체적인 방법을 정하고 있어요. 2020년 12월 22일에 평가 근거가 생겼고, 2022년 1월 1일부터 실제로 적용됐어요.</p>
+<p>국세청은 2021년 12월 28일 안내에서 가상자산을 상속·증여받는 경우 기타소득 과세와 관계없이 이전부터 상속세·증여세 과세대상이고 2022년부터 평가액 산정 방법이 시행된다고 밝혔어요. 이번 개정은 과세 대상이 새로 생긴 게 아니라, 그 조사 단계에서 거래소 자료를 한꺼번에 조회할 수 있는 절차가 더해진 거예요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>시점</th><th>무슨 일이 있었나요?</th></tr>
+<tr><td class="h">2022년 1월 1일</td><td class="l">가상자산 상속·증여세 평가·과세 시작</td></tr>
+<tr><td class="h">2024년 12월 28일</td><td class="l">국세청 고시 사업자 5곳으로 개정(스트리미 추가)</td></tr>
+<tr><td class="h">2026년 12월 22일</td><td class="l">상증세법 개정(법률 제22150호) 공포</td></tr>
+<tr><td class="h">2027년 1월 1일</td><td class="warn">거래소 일괄 조회·질문·조사권 시작</td></tr>
+</table></div>
+<p class="pc-cap">상속세 및 증여세법 제60조·제65조, 같은 법 시행령 제60조 제2항, 국세청고시 제2024-37호.</p>
+
+<h2>코인은 어떤 가격으로 평가하나요?</h2>
+<p>평가기준일은 상속개시일 또는 증여일이에요. 국세청장이 고시하는 거래소에서 거래되는 코인은 평가기준일 전·이후 각 1개월 동안 그 거래소가 공시하는 일평균가액을 평균한 금액으로 평가해요(시행령 제60조 제2항 제1호). 고시 사업자는 두나무(업비트), 빗썸코리아(빗썸), 코빗, 코인원, 스트리미(고팍스) 다섯 곳이고, 스트리미는 2025년 1월 1일부터 들어갔어요.</p>
+<p>일평균가액은 그날 0시부터 24시까지의 총 거래대금을 총 거래수량으로 나눈 금액이에요. 여러 거래소에서 거래되는 코인이면 거래소별 일평균가액을 먼저 평균한 다음, 그 값을 전후 한 달 동안 다시 평균해요. 홈택스의 '가상자산 일평균가격 조회' 화면에서 코인 종류와 평가기준일을 넣어 확인할 수 있어요.</p>
+<p>예를 들어 증여일 전후 한 달 평균가가 코인 1개당 5,000만 원이면 0.5개는 2,500만 원으로 평가돼요. 이 방법으로 나온 금액이 시가로 인정되기 때문에, 그날 최저가나 해외거래소 시세로 바꿔 신고할 수는 없어요. 고시 거래소 다섯 곳에서 거래되지 않는 코인은 다른 사업자가 공시한 거래일 일평균가액이나 종료 시각 시세 등 합리적인 가액으로 평가해요(같은 항 제2호).</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>어디서 거래되나요?</th><th>평가 방법</th></tr>
+<tr><td class="h">국세청 고시 5개 거래소</td><td class="l">평가기준일 전후 각 1개월 일평균가액의 평균</td></tr>
+<tr><td class="h">여러 고시 거래소에 상장</td><td class="l">거래소별 일평균가액을 먼저 평균한 뒤 기간 평균</td></tr>
+<tr><td class="h">그 외 코인</td><td class="l">거래일 일평균가액·종료 시각 시세 등 합리적 가액</td></tr>
+</table></div>
+<p class="pc-cap">상속세 및 증여세법 시행령 제60조 제2항, 국세청고시 제2024-37호(2024. 12. 28. 시행).</p>
+<p>해설에 따르면 보관 장소가 아니라 그 코인이 거래되는 거래소가 기준이에요. 개인지갑이나 해외거래소에 있던 코인이라도 고시 거래소 다섯 곳 중 한 곳에서 거래되는 종목이면 전후 한 달 평균가로 평가해요.</p>
+
+<h2>부모가 자녀에게 코인 1억 원어치 주면 세금은?</h2>
+<p>부모가 성년 자녀에게 코인을 한 번에 줄 때는 직계존속 증여재산공제 5,000만 원이 빠져요(제53조 제2호). 1억 원이면 과세표준이 5,000만 원이고, 1억 원 이하 구간 세율 10%를 적용해 산출세액이 500만 원 나와요. 기한 안에 신고하면 신고세액공제 3%인 15만 원을 빼서 485만 원이 돼요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>증여 금액</th><th>과세표준</th><th>산출세액</th><th>신고 시 납부세액</th></tr>
+<tr><td class="h">1억 원</td><td>5,000만 원</td><td>500만 원</td><td class="ok">485만 원</td></tr>
+<tr><td class="h">2억 원</td><td>1억 5,000만 원</td><td>2,000만 원</td><td class="ok">1,940만 원</td></tr>
+<tr><td class="h">5억 원</td><td>4억 5,000만 원</td><td>8,000만 원</td><td class="ok">7,760만 원</td></tr>
+<tr><td class="h">10억 원</td><td>9억 5,000만 원</td><td>2억 2,500만 원</td><td class="ok">2억 1,825만 원</td></tr>
+</table></div>
+<p class="pc-cap">증여재산공제 5,000만 원, 10년 내 다른 증여 없음, 기한 내 신고·신고세액공제 3% 반영. 5억 원은 4.5억 × 20% − 1,000만 = 8,000만 원, 10억 원은 9.5억 × 30% − 6,000만 = 2억 2,500만 원.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-28-evening/chart2.png" alt="묶은 막대그래프 — 부모가 성년 자녀에게 코인을 증여할 때 1억·2억·5억·10억 원별 신고 시 증여세와 무신고(가산세 20%)·부정무신고(가산세 40%) 세부담. 1억 원 485만·600만·700만 원, 5억 원 7,760만·9,600만·1억 1,200만 원, 10억 원 2억 1,825만·2억 7,000만·3억 1,500만 원" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">신고하느냐 마느냐에 따라 1억 원 기준 485만 원과 600만 원으로 갈려요. 돈되는 노트 제작.</p>
+<p>여기서 10년 합산을 꼭 기억해 두세요. 자녀가 5년 전에 부모에게서 3,000만 원을 이미 받았다면 직계존속 공제 5,000만 원 중 남은 한도는 2,000만 원이에요. 이 상태에서 코인을 더 받으면 2,000만 원만 공제돼요. 배우자에게서 받으면 6억 원, 4촌 이내 혈족·3촌 이내 인척에게서 받으면 1,000만 원까지 공제되고, 혼인·출산 때는 1억 원을 따로 더 공제받을 수 있어요(제53조의2).</p>
+
+<h2>배우자·자녀가 물려받으면 세금이 얼마예요?</h2>
+<p>상속세는 상속재산에서 공제를 뺀 과세표준에 10~50% 누진세율을 매겨요. 제26조가 정한 세율은 1억 원 이하 10%, 5억 원 이하 20%, 10억 원 이하 30%, 30억 원 이하 40%, 30억 원 초과 50%이고, 증여세도 제56조가 같은 제26조 세율을 적용해요. 과세표준에 세율을 곱한 뒤 누진공제액(1,000만 원·6,000만 원·1억 6,000만 원·4억 6,000만 원)을 빼요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>과세표준</th><th>세율</th><th>누진공제액</th></tr>
+<tr><td class="h">1억 원 이하</td><td>10%</td><td>없음</td></tr>
+<tr><td class="h">1억 원 초과 5억 원 이하</td><td>20%</td><td>1,000만 원</td></tr>
+<tr><td class="h">5억 원 초과 10억 원 이하</td><td>30%</td><td>6,000만 원</td></tr>
+<tr><td class="h">10억 원 초과 30억 원 이하</td><td>40%</td><td>1억 6,000만 원</td></tr>
+<tr><td class="h">30억 원 초과</td><td>50%</td><td>4억 6,000만 원</td></tr>
+</table></div>
+<p class="pc-cap">상속세 및 증여세법 제26조·제56조.</p>
+<p>공제는 기초공제 2억 원과 인적공제를 합친 금액, 또는 일괄공제 5억 원 중 큰 금액을 먼저 빼요(제18조~제21조). 배우자가 있으면 실제 상속받은 금액을 한도로 최대 30억 원까지 배우자 상속공제가 되고, 받은 금액이 없거나 5억 원 미만이면 5억 원을 공제해요(제19조). 금융재산 상속공제(제22조)는 순금융재산이 2,000만 원을 넘으면 그 가액의 20% 또는 2,000만 원 중 큰 금액(최대 2억 원)이고요.</p>
+<p>계산을 쉽게 하려고 배우자 없이 자녀 한 명이 코인만 물려받고 다른 재산·채무가 없다고 가정했어요. 일괄공제 5억 원을 빼고, 기한 안에 신고해 3%를 공제받았어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>상속재산(코인)</th><th>과세표준</th><th>산출세액</th><th>납부세액</th></tr>
+<tr><td class="h">6억 원</td><td>1억 원</td><td>1,000만 원</td><td class="ok">970만 원</td></tr>
+<tr><td class="h">10억 원</td><td>5억 원</td><td>9,000만 원</td><td class="ok">8,730만 원</td></tr>
+<tr><td class="h">20억 원</td><td>15억 원</td><td>4억 4,000만 원</td><td class="ok">4억 2,680만 원</td></tr>
+</table></div>
+<p class="pc-cap">자녀 1명 단독 상속, 다른 재산·채무 없음. 20억 원은 과세표준 15억 원이 10억 초과 30억 이하 구간(40%)이라 15억 × 40% − 1억 6,000만 원 = 4억 4,000만 원.</p>
+<p>상속세 신고기한은 상속개시일이 속하는 달의 말일부터 6개월이고(제67조), 증여세는 증여일이 속하는 달의 말일부터 3개월이에요(제68조). 상속인이 10년 안에 받은 증여재산은 상속세 과세가액에 합산돼서, 부모가 미리 코인을 나눠줬더라도 10년 안이면 함께 계산돼요(제13조).</p>
+
+<h2>신고 기한을 놓치면 20%가 더 붙어요</h2>
+<p>기한을 넘기면 무신고 가산세 20%가 붙어요. 부정행위로 숨긴 경우에는 40%예요(국세기본법 제47조의2). 일부만 적게 신고하면 과소신고 가산세 10%(부정이면 40%)가 붙고, 납부가 늦어지면 하루 0.022%의 납부지연가산세가 날마다 더해져요(제47조의4). 기한 내에 신고할 때 받는 신고세액공제 3%도 놓쳐요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>구분</th><th>비율</th><th>근거</th></tr>
+<tr><td class="h">무신고</td><td class="warn">20%</td><td>국세기본법 제47조의2</td></tr>
+<tr><td class="h">부정 무신고</td><td class="warn">40%</td><td>국세기본법 제47조의2</td></tr>
+<tr><td class="h">과소신고</td><td>10%</td><td>국세기본법 제47조의3</td></tr>
+<tr><td class="h">납부지연</td><td>하루 0.022%</td><td>국세기본법 제47조의4</td></tr>
+<tr><td class="h">신고세액공제</td><td class="ok">3%</td><td>상증세법 제69조</td></tr>
+</table></div>
+<p class="pc-cap">상속세 및 증여세법 제69조, 국세기본법 제47조의2~제47조의4.</p>
+<p>1억 원어치 코인을 증여받고 신고를 안 하면 산출세액 500만 원에 20%인 100만 원이 붙어 600만 원이 돼요. 부정행위면 40%인 200만 원이 붙어 700만 원이고요. 여기에 납부지연가산세가 별도로 붙어서, 하루 1,100원씩 1년이면 40만 1,500원이 더해져요. 기한 후 신고를 해도 무신고 가산세는 줄지 않아요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>증여 금액</th><th>기한 내 신고</th><th>무신고</th><th>부정 무신고</th></tr>
+<tr><td class="h">1억 원</td><td>485만 원</td><td class="warn">600만 원</td><td class="warn">700만 원</td></tr>
+<tr><td class="h">2억 원</td><td>1,940만 원</td><td class="warn">2,400만 원</td><td class="warn">2,800만 원</td></tr>
+<tr><td class="h">5억 원</td><td>7,760만 원</td><td class="warn">9,600만 원</td><td class="warn">1억 1,200만 원</td></tr>
+<tr><td class="h">10억 원</td><td>2억 1,825만 원</td><td class="warn">2억 7,000만 원</td><td class="warn">3억 1,500만 원</td></tr>
+</table></div>
+<p class="pc-cap">부모(직계존속)→성년 자녀, 10년 내 다른 증여 없음 가정. 납부지연가산세는 별도.</p>
+
+<h2>문의·조사 들어오면 이렇게 대응하세요</h2>
+<p>국세청이 일괄 조회로 자료를 확보하면 어떤 계정이 있고 어디로 얼마가 옮겨졌는지가 이미 정리된 상태예요. 숨기기보다는 거래소별 거래내역·평균단가·출금 내역·증여 시점 자료를 정리해서 소명하는 쪽이 안전해요.</p>
+<p>상속세·증여세 부과제척기간은 원칙적으로 10년이고, 신고를 안 했거나 부정행위·거짓신고·누락신고가 있으면 15년이에요(국세기본법 제26조의2 제4항). 몇 년 전 상속·증여도 조사 대상이 될 수 있는 이유예요. 이미 신고했는데 거래소 계정 하나를 빠뜨렸다면 수정신고나 기한 후 신고를 검토해 보세요. 자발적으로 고치면 가산세가 줄어드는 경우가 있어요.</p>
+<p>해외거래소나 개인지갑에 있던 코인은 국내 거래소 일괄 조회에 바로 잡히지 않아요. 다만 신고 대상인 건 같고, 출금 기록과 입출금 자료로 소명을 요구받을 수 있어요. 평가는 보관 장소가 아니라 종목이 고시 거래소에서 거래되는지로 정해진다는 점도 함께 기억해 두세요.</p>
+
+<h2>2027년 전에 챙겨볼 체크리스트</h2>
+<div class="pc-check">
+<p>지금 해두면 좋은 것</p>
+<ul>
+<li>거래소별 코인 잔고·평균단가·거래내역 캡처와 거래명세서 저장</li>
+<li>상속개시일·증여일 전후 한 달 일평균가액을 홈택스에서 확인</li>
+<li>상속재산 목록에 거래소 코인·예치금 빠짐없이 적기</li>
+<li>10년 안 증여재산과 남은 공제 한도 확인</li>
+<li>상속 6개월·증여 3개월 신고기한 달력에 표시</li>
+<li>신고 후에도 숨은 거래소 계정·지갑이 없는지 점검</li>
+<li>사망 직전 매도·출금·가족 계정 이체 내역 정리</li>
+<li>누락 발견 시 수정신고·기한 후 신고 검토</li>
+<li>신고세액공제 3% 받았는지 확인</li>
+<li>국세청 고시 사업자·시행령 변경 여부 다시 확인</li>
+</ul>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-28-evening/action.jpg" alt="나무 책상 위 체크리스트 클립보드와 빈 체크박스, 금속 하드웨어 월렛과 열쇠, 동전 더미와 파란색 코인 토큰, 붉은 봉인이 찍힌 봉투, 만년필과 계산기, 창밖 눈 내리는 밤 풍경을 그린 수채 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">2027년 전에 챙겨둘 것들을 한 장으로 정리했어요. 그림은 돈되는 노트 제작.</p>
+<div class="pc-notice">이 글은 2026년 12월 28일 기준 상속세 및 증여세법(법률 제22150호)·소득세법(법률 제22151호)·상속세 및 증여세법 시행령(대통령령 제36741호)·가상자산 이용자 보호 등에 관한 법률·국세기본법을 확인해 쓴 일반 안내예요. 세금 금액은 관계와 증여재산을 단순화한 예시이고 개인 상황에 따라 달라져요. 개별 사안은 세무서나 세무사에게 확인해 보세요.</div>
+
+<h2>자주 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<div class="q">Q. 2027년부터 국세청이 제 코인 지갑을 실시간으로 들여다보나요?</div><p>A. 아니에요. 국세청이 상속세·증여세를 결정하거나 경정하기 위해 조사할 때 거래소(가상자산사업자)에 과세자료를 한꺼번에 요청할 수 있게 된 거예요(제83조 제2항). 상시로 개인지갑을 추적하는 게 아니고, 조사가 필요한 경우에 문서로 요청해요. 다만 그 한 번의 요청으로 여러 거래소의 거래내역과 잔고가 한꺼번에 모일 수 있어요.</p>
+<div class="q">Q. 코인 매매차익 세금은 2027년부터 내나요?</div><p>A. 아니에요. 2026년 12월 22일 공포된 소득세법(법률 제22151호)으로 매매·대여 소득 과세는 2029년 1월 1일로 2년 유예됐어요. 연 250만 원 공제 후 22%(지방소득세 포함)는 그대로이고, 2029년 이후 손실부터 3년 이월공제가 돼요. 대신 상속·증여세는 2022년부터 이미 과세 중이고, 거래소의 가명처리 자료 제출은 2027년 1월 1일부터 시작돼요.</p>
+<div class="q">Q. 부모님한테서 코인을 물려받거나 받으면 세금이 얼마예요?</div><p>A. 부모가 성년 자녀에게 코인 1억 원어치를 증여하면 증여재산공제 5,000만 원을 빼고 500만 원이 나와요. 기한 안에 신고하면 3%를 공제받아 485만 원이고요. 신고하지 않으면 600만 원부터 시작하고, 부정행위면 700만 원이에요. 상속은 자녀 한 명이 혼자 받고 다른 재산이 없다면 5억 원까지는 일괄공제로 세금이 0원인 경우가 많아요.</p>
+</div>
+
+<div class="pc-links">
+<strong>함께 보면 좋은 글</strong>
+<ul>
+<li><a href="https://mystory20808.tistory.com/57">2027년 땅 팔아야 하나요? 2028년 비사업용 토지 세금 2배 돼요</a></li>
+<li><a href="https://mystory20808.tistory.com/56">2027년 주담대 이자공제 실거주 필수? 31일 전 대출은 3년 유예</a></li>
+<li><a href="https://mystory20808.tistory.com/53">2027년 결혼세액공제 사라지나요? 31일 지나면 100만원 못 받아요</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2028-non-business-land-tax-double.html">Blogger — 2028년 비사업용 토지 양도세 2배 폭탄, 장특공 30%→0%</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-crypto-inheritance-nts-lookup.html">Blogger 같은 글 — 2027년 코인 상속·증여 털린다, 국세청 일괄조회 1월 시행</a></li>
+<li><a href="https://turtlepark88-lab.github.io/tax-calc/">3호 연말정산 절세 계산기</a> · <a href="https://turtlepark88-lab.github.io/">허브</a></li>
+</ul>
+</div>
+
+<div class="pc-links">
+<strong>확인한 자료 — 국가법령정보센터·국세청 원문</strong>
+<ul class="pc-src">
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95">상속세 및 증여세법(제60조·제65조·제83조·제84조)</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9">상속세 및 증여세법 시행령(제60조 제2항)</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0%20%EC%9D%B4%EC%9A%A9%EC%9E%90%20%EB%B3%B4%ED%98%B8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0">가상자산 이용자 보호 등에 관한 법률(제2조)</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95">소득세법(제164조의4·제46조의3)</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95">국세기본법(제26조의2·제47조의2~제47조의4)</a></li>
+<li><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=292827">상속세 및 증여세법 일부개정법률(법률 제22150호) 공포문</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=292829">소득세법 일부개정법률(법률 제22151호) 공포문</a> · <a href="https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0%ED%8F%89%EA%B0%80%EB%A5%BC%EC%9C%84%ED%95%9C%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0%EC%82%AC%EC%97%85%EC%9E%90%EA%B3%A0%EC%8B%9C">국세청고시 제2024-37호(가상자산 평가를 위한 가상자산사업자 고시)</a></li>
+<li><a href="https://www.nts.go.kr/">국세청</a> · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238935&mi=40369">국세청 가상자산소득 과세제도</a> · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238937&mi=40372">국세청 가상자산사업자 거래자료 제출</a> · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7720&mi=2227">국세청 세율 안내</a> · <a href="https://www.smtax.co.kr/home/bbs/board.php?bo_table=notice&wr_id=59">삼성세무법인 안내(2026. 12. 28.)</a> · <a href="https://lexle.co.kr/guide/tax/coin-ilgwal-johoe-sangsok">허진영 변호사 해설(2026. 12. 22. 갱신)</a></li>
+</ul>
+</div>
+<p class="pc-meta">2026년 12월 28일 기준 · 2026년 12월 28일 확인 · 상속세 및 증여세법 제83조 제2항 · 돈되는 노트</p>
+</div>
