@@ -1,0 +1,218 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 29일 기준 · 2026년 12월 29일 오전 확인 · 조세특례제한법 제109조 제5항(2027년 1월 1일 시행) · 돈되는 노트</p>
+<p>전기차가 공장을 나오는 날이 내년으로 넘어가면 세금이 확 달라져요. 2026년 12월 22일 공포된 조세특례제한법 개정(법률 제22152호)으로 2027년 1월 1일부터 전기차 개별소비세 감면 한도가 300만 원에서 200만 원으로 줄어요. 6,000만 원대 차라면 국세만 143만 원이 더 붙고요.</p>
+<p>12월에 계약서에 도장을 찍었는지는 상관없어요. 차가 제조장이나 보세구역에서 나오는 '반출일'이 기준이거든요. 2026년에 공장을 나온 재고차는 1월에 받아도 300만 원 한도가 그대로 남아요.</p>
+<p>그리고 오늘 오후 2시에 전기차 취득세 감면 연장안(지방세특례제한법 대안, 의안 2224184)이 국회 본회의에 올라와요. 통과해서 31일까지 공포되면 2027년 취득세는 90만 원, 불발되면 0원이에요. 오늘은 내 차가 얼마나 더 내게 되는지, 딜러에게 무엇을 물어봐야 하는지를 순서대로 정리해 드릴게요.</p>
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>2027년 1월 1일 반출분부터 전기차 개소세 감면 한도가 300→200만 원, 2028년 100만 원, 2029년 0원이에요.</strong> 수소차는 400→300→150만 원, 2029년 0원이고요. 조세특례제한법 제109조(법률 제22152호)에 이미 적힌 확정 내용이에요.</li>
+<li><strong>6,000만 원 이상 차는 2027년 국세 143만 원, 2028년 286만 원, 2029년 429만 원을 더 내요.</strong> 개소세 100만 원에 교육세 30만 원, 부가세 13만 원이 붙어 1.43배가 돼요. 4,000만 원 이하 차는 2027년 0원, 5,000만 원 차는 71만 5,000원이에요.</li>
+<li><strong>오늘 본회의 취득세 연장이 통과해 31일까지 공포되면 2027년 최대 감면은 569만 원에서 376만 원, 불발되면 286만 원이 돼요.</strong> 6,000만 원 차 기준 실제 부담 증가는 통과 시 202만 1,000원, 불발 시 292만 1,000원이고요. 기준은 계약일이 아니라 반출일이에요.</li>
+</ol>
+</div>
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>2027년 1월 1일, 전기차 공장을 나온 날이 기준이에요</li>
+<li>전기차·수소차 감면 한도와 최대 감면액</li>
+<li>143만 원은 어떻게 나온 숫자인가요</li>
+<li>출고가별 2027년·2028년 국세 계산</li>
+<li>12월 계약·1월 반출과 재고차</li>
+<li>수소차는 2028년까지 한 번에 덜 줄어요</li>
+<li>오늘 본회의, 취득세 140만 원을 더하면</li>
+<li>국세와 지방세 확인 방법</li>
+<li>국내생산세액공제, 내 차값은 내려가나요</li>
+<li>딜러에게 꼭 물어볼 것 체크리스트</li>
+<li>서두르지 않아도 되는 분</li>
+<li>자주 묻는 질문 3가지</li>
+</ol>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-29-morning/cover.jpg" alt="눈 내리는 새해 첫날 전기차 충전소 옆에 세워진 전기자동차와 세금 계산서, 해가 바뀌는 달력, 동전 더미를 그린 수채 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">2027년 1월 1일 반출분부터 전기차 개별소비세 감면 한도가 300만 원에서 200만 원으로 줄어요. 그림은 돈되는 노트 제작.</p>
+
+<h2>2027년 1월 1일, 전기차 공장을 나온 날이 기준이에요</h2>
+<p>조세특례제한법 제109조 제5항은 2027년 1월 1일부터 12월 31일까지 제조장이나 보세구역에서 반출되는 전기차에 대해 개별소비세를 200만 원까지 깎아 준다고 정하고 있어요. 2028년 1월 1일부터 12월 31일까지는 100만 원까지로 줄고요. 적용기한은 제109조 제6항(전기차)과 제109조 제9항(수소차) 모두 2028년 12월 31일까지예요. 그래서 2029년 1월 1일부터는 감면이 없어요.</p>
+<p>이 법은 2026년 12월 2일 국회 본회의를 통과해 12월 22일 법률 제22152호로 공포됐고, 2027년 1월 1일 시행이에요. 개별소비세법 제4조가 개별소비세를 제조장 반출이나 수입신고 때 부과한다고 정하고 있으니, 차가 공장이나 보세구역을 나오는 순간의 법으로 세금이 정해지는 셈이에요.</p>
+<p>그래서 영업사원에게 '출고일'을 묻는 것만으로는 부족해요. 국산차는 제조장 반출 예정일, 수입차는 보세구역 반출 예정일을 물어봐야 해요. 계약서에 적힌 인도 예정일과는 다른 날일 수 있어요.</p>
+
+<h2>전기차·수소차 개소세 감면 한도, 이렇게 줄어요</h2>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>구분</th><th>2026년</th><th>2027년</th><th>2028년</th><th>2029년</th></tr>
+<tr><td class="h">전기차 감면 한도</td><td>300만 원</td><td class="warn">200만 원</td><td class="warn">100만 원</td><td class="warn">0원</td></tr>
+<tr><td class="h">전기차 최대 감면</td><td>429만 원</td><td class="warn">286만 원</td><td class="warn">143만 원</td><td class="warn">0원</td></tr>
+<tr><td class="h">수소차 감면 한도</td><td>400만 원</td><td class="warn">300만 원</td><td class="warn">150만 원</td><td class="warn">0원</td></tr>
+<tr><td class="h">수소차 최대 감면</td><td>572만 원</td><td class="warn">429만 원</td><td class="warn">214만 5,000원</td><td class="warn">0원</td></tr>
+<tr><td class="h">하이브리드 감면 한도</td><td>70만 원</td><td class="warn">0원</td><td class="warn">0원</td><td class="warn">0원</td></tr>
+</table></div>
+<p class="pc-cap">조세특례제한법 제109조(법률 제22152호, 2027. 1. 1. 시행). 최대 감면은 한도에 교육세 30%와 부가세 10%를 더한 값이에요.</p>
+<p>표에서 '최대 감면'은 한도를 꽉 채우는 차에서 나오는 최댓값이에요. 전기차는 과세표준 6,000만 원 이상, 수소차는 8,000만 원 이상이면 이 최댓값에 닿아요. 감면액은 원래 '산출된 개별소비세 전액'이고, 산출세액이 한도를 넘을 때만 한도까지만 깎아 주기 때문이에요.</p>
+<p>하이브리드는 이번 개정에서 손대지 않아 2026년 12월 31일 반출분을 끝으로 70만 원 감면이 끝나요. 2027년 1월부터 하이브리드차를 받는다면 이 표의 왼쪽 아래 줄은 0원이라고 보면 돼요.</p>
+
+<h2>143만 원은 어떻게 나온 숫자인가요?</h2>
+<p>개별소비세는 승용차 물품가격의 5%예요(개별소비세법 제1조 제2항 제3호). 여기에 개별소비세액의 30%가 교육세로 붙고(교육세법 제5조), 두 세금을 포함한 가격에 부가가치세 10%가 다시 붙어요(부가가치세법 제29조). 순서대로 따라가 보면 이렇습니다.</p>
+<ol>
+<li>과세표준 6,000만 원 × 5% = 개별소비세 300만 원</li>
+<li>2027년 한도 200만 원을 빼면 새로 내는 개별소비세는 100만 원</li>
+<li>교육세 100만 원 × 30% = 30만 원</li>
+<li>부가가치세 (100만 원 + 30만 원) × 10% = 13만 원</li>
+<li>합계 100만 원 + 30만 원 + 13만 원 = 143만 원</li>
+</ol>
+<p>한도가 100만 원 줄 때마다 국세가 1.43배씩 늘어나는 구조예요. 6,000만 원 차로 직접 계산할게요. 여기에 취득세 과세표준도 개별소비세와 교육세가 늘어난 130만 원만큼 올라가서, 7%인 9만 1,000원이 따로 더 붙어요. 취득세는 부가세를 빼고 개별소비세와 교육세를 포함한 가격이 과세표준이거든요.</p>
+
+<h2>내 차는 얼마나 더 낼까 — 출고가별 2027년·2028년 계산</h2>
+<p>차값이 비쌀수록 더 많이 내는 게 아니라, 한도가 줄어든 만큼만 내는 구조예요. 개별소비세 산출액이 한도보다 작으면 그 전액만 감면되고 나머지는 0원이에요. 아래 표는 교육세와 부가가치세까지 합친 국세 부담이에요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>과세표준</th><th>개소세 5%</th><th>2026년</th><th>2027년</th><th>2028년</th><th>2029년</th></tr>
+<tr><td class="h">3,000만 원</td><td>150만 원</td><td>0원</td><td class="ok">0원</td><td>71만 5,000원</td><td>214만 5,000원</td></tr>
+<tr><td class="h">4,000만 원</td><td>200만 원</td><td>0원</td><td class="ok">0원</td><td>143만 원</td><td>286만 원</td></tr>
+<tr><td class="h">5,000만 원</td><td>250만 원</td><td>0원</td><td>71만 5,000원</td><td>214만 5,000원</td><td>357만 5,000원</td></tr>
+<tr><td class="h">6,000만 원</td><td>300만 원</td><td>0원</td><td class="warn">143만 원</td><td class="warn">286만 원</td><td class="warn">429만 원</td></tr>
+<tr><td class="h">7,000만 원</td><td>350만 원</td><td>71만 5,000원</td><td>214만 5,000원</td><td>357만 5,000원</td><td class="warn">500만 5,000원</td></tr>
+<tr><td class="h">8,000만 원</td><td>400만 원</td><td>143만 원</td><td>286만 원</td><td>429만 원</td><td class="warn">572만 원</td></tr>
+</table></div>
+<p class="pc-cap">과세표준(제조장 반출가격) 기준 국세 합계 = (개소세 산출 − 감면) × 1.43. 세금 변동을 차값에 그대로 반영하고 취득세·할인은 뺀 가정이에요.</p>
+<p>표에서 내 과세표준과 같은 줄을 찾아봐요. 4,000만 원 이하 차는 2027년에 아무것도 더 내지 않아요. 2027년 한도 200만 원이 과세표준 4,000만 원과 딱 맞기 때문이에요. 대신 2028년 한도가 100만 원이 되면 4,000만 원 차도 143만 원을 새로 내요. 5,000만 원 차는 2027년 71만 5,000원, 6,000만 원 이상은 2027년 143만 원·2028년 286만 원이에요.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-29-morning/chart1.png" alt="연도별 전기차·수소차 개별소비세 감면 한도와 과세표준 6,000만 원 전기차·8,000만 원 수소차의 국세 부담 막대그래프" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">왼쪽: 전기차·수소차 감면 한도. 오른쪽: 한도를 꽉 채우는 차의 국세 부담. 돈되는 노트 제작.</p>
+
+<h2>12월에 계약했는데 1월에 나온다면? 반출일과 재고차</h2>
+<p>개별소비세는 차가 제조장을 나오거나 수입신고가 되는 시점에 매겨져요. 그래서 12월 30일에 계약하고 잔금까지 냈어도, 공장 반출이 1월 5일이면 200만 원 한도로 계산돼요. 반대로 12월 20일에 공장을 나온 차를 1월 10일에 인도받으면 300만 원 한도가 적용돼요.</p>
+<p>이걸 뒷받침하는 조항이 조세특례제한법 부칙 제66조예요. 이 법 시행 전에 제조장이나 보세구역에서 반출된 자동차의 감면액은 제109조 제5항·제6항·제8항·제9항의 개정규정에도 불구하고 종전 규정에 따르게 하고 있어요. 시행일은 2027년 1월 1일이니, 2026년 12월 31일까지 반출된 차는 2027년에 인도·등록해도 300만 원 한도가 그대로 남아요.</p>
+<p>대리점에 보관 중인 전시차·재고차도 이미 반출된 차라면 같은 경과조치를 받아요. 내가 사려는 차가 주문 생산차인지 재고차인지, 국산인지 수입인지에 따라 반출일을 확인하는 서류가 달라지니 계약 전에 물어보는 게 좋아요.</p>
+
+<h2>수소차는 2028년까지 한 번에 덜 줄어요</h2>
+<p>수소전기차는 한도가 400만 원에서 300만 원, 다시 150만 원으로 줄어요. 2027년 한도 300만 원은 과세표준 6,000만 원과 같아서 그 이하 차는 2027년 부담이 늘지 않아요. 2028년 한도 150만 원이면 과세표준 3,000만 원 차까지 0원이에요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>수소차 과세표준</th><th>2026년</th><th>2027년</th><th>2028년</th><th>2029년</th></tr>
+<tr><td class="h">4,000만 원</td><td>0원</td><td class="ok">0원</td><td>71만 5,000원</td><td>286만 원</td></tr>
+<tr><td class="h">6,000만 원</td><td>0원</td><td class="ok">0원</td><td>214만 5,000원</td><td>429만 원</td></tr>
+<tr><td class="h">8,000만 원</td><td>0원</td><td>143만 원</td><td>357만 5,000원</td><td>572만 원</td></tr>
+<tr><td class="h">10,000만 원</td><td>143만 원</td><td>286만 원</td><td>500만 5,000원</td><td>715만 원</td></tr>
+</table></div>
+<p class="pc-cap">수소전기자동차 국세 합계 부담(교육세·부가가치세 포함). 조특법 제109조 제8항·제9항.</p>
+<p>수소차 취득세는 이번 대안과 별개로 움직여요. 지방세특례제한법 제66조 제5항이 수소전기차(화물 제외)에 대해 2027년 12월 31일까지 140만 원 감면을 그대로 두고 있고, 이번 대안은 전기차 조항인 제66조 제4항만 고치거든요.</p>
+
+<h2>오늘 오후 2시 본회의 — 취득세 140만 원을 더하면 최대 283만 원</h2>
+<p>지금은 전기차를 2026년 12월 31일까지 취득하면 취득세 140만 원을 감면받아요(지방세특례제한법 제66조 제4항). 이 조항이 12월 31일로 끝나는 일몰 조항이라, 2026년 12월 21일 행정안전위원회와 법제사법위원회를 통과한 연장안(의안 2224184)이 오늘 오후 2시 본회의를 기다리고 있어요.</p>
+<p>대안은 감면기한을 2029년 12월 31일까지 늘리고, 한도를 2027년 90만 원, 2028~2029년 70만 원으로 낮춰요. 통과해서 12월 31일까지 국무회의에서 공포되면 2027년 1월 1일부터 적용돼요. 공포되지 않으면 2027년 1월 1일 취득분부터 감면은 0원이 돼요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>구분</th><th>2026년</th><th>2027년 통과</th><th>2027년 불발</th></tr>
+<tr><td class="h">국세 최대 감면</td><td>429만 원</td><td>286만 원</td><td>286만 원</td></tr>
+<tr><td class="h">취득세 감면</td><td>140만 원</td><td>90만 원</td><td class="warn">0원</td></tr>
+<tr><td class="h">합계</td><td>569만 원</td><td>376만 원</td><td class="warn">286만 원</td></tr>
+<tr><td class="h">2026년 대비</td><td>-</td><td>−193만 원</td><td class="warn">−283만 원</td></tr>
+</table></div>
+<p class="pc-cap">한도를 꽉 채우는 차 기준 최대 감면액. 글로벌이코노믹(2026. 12. 28.) 보도와 의안 2224184 기준.</p>
+<p>여야 상황도 날짜를 쥐고 있어요. 국민의힘은 12월 28일 의원총회에서 파병 연장 동의안 4건을 뺀 일몰법 8건에 필리버스터를 하겠다는 방침을 유지했고, 12월 29일 오전 11시 의원총회에서 최종 결정해요. 필리버스터를 끝내려면 재적의원 5분의 3인 180명이 필요한데, 더불어민주당 의석은 161석이에요.</p>
+<p>취득세 기준일은 계약일이나 등록일이 아니라 취득일이에요. 지방세법 시행령 제20조 제3항 제1호는 주문 제작 차량의 취득일을 인도받는 날과 계약서상 잔금지급일 중 빠른 날로 정해요. 12월 31일 안에 인도와 잔금이 끝나면 2027년 1월에 등록해도 140만 원 감면을 받아요.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-29-morning/chart2.png" alt="과세표준 4,000만~7,000만 원 전기차의 2027년·2028년 국세 증가액과 취득세 연장 결합 시 최대 감면 569만 원에서 376만 원 또는 286만 원으로 줄어드는 비교 차트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">왼쪽: 과세표준별 국세 증가액. 오른쪽: 2026년 569만 원 → 2027년 376만 원(통과) 또는 286만 원(불발). 돈되는 노트 제작.</p>
+
+<h2>국세와 지방세, 어디서 확인하나요</h2>
+<p>개별소비세와 교육세, 부가가치세는 국세예요. 완성차 제조사가 공장에서 차를 반출할 때 신고·납부하고, 그만큼이 차값에 반영돼요. 소비자가 따로 신고하지는 않아요.</p>
+<p>취득세는 지방세예요. 차를 취득한 날부터 60일 안에 신고·납부하는데, 그 기한 안에 등록하려면 등록 신청서를 접수하는 날까지 내야 해요(지방세법 제20조). 비영업용 승용차 세율은 7%이고, 자동차 취득세에는 지방교육세가 붙지 않아요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>세목</th><th>종류</th><th>누가 내나</th><th>기준</th></tr>
+<tr><td class="h">개별소비세·교육세·부가가치세</td><td>국세</td><td>제조사가 반출 때 신고·납부</td><td>제조장·보세구역 반출일</td></tr>
+<tr><td class="h">취득세</td><td>지방세</td><td>차를 산 사람</td><td>취득일(인도일·잔금일 중 빠른 날)</td></tr>
+</table></div>
+<p>견적서에서 확인할 것은 세 가지예요. 개별소비세·감면액·교육세가 얼마인지, 감면 한도가 어느 해 기준인지, 취득세 감면이 140만 원·90만 원·0원 중 어느 것인지예요. 계산은 자동차 계산기에서 취득세와 유지비를 함께 비교해 볼 수 있어요.</p>
+<div class="pc-links"><strong>계산기·관련 글</strong>
+<ul>
+<li><a href="https://turtlepark88-lab.github.io/car-calc/">자동차 계산기 — 취득세·유지비 비교</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-ev-acquisition-tax-sunset-crisis.html">Blogger — 2027년 전기차 취득세 140만원→0원, 29일이 마지막</a></li>
+<li><a href="https://mystory20808.tistory.com/50">티스토리 — 2027년 전기차, 29일 지나면 취득세 140만원 더 내요</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-hybrid-car-excise-tax-credit-end.html">Blogger — 2027년 하이브리드차 개소세 감면 종료, 등록까지 106만 4,700원</a></li>
+<li><a href="https://mystory20808.tistory.com/47">티스토리 — 2027년 하이브리드차, 12월 31일 반출분이 마지막</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-ev-excise-tax-143.html">Blogger — 2027년 전기차 개소세 143만원 폭탄, 2028년엔 286만원</a></li>
+</ul>
+</div>
+
+<h2>국내생산세액공제, 내 차값은 내려가나요</h2>
+<p>법률 제22152호는 조세특례제한법 제29조(국내생산세액공제)도 새로 만들었어요. 전기자동차 분야를 포함한 적격품목을 국내에서 생산해 판매하면 판매량에 공제액을 곱한 금액을 업체의 소득세·법인세에서 빼 주는 제도예요. 2036년 12월 31일이 속하는 과세연도까지 적용돼요.</p>
+<p>다만 공제 단가와 세부 기준은 아직 정해지지 않았어요. 정부가 2027년 1월에 조세특례제한법 시행령 개정을 추진한다고 해요. 구매자에게 직접 주는 감면이 아니라 업체에 주는 혜택이라, 업체가 그만큼을 차값에 반영할지는 아직 알 수 없어요.</p>
+
+<img src="https://turtlepark88-lab.github.io/img/2026-12-29-morning/action.jpg" alt="전기차 충전 플러그와 위로 치솟는 화살표가 그려진 세금 영수증, 모래시계와 눈송이를 그린 수채 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">2026년 12월 31일 반출 여부가 2027년 개소세 부담을 가른다. 그림은 돈되는 노트 제작.</p>
+
+<h2>딜러에게 꼭 물어볼 것 — 체크리스트</h2>
+<div class="pc-check">
+<p>계약 전에 이 다섯 가지를 확인해 두세요.</p>
+<ul>
+<li>이 차의 제조장(수입차는 보세구역) 반출 예정일이 2026년인지 2027년인지</li>
+<li>견적서의 개별소비세 감면액이 300만 원·200만 원·100만 원 중 어느 한도로 계산됐는지</li>
+<li>재고차·전시차라면 이미 반출된 차인지(2026년 반출이면 300만 원 한도)</li>
+<li>계약서에 반출 예정일과 세액이 바뀔 때 정산 방법이 적혀 있는지</li>
+<li>취득세는 인도일·잔금일 중 빠른 날이 기준이고, 12월 31일 전에 끝낼 수 있는지</li>
+</ul>
+</div>
+<p>여기에 하나만 더하면, 9인승 이상 승합차나 화물차는 개별소비세 부과 대상인 승용자동차가 아니라서 이번 감면 축소와 상관없어요. 계약 차량이 승용자동차인지 확인해 보세요.</p>
+
+<h2>서두르지 않아도 되는 분</h2>
+<p>과세표준 4,000만 원 이하 전기차를 보는 분은 2027년에 부담이 늘지 않아요. 2028년부터 143만 원이 붙기 때문에 그 전에 살 계획이라면 서두를 필요가 없어요. 반대로 5,000만 원 이상 차를 2027년에 받을 예정이라면 2026년 반출 재고차를 찾거나, 견적 차이를 143만 원까지 비교해 보는 게 좋아요.</p>
+<p>2028년 이후에 사겠다고 마음먹은 분은 2028년 286만 원, 2029년 429만 원이 붙는다는 점을 기억해 두세요. 세금은 이미 법에 정해져 있으니 차값과 함께 몇 년 뒤 총액을 계산해 보는 편이 좋아요.</p>
+
+<h2>자주 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<div class="q">Q. 2027년에 전기차를 사면 작년보다 세금이 얼마나 더 나와요?</div><p>A. 차값(개별소비세 과세표준)에 따라 달라요. 4,000만 원 이하 차는 2027년에도 0원이고요. 5,000만 원 차는 국세 71만 5,000원, 6,000만 원 이상 차는 143만 원이 2027년에 더 나와요. 2028년에는 4,000만 원 차도 143만 원, 6,000만 원 이상은 286만 원이 돼요. 여기에 취득세 과표가 오르는 9만 1,000원이 별도로 붙어요.</p>
+<div class="q">Q. 12월 31일에 공장을 나온 재고차를 1월에 받으면 어느 한도인가요?</div><p>A. 2026년 한도 300만 원이에요. 조세특례제한법 부칙 제66조가 시행 전에 반출된 차는 종전 규정에 따르게 했어요. 그래서 2026년에 반출된 재고차·전시차는 2027년 1월에 인도·등록해도 감면 가격이 그대로예요. 반대로 2027년 1월에 반출되면 200만 원 한도로 계산돼요.</p>
+<div class="q">Q. 오늘 본회의에서 취득세 감면 연장이 통과되면 2027년에 얼마를 아끼나요?</div><p>A. 통과해서 12월 31일까지 공포되면 2027년 취득분은 90만 원, 2028~2029년은 70만 원 감면으로 남아요. 불발되면 2027년 1월 1일 취득분부터 0원이에요. 지금은 140만 원이에요. 다만 12월 29일 오전 기준으로는 표결 전이니까 오늘 오후 2시 본회의 결과와 31일 공포 여부를 확인해야 해요.</p>
+</div>
+
+<div class="pc-links">
+<strong>확인한 자료 — 국가법령정보센터·국회 의안정보·보도</strong>
+<ul class="pc-src">
+<li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=010900&amp;lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&amp;mode=11">조세특례제한법 제109조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95">조세특례제한법</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?chrClsCd=010202&amp;lsRvsGubun=Doc&amp;lsiSeq=292831">법률 제22152호 공포문</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=006600&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&amp;mode=11">지방세특례제한법 제66조</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EB%B3%84%EC%86%8C%EB%B9%84%EC%84%B8%EB%B2%95/%EC%A0%9C1%EC%A1%B0">개별소비세법 제1조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EB%B3%84%EC%86%8C%EB%B9%84%EC%84%B8%EB%B2%95/%EC%A0%9C4%EC%A1%B0">제4조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%90%EC%9C%A1%EC%84%B8%EB%B2%95/%EC%A0%9C5%EC%A1%B0">교육세법 제5조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B6%80%EA%B0%80%EA%B0%80%EC%B9%98%EC%84%B8%EB%B2%95/%EC%A0%9C29%EC%A1%B0">부가가치세법 제29조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%A0%9C12%EC%A1%B0">지방세법 제12조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C20%EC%A1%B0">시행령 제20조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%99%98%EA%B2%BD%EC%B9%9C%ED%99%94%EC%A0%81%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%98%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EB%B3%B4%EA%B8%89%20%EC%B4%89%EC%A7%84%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0/%EC%A0%9C2%EC%A1%B0">환경친화적 자동차법 제2조</a></li>
+<li><a href="https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F0035E23BF18473F9449394C391EAD">국회 의안정보 — 의안 2224184</a> · <a href="https://www.g-enews.com/article/Economy/2026/12/20261228141037400112616b072_1">글로벌이코노믹(2026. 12. 28.)</a> · <a href="https://www.senmoney.co.kr/news/100281">센머니(2026. 12. 28.)</a> · <a href="https://www.newsis.com/view/NISX20261228_0003926475">뉴시스(2026. 12. 28.)</a> · <a href="https://busan.fnnews.com/news/202612290551149419">뉴스1(2026. 12. 29.)</a> · <a href="https://lexle.co.kr/guide/tax/jeongicha-gaeso-gamyeon-2027">허진영 변호사 해설(2026. 12. 23.)</a></li>
+<li><a href="http://www.mpb.go.kr/bbs/view.do?key=2607150017&amp;pstSn=2611265002">기획예산처 보도설명자료(2026. 11. 26.)</a> · <a href="https://www.nabo.go.kr/ko/report/studiesView.do?idx=9610&amp;key=2509110010">국회예산정책처</a> · <a href="https://www.sedaily.com/article/20118991">서울경제(2026. 11. 25.)</a> · <a href="https://turtlepark88-lab.github.io/">계산기 5종 허브</a></li>
+</ul>
+</div>
+<div class="pc-notice">2026년 12월 29일 오전 기준 조세특례제한법(법률 제22152호)과 국회 의안정보·보도로 정리한 일반 안내예요. 금액은 과세표준에 세율을 적용하고 제조사가 세금 변동을 차값에 그대로 반영한다는 가정 아래 계산한 값이라 실제 견적은 프로모션·옵션에 따라 달라질 수 있어요. 오늘 본회의 표결 결과와 12월 31일 공포 여부는 아직 확정되지 않았어요.</div>
+<p class="pc-meta">2026년 12월 29일 기준 · 2026년 12월 29일 오전 확인 · 조세특례제한법 제109조 · 돈되는 노트</p>
+</div>
