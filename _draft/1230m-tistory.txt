@@ -216,7 +216,7 @@
 <li><a href="https://mystory20808.tistory.com/49">티스토리 — 2027년 업무용 차 700만원</a></li>
 <li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-ev-excise-tax-143.html">Blogger — 2027년 전기차 개소세 143만원</a></li>
 <li><a href="https://mystory20808.tistory.com/59">티스토리 — 2027년 전기차 국세 143만원</a></li>
-<li><a href="{{BLOGGER_TWIN}}">Blogger — 2027년 퇴직 임직원 할인 기타소득세, 31일 전 계약 마감</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-retiree-employee-discount-tax.html">Blogger — 2027년 퇴직 임직원 할인 기타소득세, 31일 전 계약 마감</a></li>
 <li><a href="https://turtlepark88-lab.github.io/tax-calc/">연말정산·절세 계산기</a> · <a href="https://turtlepark88-lab.github.io/">계산기 모음</a></li>
 </ul>
 </div>
