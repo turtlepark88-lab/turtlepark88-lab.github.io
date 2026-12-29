@@ -1,0 +1,234 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 29일 기준 · 2026년 12월 29일 오후 5시 50분 확인 · 지방세특례제한법 대안(의안 2224184) · 돈되는 노트</p>
+<p>오늘(12월 29일) 오후 국회 본회의에서 내년에 달라질 세금 두 가지가 통과됐어요. 전기차 취득세 감면은 2029년 말까지 늘리되 2027년 한도가 90만 원으로 줄고, 첫 집을 사는 40세 미만은 취득세 감면 한도가 300만 원으로 오르고 오피스텔도 대상에 들어가요.</p>
+<p>그런데 기뻐하기엔 이른 구석이 있어요. 국민의힘이 오후 3시 18분에 지방세기본법 상정을 시작으로 필리버스터(무제한 토론)에 들어가고 나머지 5개 법안을 잡고 있어요. 민주당은 필리버스터를 끝내는 종결동의안을 낼 180석이 안 된다고 하니, 31일까지 공포가 안 되면 오늘 통과한 법안도 1월 1일부터 바로 적용되지 않을 수 있어요.</p>
+<p>오늘 볼 내용은 세 가지예요. 전기차 세금이 내년에 얼마나 오르는지, 첫 집 취득세 300만 원은 누가 받는지, 그리고 아직 막힌 법안이 내 생활에 뭘 걸어 놓는지 순서대로 짚어 볼게요.</p>
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>오늘 본회의에서 지방세특례제한법 대안이 재석 231명·찬성 231명으로 통과됐어요.</strong> 전기차 취득세 감면은 2029년 말까지 연장되지만 2027년 90만 원, 2028~2029년 70만 원으로 줄어요. 생애최초 취득세는 오피스텔도 대상에 들어가고 40세 미만은 300만 원까지 받아요.</li>
+<li><strong>6,000만 원 전기차는 2027년에 2026년보다 202만 1,000원 더 내요.</strong> 개소세 143만 원과 취득세 감소 50만 원(한도 기준 193만 원)에 취득세 과표 연동 9만 1,000원이 붙어요. 최대 감면은 569만 원에서 376만 원으로 줄어요.</li>
+<li><strong>12월 31일까지 공포돼야 2027년 1월 1일부터 시행돼요.</strong> 필리버스터로 본회의가 산회하지 못하면 정부 이송 자체가 막혀 통과한 3건도 연내 공포가 어려울 수 있어요. 재산세 특례·장기렌터카·가상자산 지방소득세 유예는 아직 표결 전이에요.</li>
+</ol>
+</div>
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>오늘 오후 국회, 무슨 일이 있었나요</li>
+<li>전기차 세금, 2027년에 얼마나 달라지나요</li>
+<li>6,000만 원 차로 직접 계산해 봤어요</li>
+<li>첫 집 살 때 오피스텔도 300만 원까지</li>
+<li>전세사기 피해자·농어민 감면은 3년 더</li>
+<li>청년 채용 3%·저축은행 특별계정도 연장됐어요</li>
+<li>아직 막힌 5개 법안, 내 생활에 걸리는 건</li>
+<li>통과만으로 끝이 아니에요 — 31일 공포가 진짜 관문</li>
+<li>돈 되는 질문: 12월에 계약하면 어느 쪽인가요</li>
+<li>잔금 잡기 전에 확인할 체크리스트</li>
+<li>헷갈리기 쉬운 3가지</li>
+<li>자주 묻는 질문 3가지</li>
+</ol>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-29-evening/cover.jpg" alt="국회 본회의장과 투표함, 세금 고지서에 찍힌 빨간 도장, 전기차와 충전기, 집 열쇠와 아파트 모형을 그린 수채 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:6px 0 4px;">
+<p class="pc-cap">12월 29일 본회의에서 일몰법 3건이 통과했지만, 남은 5건의 필리버스터가 12월 31일 공포 일정을 가로막고 있어요. 그림은 돈되는 노트 제작.</p>
+
+<h2>오늘 오후 국회, 무슨 일이 있었나요</h2>
+<p>오늘 국회 본회의(제440회 임시회 제3차)에는 파병 연장 동의안 4건과 연말 일몰을 앞둔 법안 8건, 모두 12개 안건이 올라왔어요. 먼저 한빛·동명·아크·청해부대 파병 연장 동의안 4건이 통과했고, 이어 5번째 청년고용촉진특별법, 6번째 예금자보호법, 7번째 지방세특례제한법이 차례로 가결됐어요.</p>
+<p>표결 숫자를 보면 청년고용촉진특별법은 재석 232명 중 찬성 232명, 지방세특례제한법 대안은 재석 231명 중 찬성 231명으로 전원 찬성이었어요. 예금자보호법은 찬성 229명이었고요. 국민의힘은 아침까지 8개 법안 전부에 필리버스터를 하겠다고 했다가, 점심 무렵 의원총회에서 이 3건만 빼기로 바꿨어요. 최은석 원내수석대변인은 "일몰이 됐을 때 경제활동에 미치는 영향, 민생에 끼치는 중요성을 감안했다"고 설명했어요.</p>
+<p>대신 8번째 안건인 지방세기본법이 상정되자마자 필리버스터가 시작됐어요. 정점식 의원 등 109명이 무제한 토론을 요구했고, 이만희 의원이 첫 주자로 나섰어요. 그래서 지방세기본법·지방세법·지자체 기금관리기본법·세종시특별법·지방교육재정교부금법 5건은 오늘 표결을 못 하고 남았어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>구분</th><th>오늘 결과</th></tr>
+<tr><td class="h">가결된 법안 3건</td><td class="l">청년고용촉진특별법(찬성 232) · 예금자보호법(찬성 229) · 지방세특례제한법(찬성 231)</td></tr>
+<tr><td class="h">가결된 파병 연장 4건</td><td class="l">한빛부대 · 동명부대 · 아크부대 · 청해부대(1년 연장)</td></tr>
+<tr><td class="h">필리버스터로 남은 5건</td><td class="warn">지방세기본법 · 지방세법(2224180) · 지자체 기금관리기본법 · 세종시특별법 · 지방교육재정교부금법</td></tr>
+</table></div>
+<p class="pc-cap">2026년 12월 29일 본회의. 뉴스1·머니투데이·아주경제 보도 기준이에요.</p>
+
+<h2>전기차 세금, 2027년에 얼마나 달라지나요</h2>
+<p>전기차 세금은 두 갈래로 나뉘어요. 하나는 국세인 개별소비세, 다른 하나는 지방세인 취득세예요. 개별소비세는 이미 2026년 12월 22일 공포된 조세특례제한법 개정(법률 제22152호)으로 감면 한도가 2027년 200만 원, 2028년 100만 원, 2029년 0원으로 줄어요. 오늘 통과한 지방세특례제한법 대안은 취득세 쪽이에요.</p>
+<p>현행 지방세특례제한법 제66조 제4항의 취득세 감면은 2026년 12월 31일까지 140만 원 한도였는데, 대안은 기한을 2029년 12월 31일까지 3년 늘리고 한도를 2027년 90만 원, 2028~2029년 70만 원으로 낮춰요. 지난 8월 행정안전부 개편안은 2027년 70만 원이었는데, 국회 행정안전위원회가 20만 원 올려 90만 원으로 고쳤어요. 인터넷에 아직 "2027년 70만 원"이라고 적힌 글이 많은데, 오늘 통과한 대안은 90만 원이에요.</p>
+<p>수소전기차 취득세는 이번 대안의 대상이 아니에요. 지방세특례제한법 제66조 제5항에 따라 2027년 12월 31일까지 140만 원 감면이 그대로 남아요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>연도</th><th>개소세 감면 한도</th><th>취득세 감면 한도</th><th>최대 감면 합계</th></tr>
+<tr><td class="h">2026년</td><td>300만 원</td><td>140만 원</td><td>569만 원</td></tr>
+<tr><td class="h">2027년</td><td class="warn">200만 원</td><td class="warn">90만 원</td><td class="warn">376만 원</td></tr>
+<tr><td class="h">2028년</td><td class="warn">100만 원</td><td class="warn">70만 원</td><td class="warn">213만 원</td></tr>
+<tr><td class="h">2029년</td><td class="warn">0원</td><td class="warn">70만 원</td><td class="warn">70만 원</td></tr>
+</table></div>
+<p class="pc-cap">최대 감면은 한도를 꽉 채우는 차 기준(국세 한도 × 1.43 + 취득세 한도). 취득세는 대안이 12월 31일까지 공포된다는 가정이에요.</p>
+
+<h2>6,000만 원 차로 직접 계산해 봤어요</h2>
+<p>차값(물품가격) 6,000만 원 전기차를 예로 들어 볼게요. 개별소비세율은 5%라 산출세금이 300만 원이에요. 2026년에는 300만 원을 전액 감면받아 국세가 0원이었지만, 2027년에는 한도가 200만 원이라 100만 원이 과세돼요. 여기에 교육세 30%인 30만 원, 부가가치세 10%인 13만 원이 붙어 국세만 143만 원이에요.</p>
+<p>취득세는 과세표준이 물품가격에 개별소비세와 교육세를 더한 금액이에요. 2027년에는 6,000만 원에 130만 원이 얹혀 6,130만 원이 되고, 여기에 7%를 곱한 429만 1,000원에서 90만 원을 빼면 339만 1,000원이 돼요. 2026년 취득세 280만 원보다 59만 1,000원 많아요.</p>
+<p>둘을 더하면 2026년 280만 원이던 총 부담이 2027년 482만 1,000원이 돼요. 차이 202만 1,000원 가운데 193만 원은 한도 변경(개소세 143만 + 취득세 50만)이고, 나머지 9만 1,000원은 취득세 과세표준이 오른 몫이에요. 2028년에는 654만 2,000원, 2029년에는 806만 3,000원이 돼요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>과세표준</th><th>2026년</th><th>2027년</th><th>2028년</th><th>2029년</th></tr>
+<tr><td class="h">4,000만 원</td><td>140만 원</td><td>190만 원</td><td>362만 1,000원</td><td>514만 2,000원</td></tr>
+<tr><td class="h">5,000만 원</td><td>210만 원</td><td>336만 500원</td><td>508만 1,500원</td><td>660만 2,500원</td></tr>
+<tr><td class="h">6,000만 원</td><td>280만 원</td><td class="warn">482만 1,000원</td><td class="warn">654만 2,000원</td><td class="warn">806만 3,000원</td></tr>
+<tr><td class="h">8,000만 원</td><td>572만 1,000원</td><td class="warn">774만 2,000원</td><td class="warn">946만 3,000원</td><td class="warn">1,098만 4,000원</td></tr>
+</table></div>
+<p class="pc-cap">국세(개소세+교육세+부가세)와 취득세(7% − 감면)를 합친 총 부담이에요. 제조사가 세금 변동을 차값에 그대로 반영한다고 가정했어요.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-29-evening/chart1.png" alt="12월 29일 본회의 12개 안건 결과 보드와 과세표준 6,000만 원 전기차의 2026~2029년 국세·취득세 총 부담 막대그래프" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">2026년 280만 원이던 6,000만 원 전기차 총 부담이 2029년에는 806만 3,000원까지 올라요. 돈되는 노트 제작.</p>
+
+<h2>첫 집 살 때 오피스텔도 300만 원까지</h2>
+<p>생애최초 취득세 감면은 지금까지 주택만 대상이었어요. 본인과 배우자가 주택을 가진 적이 없고, 12억 원 이하 집을 본인 거주 목적으로 사면 2028년 12월 31일까지 취득세를 깎아 줬죠. 한도는 일반 200만 원, 전용 60제곱미터 이하의 3억 원(수도권 6억 원) 이하 연립·다세대 같은 소형 주택과 인구감소지역 주택은 300만 원이었어요.</p>
+<p>오늘 통과한 대안은 여기에 두 가지를 더했어요. 하나는 주거용 오피스텔을 감면 대상에 넣은 것, 다른 하나는 40세 미만인 사람의 한도를 200만 원에서 300만 원으로 올린 것이에요. 소득 기준은 없어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>취득가액</th><th>취득세 본세</th><th>지금(200만 원 감면)</th><th>40세 미만(300만 원 감면)</th></tr>
+<tr><td class="h">2억 원</td><td>200만 원</td><td class="ok">0원</td><td class="ok">0원</td></tr>
+<tr><td class="h">3억 원</td><td>300만 원</td><td>100만 원</td><td class="ok">0원</td></tr>
+<tr><td class="h">5억 원</td><td>500만 원</td><td>300만 원</td><td>200만 원</td></tr>
+<tr><td class="h">6억 원</td><td>600만 원</td><td>400만 원</td><td>300만 원</td></tr>
+<tr><td class="h">8억 원</td><td>1,866만 7,000원</td><td>1,666만 7,000원</td><td>1,566만 7,000원</td></tr>
+<tr><td class="h">9억 원</td><td>2,700만 원</td><td>2,500만 원</td><td>2,400만 원</td></tr>
+</table></div>
+<p class="pc-cap">지방세법 제11조 주택 세율(6억 이하 1%, 6~9억은 계산식, 9억 초과 3%)로 산출한 취득세 본세 기준이에요. 지방교육세와 농어촌특별세는 별도예요.</p>
+<p>오피스텔은 세율이 다르다는 점을 기억해 두세요. 주거용이라도 지방세법상 주택이 아니라 업무시설이라 취득세율이 4%예요. 2억 원 오피스텔이면 취득세 본세가 800만 원이고, 40세 이상은 200만 원, 40세 미만은 300만 원을 빼게 돼요. 다만 오피스텔의 면적·가격 기준과 기존 오피스텔 소유 이력 처리, 소형 오피스텔 처분 시 재감면 같은 세부 내용은 아직 공포된 조문이 나오지 않았어요. 8월 정부안에는 전용 40제곱미터 이하·시가표준액 2억 원(수도권 4억 원) 이하 소형 오피스텔을 처분하면 한 번 더 감면하는 안이 담겼었으니, 공포 뒤 국가법령정보센터 조문과 행정안전부 운영기준을 꼭 확인해 보세요.</p>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-29-evening/chart2.png" alt="생애최초 취득세 본세를 일반 200만 원과 40세 미만 300만 원으로 비교한 막대그래프와 전기차 취득세·전세사기 감면·청년 의무고용·예금자보호 특별계정·재산세 특례 연장 기한 비교 패널" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">40세 미만이면 집값과 관계없이 취득세 본세가 100만 원씩 줄어요. 돈되는 노트 제작.</p>
+
+<h2>전세사기 피해자·농어민 감면은 3년 더</h2>
+<p>올해 말 끝날 뻔한 지방세 감면이 54건이었어요. 2025년 기준 감면 규모만 7,187억 원이에요. 이 가운데 전세사기 피해자, 농어민, 국가유공자, 지역아동센터·노인복지시설, 벤처기업·창업중소기업 같은 감면이 2029년 12월 31일까지 3년 더 이어져요. 대안에는 7건 1,838억 원 규모의 새 감면도 붙었어요.</p>
+<p>다만 감면 뒤에 지켜야 할 조건도 세졌어요. 지방에 있는 준공 후 미분양 아파트를 감면받아 사고 3년 안에 팔거나 증여하면 감면받은 취득세를 추징해요. 전세사기피해주택 감면을 받았는데 전세사기피해자 결정이 취소돼도 추징이고요. 감면받은 뒤 3년 안에 팔거나 임대하면 추징되는 생애최초 감면의 기존 규정도 그대로 남아 있어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>항목</th><th>달라지는 점</th></tr>
+<tr><td class="h">전세사기 피해자</td><td class="l">감면 2029년 말까지 연장, 피해자 결정 취소 시 추징</td></tr>
+<tr><td class="h">농어민·농협</td><td class="l">농지·농업기계·농협 고유업무 부동산 감면 2029년 말까지</td></tr>
+<tr><td class="h">국가유공자·노인·아동센터</td><td class="l">감면 2029년 말까지 연장</td></tr>
+<tr><td class="h">지방 준공 후 미분양 아파트</td><td class="l">2027년 말까지 연장, 3년 내 매각·증여 시 추징</td></tr>
+<tr><td class="h">인구감소지역 창업기업</td><td class="l">취득세 면제, 재산세 5년 면제 + 3년 50% 경감</td></tr>
+</table></div>
+<p class="pc-cap">지방세특례제한법 대안(의안 2224184) 주요내용. 12월 29일 본회의 통과.</p>
+
+<h2>청년 채용 3%·저축은행 특별계정도 연장됐어요</h2>
+<p>같이 통과된 청년고용촉진특별법은 공공기관과 지방공기업이 매년 정원의 3% 이상을 청년 미취업자로 뽑아야 하는 의무를 2029년 말까지 3년 늘렸어요. 지난해 이 의무가 있던 기관 462곳이 신규 채용한 청년이 2만 5,435명이에요.</p>
+<p>예금자보호법은 상호저축은행 구조조정 특별계정의 운영기한을 2027년 말까지 1년 연장했어요. 2011년 저축은행 부실을 정리하려고 만든 계정인데, 지원 규모가 15조 원에서 27조 2,000억 원으로 늘었고 올해 말에도 1조 5,000억 원가량 결손이 남을 것으로 보여서예요.</p>
+
+<h2>아직 막힌 5개 법안, 내 생활에 걸리는 건</h2>
+<p>필리버스터에 걸린 5건 가운데 가계에 직접 닿는 건 지방세법 대안(의안 2224180)이에요. 담배에 붙는 지방교육세(연 1조 5,000억 원·월 1,300억 원)를 없애고, 대신 2029년 말까지 소방분 지역자원시설세와 지방주거복지세로 절반씩 바꾸는 내용이에요. 지역 소방 재원에 7,500억 원가량이 들어가죠.</p>
+<p>1세대 1주택자의 재산세 세율 특례(공시가격 9억 원 이하 0.05%포인트 인하)는 2029년 말까지 3년 연장될 예정이었어요. 재산세 납부유예의 소득 기준도 총급여 7,000만 원에서 8,000만 원, 종합소득 6,000만 원에서 7,000만 원으로 완화돼요. 장기렌터카는 취득세와 자동차세를 영업용에서 비영업용 세율로 바꾸되 단계적으로 올리고, 중소기업은 4년, 그 밖은 2년 유예해요(2027년 7월 1일 시행). 가상자산 개인지방소득세는 2027년 1월 1일 과세가 2029년 1월 1일로 두 해 더 미뤄져요. 벌써 네 번째 유예예요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>조항</th><th>예정된 변화</th><th>지금 상태</th></tr>
+<tr><td class="h">담뱃세 지방교육세</td><td class="l">소방분 지역자원시설세·지방주거복지세로 전환(연 1조 5,000억)</td><td class="warn">필리버스터</td></tr>
+<tr><td class="h">1세대 1주택 재산세 특례</td><td class="l">2029년 말까지 3년 연장</td><td class="warn">미처리</td></tr>
+<tr><td class="h">재산세 납부유예</td><td class="l">총급여 8,000만·종합소득 7,000만 이하로 완화</td><td class="warn">미처리</td></tr>
+<tr><td class="h">장기렌터카</td><td class="l">비영업용 세율로 단계적 인상(2027년 7월 시행)</td><td class="warn">미처리</td></tr>
+<tr><td class="h">가상자산 개인지방소득세</td><td class="l">2029년 1월 1일로 2년 유예</td><td class="warn">미처리</td></tr>
+</table></div>
+<p class="pc-cap">지방세법 대안(의안 2224180) 주요내용. 12월 29일 필리버스터로 표결에 오르지 못했어요.</p>
+
+<h2>통과만으로 끝이 아니에요 — 31일 공포가 진짜 관문</h2>
+<p>법안이 국회를 통과해도 끝이 아니에요. 정부로 넘어가 국무회의를 거쳐 대통령이 공포해야 효력이 생겨요. 2027년 1월 1일부터 새 기준이 적용되려면 12월 31일까지 공포가 끝나야 해요.</p>
+<p>그런데 필리버스터가 시작되면 자정이 지나도 본회의를 산회하지 않고 이어갈 수 있어요. 오늘 3건이 통과됐어도 본회의가 끝나지 않으면 정부로 법률안을 이송할 수 없어요. 한병도 민주당 원내대표는 "국민의힘이 31일 자정까지 필리버스터를 강행한다면 본회의가 산회하지 못해 정부로 법률안 이송이 불가능하고 연내 입법을 마무리할 수 없다"고 말했어요.</p>
+<p>민주당이 필리버스터를 강제로 끝내지 못하는 이유는 산수예요. 종결동의안을 낸 뒤 24시간이 지나야 표결할 수 있고, 재적의원 5분의 3인 180명의 찬성이 필요해요. 민주당은 161석이고 범여권 4당을 다 합쳐도 179석이라 1석이 모자라요. 조국혁신당과 진보당은 파병 연장 동의안을 먼저 처리한 데 반발해 협조하지 않겠다고 했어요. 그래서 한 원내대표는 "현재로서는 민주당 자체적으로 180석을 확보하기 어렵다"며 종결동의안을 낼 수 없다고 했고, 로텐더홀에서 31일 자정까지 숙식 농성에 들어갔어요.</p>
+<div class="pc-scroll"><table class="pc-table">
+<tr><th>경우</th><th>결과</th></tr>
+<tr><td class="h">필리버스터 중단·종결</td><td class="l">3건 정부 이송 → 12월 31일 공포 → 2027년 1월 1일 시행</td></tr>
+<tr><td class="h">31일 자정까지 이어짐</td><td class="warn">본회의 산회 불가 → 정부 이송 막힘 → 연내 공포 어려움</td></tr>
+<tr><td class="h">30~31일 종결동의안 가결 시</td><td class="l">지방세기본법·지방세법 최대 2건만 연내 의결 가능, 나머지 3건은 해를 넘김</td></tr>
+</table></div>
+<p class="pc-cap">국회법 무제한 토론 규정과 12월 29일 보도로 정리한 경우의 수예요.</p>
+<p>국민의힘은 법제사법위원회를 소집해 대법원장 탄핵소추 취소 결의안을 본회의에 올리면 필리버스터를 멈추겠다고 해요. 정점식 원내대표는 "1월 1일 개정안을 제출하고 상임위를 의결하면 이틀 정도면 처리된다"고 했어요. 이재명 대통령은 국무회의에서 "국회에 설명도 잘 드리고 야당의 협조도 받아서 입법 추진에 속도를 내야 할 것 같다"고 말했고요. 어느 쪽이든 31일 밤까지가 승부처예요.</p>
+
+<h2>돈 되는 질문: 12월에 계약하면 어느 쪽인가요</h2>
+<p>전기차 취득세는 계약일이 아니라 취득일이 기준이에요. 지방세법 시행령 제20조 제3항 제1호에 따라 주문 생산 차량은 인도받는 날과 잔금지급일 중 빠른 날이 취득일이에요. 그래서 12월 31일까지 인도와 잔금이 끝나면 1월에 등록해도 2026년 기준 140만 원 감면을 받아요. 반대로 1월 1일로 넘어가면 90만 원(공포 시) 또는 0원(불발 시)이에요.</p>
+<p>개별소비세는 반출일이 기준이에요. 2026년 12월 31일까지 제조장이나 보세구역에서 나온 차는 1월에 인도해도 300만 원 한도가 그대로 남아요. 1월에 공장을 나오면 200만 원 한도로 계산돼요. 12월에 계약했는지보다 12월 31일까지 반출·인도가 끝났는지가 세금을 갈라요.</p>
+<p>첫 집은 잔금일이 2027년 1월 1일 이후여야 새 기준(40세 미만 300만 원, 오피스텔 포함)을 적용받아요. 2026년 12월 31일 잔금이면 현행 200만 원 기준으로 남고, 이미 산 집에 대한 소급 환급은 없어요.</p>
+
+<h2>잔금 잡기 전에 확인할 체크리스트</h2>
+<div class="pc-check">
+<p>계약서에 도장 찍기 전에 이것만은 확인해 두세요.</p>
+<ul>
+<li>12월 31일 국무회의 공포 여부와 본회의 산회 여부</li>
+<li>전기차: 인도일·잔금일 중 빠른 날이 언제인지</li>
+<li>전기차 견적서의 개소세 감면 한도(300만·200만 원)와 취득세 감면(140만·90만 원) 적용 연도</li>
+<li>생애최초: 취득일 기준 40세 미만인지, 12억 원 이하인지, 부부 무주택·실거주인지</li>
+<li>오피스텔: 공포 뒤 면적·가격·소유 이력 기준 확인</li>
+<li>감면받은 집은 3년 안에 팔거나 증여·임대하지 않기</li>
+<li>재산세 특례·장기렌터카·가상자산 유예는 30~31일 표결 결과 확인</li>
+</ul>
+</div>
+<img src="https://turtlepark88-lab.github.io/img/2026-12-29-evening/action.jpg" alt="책상 위 달력과 자정을 가리키는 시계, 모래시계, 법책, 판사봉, 저금통과 열쇠를 그린 수채 일러스트" class="pc-img" style="width:100%;height:auto;border-radius:10px;margin:10px 0 4px;">
+<p class="pc-cap">12월 31일 자정이 이번 법안 처리의 마지막 시한이에요. 그림은 돈되는 노트 제작.</p>
+
+<h2>헷갈리기 쉬운 3가지</h2>
+<p>첫째, "오늘 통과했으니 1월부터 바로 적용"은 아닐 수 있어요. 통과와 공포는 다른 단계예요. 둘째, "40세 미만이면 300만 원을 다 돌려받는다"도 아니에요. 취득세 본세에서 최대 300만 원까지 빼 주는 구조라, 2억 원짜리 집처럼 원래 세금이 200만 원이면 달라지는 게 없어요. 셋째, 300만 원은 취득세 본세만 줄여요. 지방교육세와 농어촌특별세는 감면 대상이 아니라서 따로 내야 해요.</p>
+
+<h2>자주 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<div class="q">Q. 오늘 국회 통과만 하면 내년 1월부터 바로 적용되나요?</div><p>A. 아니에요. 법안이 국회를 통과해도 정부로 넘어가 국무회의를 거쳐 공포돼야 효력이 생겨요. 12월 31일까지 공포돼야 2027년 1월 1일부터 새 기준이 적용되는데, 국민의힘이 나머지 5개 법안에 필리버스터를 걸고 민주당은 이를 끝낼 종결동의안을 못 낸다고 하니, 31일 공포 여부를 꼭 확인해 보셔야 해요.</p>
+<div class="q">Q. 전기차를 12월에 계약하고 1월에 받으면 취득세는 어느 쪽인가요?</div><p>A. 계약일이 아니라 취득일이 기준이에요. 지방세법 시행령 제20조 제3항 제1호에 따라 주문 생산 차량은 인도받는 날과 잔금지급일 중 빠른 날이 취득일이에요. 그래서 12월 31일까지 인도와 잔금이 끝나면 1월에 등록해도 2026년 기준 140만 원 감면을 받고, 1월 1일 이후로 넘어가면 2027년 기준 90만 원만 받아요.</p>
+<div class="q">Q. 40세 미만이 첫 집을 살 때 300만 원을 꼭 다 돌려받나요?</div><p>A. 아니에요. 취득세 본세에서 최대 300만 원까지 빼 주는 구조라서, 산출된 취득세가 300만 원보다 적으면 낸 세금까지만 감면돼요. 예를 들어 3억 원짜리 아파트는 취득세 본세가 300만 원이라 0원이 되고, 2억 원짜리는 원래 200만 원이라 이미 전액 면제라서 달라지는 게 없어요. 지방교육세와 농어촌특별세는 별도예요.</p>
+</div>
+
+<div class="pc-links">
+<strong>함께 보면 좋은 글</strong>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-ev-excise-tax-143.html">Blogger — 2027년 전기차 개소세 143만원 폭탄, 2028년엔 286만원</a></li>
+<li><a href="https://mystory20808.tistory.com/59">티스토리 — 2027년 전기차, 1월 1일 반출부터 국세 143만원 더 내요</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-ev-acquisition-tax-sunset-crisis.html">Blogger — 2027년 전기차 취득세 140만원→0원, 29일이 마지막</a></li>
+<li><a href="https://mystory20808.tistory.com/50">티스토리 — 2027년 전기차, 29일 지나면 취득세 140만원 더 내요</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-first-home-acquisition-tax-300.html">Blogger — 2027년 생애최초 취득세 300만원, 40세 미만·오피스텔</a></li>
+<li><a href="https://mystory20808.tistory.com/51">티스토리 — 2027년 생애최초 취득세, 300만원 받는 조건</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-local-tax-special-act-passed.html">Blogger — 2027년 지방세특례법 국회 통과, 전기차 193만원↑·생애최초 300만</a></li>
+<li><a href="https://turtlepark88-lab.github.io/car-calc/">자동차 계산기</a> · <a href="https://turtlepark88-lab.github.io/">계산기 모음</a></li>
+</ul>
+</div>
+
+<div class="pc-links">
+<strong>확인한 자료</strong>
+<ul class="pc-src">
+<li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=006600&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&amp;mode=11">지방세특례제한법 제66조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=003603&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&amp;mode=11">제36조의3</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95">법령 원문</a> · <a href="https://www.lawsnews.co.kr/laws/2224184">대안 2224184</a> · <a href="https://www.lawsnews.co.kr/laws/2224180">지방세법 대안 2224180</a></li>
+<li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=010900&amp;lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&amp;mode=11">조세특례제한법 제109조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=001100&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&amp;mode=11">지방세법 제11조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=001200&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&amp;mode=11">제12조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=002000&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&amp;mode=11">시행령 제20조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B2%AD%EB%85%84%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%20%ED%8A%B9%EB%B3%84%EB%B2%95">청년고용촉진 특별법</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%98%88%EA%B8%88%EC%9E%90%EB%B3%B4%ED%98%B8%EB%B2%95">예금자보호법</a></li>
+<li><a href="https://www.news1.kr/politics/assembly/6401826">뉴스1</a> · <a href="https://www.ajunews.com/view/20261229153727217">아주경제</a> · <a href="https://www.etoday.co.kr/news/view/2666507">이투데이</a> · <a href="https://www.mt.co.kr/politics/2026/12/29/2026122916465889105">머니투데이</a> · <a href="https://www.newsis.com/view/NISX20261229_0003928230">뉴시스</a> · <a href="https://www.yna.co.kr/view/AKR20261229154900001">연합뉴스</a></li>
+<li><a href="https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950320.html">뉴데일리</a> · <a href="https://www.ajunews.com/view/20261229171531781">아주경제(정점식)</a> · <a href="https://www.ytn.co.kr/_ln/0101_202612291751227454">YTN</a> · <a href="https://biz.chosun.com/policy/politics/assembly/2026/12/29/HVLGOHPSL5CXZPSWUMLOA43T5A/">조선비즈</a> · <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148970644">정책브리핑 개편안</a> · <a href="https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F0035E23BF18473F9449394C391EAD">국회 의안정보</a></li>
+</ul>
+</div>
+<div class="pc-notice">2026년 12월 29일 오후 5시 50분 기준 국가법령정보센터와 국회 의안정보, 언론 보도로 정리한 일반 안내예요. 세금 금액은 세율을 적용해 계산한 가정이라 실제 고지 세액은 차량 옵션·프로모션·지자체 판단에 따라 달라질 수 있어요. 12월 29일 통과는 확인됐지만 12월 31일 공포와 2027년 1월 1일 시행은 아직 확정되지 않았어요.</div>
+<p class="pc-meta">2026년 12월 29일 기준 · 2026년 12월 29일 오후 5시 50분 확인 · 지방세특례제한법 대안 · 돈되는 노트</p>
+</div>
