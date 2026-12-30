@@ -1,0 +1,253 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 31일 정리 · 2026년 12월 31일 오전 7시 40분 확인 · 상속세 및 증여세법 제63조 제4항(법률 제22150호) · 돈되는 노트</p>
+<p>주가를 일부러 낮춰 두고 상속세를 줄이던 길이 2028년 1월 1일부터 막혀요. 2026년 12월 22일 공포된 상속세 및 증여세법 개정(법률 제22150호)이 PBR 0.8배 아래 상장사의 최대주주 주식을 시가가 아니라 순자산 기준으로 평가하도록 바꿨거든요. 주가가 4만 원이든 7만 9,000원이든 세금은 1주당 9만 6,000원으로 똑같이 매겨져요.</p>
+<p>지금은 2027년 12월 31일까지 상속이나 증여가 이뤄지면 옛 방식(주가)으로 평가받아요. 그래서 "2027년 안에 증여해야 하나" 고민하는 오너 일가가 늘고 있는데, 순자산 1,000억 원 회사(1주당 순자산 10만 원)의 PBR 0.4배 지분 시가 100억 원 어치를 자녀가 받으면 증여세가 53억 4,955만 원에서 111억 6,955만 원으로 늘어난다는 계산이 나와요.</p>
+
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>2028년 1월 1일 이후</strong> 상속·증여분부터 PBR 0.8배 미만 최대주주 주식은 보충적 평가(순자산 80% 하한)로 바뀌어요. 할증 20%까지 더해지면 사실상 순자산의 96%가 하한이에요.</li>
+<li>PBR 0.4배·지분 시가 100억 원 어치면 증여세 <strong>53억 4,955만 → 111억 6,955만 원</strong>, 상속세 51억 3,130만 → 109억 5,130만 원. PBR 0.48배 아래면 세금이 지분 시가를 넘어요.</li>
+<li><strong>2027년 12월 31일까지</strong> 증여·상속이 이뤄지면 옛 주가 평가를 받아요. 가업상속공제는 2027년 7월 1일부터 경영 20년·한도 연수×20억 원(최대 1,000억 원)·사후관리 10년으로 바뀌어요.</li>
+</ol>
+</div>
+
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>2028년부터 바뀌는 상장주식 평가 방식</li>
+<li>PBR별 1주당 평가액과 지분 10억·30억·100억 원 세액</li>
+<li>할증 20%·실효 하한 96%·PBR 0.48배</li>
+<li>대상과 예외 3가지, 조세 회피 목적 소명</li>
+<li>특수관계인 거래·재신고·물납·가중평균</li>
+<li>2027년 마지막 해, 가업상속공제 개편, 시행령 미정 항목</li>
+</ol>
+</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2026-12-31-morning/cover.jpg" alt="주가 그래프를 누르는 무거운 추와 저울, 주식 증서를 든 가족 일러스트">
+<p class="pc-cap">주가를 눌러 상속세를 줄이던 구조를 겨냥한 개정. 2028년 1월 1일 이후 상속·증여분부터 적용된다. (일러스트)</p>
+
+<h2>2028년부터 주가를 눌러 둔 최대주주 주식, 세금은 어떻게 매기나요?</h2>
+<p>개정 상속세 및 증여세법 제63조 제4항은 최대주주등으로서 대통령령으로 정하는 자의 상장주식을 시가로 평가한 금액이 순자산가치의 80%보다 낮으면, 비상장주식처럼 보충적 평가방법으로 평가한다고 정했어요. 시행일은 2028년 1월 1일이고, 2028년 1월 1일 이후 상속이 개시되거나 증여를 받는 경우부터 적용돼요(부칙 제9조).</p>
+<p>보충적 평가방법은 시행령 제54조의 비상장주식 평가식이에요. 1주당 순손익가치와 1주당 순자산가치를 3 대 2로 가중평균하고(부동산과다보유법인은 2 대 3), 그 값이 순자산가치의 80%보다 낮으면 80%를 최저선으로 써요. 여기에 최대주주 할증 20%가 제63조 제3항 개정으로 새 평가액에도 붙어요.</p>
+<p>바뀌는 건 크게 네 가지예요. 평가 방법(제63조 제4항~제6항), 특수관계인 간 거래 과세(제35조 제3항 제2호), 신고 후 재신고(제67조 제6항·제68조 제3항), 물납 허가(제73조 제2항)예요. 모두 2028년 1월 1일 이후 상속·증여분부터 적용돼요.</p>
+
+<h2>PBR 0.4배·0.6배·0.79배·0.85배, 1주당 얼마로 평가되나요?</h2>
+<p>순자산 1,000억 원, 발행주식 100만 주라면 1주당 순자산가치는 10만 원이에요. 최근 3년 순이익이 적어 순손익가치가 8만 원보다 낮다고 보면, 보충적 평가는 순자산가치의 80%인 8만 원이 하한이 돼요.</p>
+<p>시가가 8만 원보다 낮으면 8만 원에 할증 20%를 붙인 9만 6,000원이 평가액이에요. 시가가 8만 원 이상이면 지금처럼 시가의 1.2배를 써요. 그래서 PBR 0.79배(7만 9,000원)는 9만 6,000원, PBR 0.85배(8만 5,000원)는 10만 2,000원이 돼요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>PBR</th><th>시가</th><th>지금 평가(시가×1.2)</th><th>2028년 평가</th><th>몇 배</th></tr>
+<tr><td class="h">0.40배</td><td>4만 원</td><td>4만 8,000원</td><td class="warn">9만 6,000원</td><td>2.00배</td></tr>
+<tr><td class="h">0.60배</td><td>6만 원</td><td>7만 2,000원</td><td class="warn">9만 6,000원</td><td>1.33배</td></tr>
+<tr><td class="h">0.79배</td><td>7만 9,000원</td><td>9만 4,800원</td><td class="warn">9만 6,000원</td><td>1.01배</td></tr>
+<tr><td class="h">0.80배</td><td>8만 원</td><td>9만 6,000원</td><td>9만 6,000원</td><td>1.00배</td></tr>
+<tr><td class="h">0.85배</td><td>8만 5,000원</td><td>10만 2,000원</td><td>10만 2,000원</td><td>1.00배</td></tr>
+</table>
+</div>
+<p class="pc-cap">가정: 순자산 1,000억 원·발행주식 100만 주·1주당 순자산가치 10만 원·할증 20%·순손익가치 8만 원 미만.</p>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2026-12-31-morning/chart1.png" alt="PBR 0.4~1.0배 구간별 1주당 평가액과 지분 100억 원 증여세·상속세 비교 차트">
+<p class="pc-cap">PBR 0.8배 아래에서는 주가가 얼마든 평가액이 9만 6,000원으로 같다.</p>
+
+<h2>10억·30억·100억 원 지분이면 증여세·상속세가 얼마나 늘까요?</h2>
+<p>증여세는 성인 자녀 1명이 10년 안에 사전증여 없이 받는 것으로 보고 5,000만 원을 공제했어요. 상속세는 배우자 없이 자녀 1명이 주식만 받는 것으로 보고 일괄공제 5억 원을 뺐어요. 둘 다 기한 안에 신고하면 받는 3% 세액공제를 반영했어요.</p>
+<p>PBR 0.4배에서 지분 시가 10억 원은 25,000주예요. 평가액이 12억 원에서 24억 원으로 뛰면서 증여세는 2억 9,100만 원에서 7억 5,660만 원으로, 상속세는 1억 4,550만 원에서 5억 8,200만 원으로 올라요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>지분 시가</th><th>주식수</th><th>평가액</th><th>증여세</th><th>상속세</th></tr>
+<tr><td class="h">10억 원</td><td>25,000주</td><td>12억 → 24억</td><td>2억 9,100만 → 7억 5,660만</td><td>1억 4,550만 → 5억 8,200만</td></tr>
+<tr><td class="h">30억 원</td><td>75,000주</td><td>36억 → 72억</td><td>12억 7,555만 → 30억 2,155만</td><td>10억 5,730만 → 28억 330만</td></tr>
+<tr><td class="h">100억 원</td><td>250,000주</td><td>120억 → 240억</td><td>53억 4,955만 → 111억 6,955만</td><td>51억 3,130만 → 109억 5,130만</td></tr>
+</table>
+</div>
+<p class="pc-cap">PBR 0.4배 기준. 증여는 성인 자녀 공제 5,000만 원, 상속은 배우자 없음·자녀 1명 일괄공제 5억 원, 모두 신고세액공제 3% 반영. 실제 고지서와 다를 수 있다.</p>
+<p>PBR 0.6배라면 100억 원 어치 증여세가 53억 4,955만 원에서 72억 8,955만 원으로, 상속세는 51억 3,130만 원에서 70억 7,130만 원으로 늘어요. PBR 0.79배면 증여세 54억 2,322만 원, 상속세 52억 497만 원이라 차이가 훨씬 작아져요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>PBR</th><th>평가액(100억 어치)</th><th>증여세</th><th>상속세</th><th>차이</th></tr>
+<tr><td class="h">0.40배</td><td>120억 → 240억</td><td>53억 4,955만 → 111억 6,955만</td><td>51억 3,130만 → 109억 5,130만</td><td class="warn">+58억 2,000만</td></tr>
+<tr><td class="h">0.60배</td><td>120억 → 160억</td><td>53억 4,955만 → 72억 8,955만</td><td>51억 3,130만 → 70억 7,130만</td><td class="warn">+19억 4,000만</td></tr>
+<tr><td class="h">0.79배</td><td>120억 → 121억 5,188만</td><td>53억 4,955만 → 54억 2,322만</td><td>51억 3,130만 → 52억 497만</td><td>+7,367만</td></tr>
+<tr><td class="h">0.85배</td><td>120억 → 120억</td><td>53억 4,955만</td><td>51억 3,130만</td><td>0원(미적용)</td></tr>
+</table>
+</div>
+<p class="pc-cap">지분 시가 100억 원 어치 기준. PBR 0.79배는 126,582주 계산값이라 원 단위에서 반올림 차이가 날 수 있다.</p>
+
+<h2>할증 20% 붙으면 순자산의 96% — PBR 0.48배 아래는 팔아도 세금이 더 커요</h2>
+<p>제63조 제3항이 개정돼 최대주주 할증 20%가 제4항 평가액에도 붙어요. 순자산가치의 80%에 1.2를 곱하면 96%라서, 최대주주 지분의 평가 하한은 순자산의 96%가 돼요. 1주당 순자산 10만 원이면 9만 6,000원 밑으로는 안 내려가요.</p>
+<p>여기에 상속세 최고세율 50%를 단순하게 적용하면 세금이 순자산의 48%가 돼요. 주가가 순자산의 0.48배보다 낮으면 지분을 전부 팔아도 세금을 못 내는 셈이에요. 누진세율과 공제를 뺀 계산이지만, PBR 0.4배처럼 낮은 구간에서는 실제로 세금이 시가를 넘어설 수 있어요.</p>
+
+<h2>누가 대상인가요? 소액주주는 해당되지 않아요</h2>
+<p>제63조 제4항은 "최대주주등으로서 대통령령으로 정하는 자"의 상장주식만 대상으로 해요. 최대주주나 최대출자자, 그리고 그 특수관계인이에요. 일반 투자자가 가진 같은 회사 주식은 지금처럼 평가기준일 전후 각 2개월 평균 시세로 평가해요.</p>
+<p>중소기업과 중견기업도 할증 20% 대상에서 빠져요. 시행령 제53조는 중소기업(「중소기업기본법」 제2조)과 직전 3개 사업연도 평균 매출액 5,000억 원 미만 중견기업을 제외해요. 다만 할증만 빠지는 것이고, PBR 0.8배 미만이면 하한 8만 원(할증 없이)으로 평가될 수 있어요.</p>
+<p>또 최대주주등이 평가기준일 전 1년 안에 양도하거나 증여한 주식도 최대주주등 보유분에 합산해요(시행령 제53조 제5항). 지분을 조금씩 나눠 넘겨도 대상에서 빠지지 않는다는 뜻이에요.</p>
+
+<h2>빠져나갈 수 있는 3가지 예외, 그리고 '주가 안 눌렀어요' 소명</h2>
+<p>PBR 0.8배 아래여도 세 가지 중 하나면 보충적 평가로 바꾸지 않아요. 첫째는 최근 6반기 중 3반기 이상 같은 업종 안에서 PBR 상위 50%에 드는 경우예요. 둘째는 6반기 모두 업종 하위 25%를 벗어나고 밸류업 공시나 배당 확대 같은 요건을 갖춘 경우, 셋째는 자본잠식 등 정상 사업수행에 어려움이 있는 기업이에요.</p>
+<p>여기에 납세자가 조세 회피 목적이 없다는 걸 대통령령이 정한 방법으로 증명하면 적용되지 않아요. 다만 업종 구분, 밸류업 공시 요건, 증명 방법은 아직 시행령으로 정해지지 않았어요.</p>
+
+<h2>특수관계인과 0.8배 미만 주식을 거래하면 어떻게 되나요?</h2>
+<p>개정 전에는 특수관계인끼리 재산을 사고팔 때 대가가 법인세법상 시가에 해당하면 저가양수·고가양도 증여세를 매기지 않았어요. 개정은 제35조 제3항에 제2호를 넣어, 제63조 제4항 평가가 적용되는 상장주식을 특수관계인끼리 양수·양도하면 그 예외를 주지 않아요.</p>
+<p>그래서 시가 4만 원에 넘겨도 증여세는 9만 6,000원을 기준으로 계산해요. 강제집행처럼 대통령령이 정한 사유는 빼요. 2028년 1월 1일 이후 양수·양도분부터 적용돼요(부칙 제3조).</p>
+
+<h2>신고했는데 나중에 확정되면? 상속 6개월·증여 3개월 재신고</h2>
+<p>신고를 마친 뒤에 제63조 제4항 평가대상으로 확정되면 다시 신고해야 해요. 상속세는 확정된 날이 속한 달의 말일부터 6개월 안에(제67조 제6항), 증여세는 3개월 안에(제68조 제3항) 과세가액과 과세표준을 다시 신고해요.</p>
+<p>재신고분에는 신고세액공제 3%가 없어요(제69조). 세금을 낼 현금이 부족하면 제63조 제4항 평가 주식을 물납할 수 있게 세무서장이 허가할 수 있어요(제73조 제2항).</p>
+
+<h2>보충적 평가 3 대 2 가중평균이 80% 하한보다 높으면요?</h2>
+<p>제63조 제4항은 보충적 평가를 하라고만 정했어요. 그 평가식은 시행령 제54조의 순손익가치와 순자산가치를 3 대 2로 가중평균한 값이고, 이 값이 순자산가치의 80%보다 크면 그 값을 그대로 써요.</p>
+<p>1주당 순자산 10만 원인데 순손익가치가 12만 원이면 (3×12만 + 2×10만)÷5 = 11만 2,000원이고, 할증 20%를 붙이면 13만 4,400원이에요. 시가 6만 원의 지금 평가(7만 2,000원)보다 1.87배 높아져요.</p>
+
+<h2>2027년 안에 증여하면 달라지나요? 마지막 해 정리</h2>
+<p>부칙 제9조가 새 평가를 2028년 1월 1일 이후 상속이 개시되거나 증여를 받는 경우부터 적용한다고 정했어요. 그래서 2027년 12월 31일까지 상속이나 증여가 이뤄지면 지금처럼 주가로 평가받아요.</p>
+<p>다만 증여는 계약만으로 끝나지 않아요. 주식은 명의개서까지 마쳐야 하고, 증여세 신고는 증여일이 속한 달의 말일부터 3개월 안에 해야 해요. 10년 합산 증여공제 여력이나 세무조사 가능성도 함께 따져야 하니, 서두르는 것이 늘 답은 아니에요.</p>
+
+<h2>가업상속공제는 2027년 7월부터 이렇게 바뀌어요</h2>
+<p>같은 법(법률 제22150호)이 가업상속공제(제18조의2)도 손봤어요. 2027년 7월 1일 이후 상속이 개시되는 분부터 적용되고, 그 전에 상속이 개시되면 종전 규정을 그대로 써요(부칙 제2조).</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>구분</th><th>지금</th><th>2027년 7월 1일부터</th></tr>
+<tr><td class="h">경영기간</td><td>10년 이상</td><td class="warn">20년 이상</td></tr>
+<tr><td class="h">공제 한도</td><td>300억·400억·600억 원</td><td class="warn">경영 연수 × 20억 원<br>(50년 이상 1,000억 원)</td></tr>
+<tr><td class="h">사후관리</td><td>5년</td><td>10년<br>(20~30년 미만 경영은 30−연수 가산)</td></tr>
+<tr><td class="h">공시</td><td>없음</td><td>매년 국세청 홈페이지 게시</td></tr>
+<tr><td class="h">심사</td><td>없음</td><td>재정경제부 가업상속공제심사위원회</td></tr>
+<tr><td class="h">업종</td><td>시행령 별표</td><td>법률 별표 신설(병·의원은 필수 의료 요건)</td></tr>
+</table>
+</div>
+<p class="pc-cap">출처: 상속세 및 증여세법 제18조의2·제72조의2·제87조(법률 제22150호).</p>
+<p>예를 들어 25년 경영한 회사는 한도가 400억 원에서 500억 원으로 늘지만 사후관리는 5년에서 15년으로 길어져요. 15년 경영 회사는 지금은 300억 원까지 받지만 2027년 7월 1일 이후 상속에서는 공제 대상이 아니에요.</p>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2026-12-31-morning/chart2.png" alt="2027년 7월 가업상속공제 개편과 2028년 1월 주가누르기 평가 시행 타임라인 차트">
+<p class="pc-cap">공포(2026-12-22)부터 시행(2027-07-01·2028-01-01)까지 일정과 가업상속공제 비교.</p>
+
+<h2>사후관리 10년·매년 공시·과태료 5천만 원</h2>
+<p>가업상속공제를 받은 상속인은 10년 동안 가업용 자산 40% 이상 처분, 가업 미종사, 지분 감소, 정규직 근로자 수·총급여 90% 미달 같은 사유가 없어야 해요. 경영기간이 20년 이상 30년 미만이면 30년에서 경영 연수를 뺀 기간을 더해 20년 경영은 20년, 25년 경영은 15년을 지켜야 해요.</p>
+<p>대통령령으로 정하는 규모 이상이면 가업의 상호, 정규직 근로자 수 등 서류를 매년 과세연도 종료일부터 3개월 안에 국세청 홈페이지에 공시해야 해요. 공시를 안 하거나 오류를 고치라는 요구를 이행하지 않으면 5천만 원 이하 과태료가 붙어요(제87조).</p>
+
+<h2>아직 시행령이 안 나온 부분 8가지</h2>
+<p>법에 숫자까지만 정하고 세부 기준을 시행령에 맡긴 항목이 많아요. 2026년 12월 31일 기준으로 해당 시행령은 공포되지 않아 확정되지 않았어요.</p>
+<ul>
+<li>PBR 산정 방법과 반기 기준(제63조 제4항·제6항)</li>
+<li>업종 구분과 지주회사 별도 분류 여부</li>
+<li>동일 업종 내 순위 산정방법, 상장기간 6반기 미만 법인의 적용방법</li>
+<li>밸류업 공시·배당 확대 등 제2호 예외 요건</li>
+<li>자본잠식 등 제3호 경영난 요건</li>
+<li>"최대주주등으로서 대통령령으로 정하는 자"의 범위</li>
+<li>순자산가치 계산방법</li>
+<li>조세 회피 목적이 없음을 증명하는 방법과 절차</li>
+</ul>
+
+<h2>헷갈리는 경계 사례 체크</h2>
+<div class="pc-case">
+<p class="who">① 소액주주 — 대상 아님</p>
+<p>PBR 0.4배 회사 주식을 0.01% 가진 일반 투자자는 최대주주등이 아니에요. 증여·상속이 돼도 지금처럼 시가로 평가해요. 다만 최대주주의 특수관계인이면 지분이 적어도 대상이 될 수 있어요.</p>
+</div>
+<div class="pc-case">
+<p class="who">② PBR 0.79배 — 1주당 9만 4,800원 → 9만 6,000원</p>
+<p>경계선 바로 아래라 차이가 작아요. 지분 시가 10억 원(12,658주)이면 증여세가 2억 9,100만 원에서 2억 9,689만 원으로 589만 원 정도 늘어요.</p>
+</div>
+<div class="pc-case">
+<p class="who">③ PBR 0.85배 — 시가 8만 5,000원은 80% 하한 위</p>
+<p>시가가 순자산가치의 85%라 제63조 제4항을 적용하지 않아요. 지금과 같은 10만 2,000원으로 평가돼요. 시가가 8만 원과 딱 같을 때도 "낮은 경우"가 아니라 미적용이에요.</p>
+</div>
+<div class="pc-case">
+<p class="who">④ 중견기업 — 할증 20% 빠짐</p>
+<p>직전 3개 사업연도 평균 매출액 5,000억 원 미만 중견기업은 할증 20% 대상에서 빠져요. 시가 4만 원이면 보충적 평가 하한 8만 원으로 평가돼요.</p>
+</div>
+<div class="pc-case">
+<p class="who">⑤ 명의신탁·증여의제 — 제4항 미적용</p>
+<p>제63조 제5항은 제4조 제1항 제4호~제6호와 제4조 제2항에 해당하는 경우 제4항을 적용하지 않아요. 특수관계인 저가양수는 제35조 제3항 제2호로 따로 과세해요.</p>
+</div>
+<div class="pc-case">
+<p class="who">⑥ 2027년 12월 31일 증여 — 종전 주가 평가</p>
+<p>부칙 제9조에 따라 2027년 12월 31일까지 증여받으면 지금처럼 시가×1.2로 평가해요. 신고는 증여일이 속한 달의 말일부터 3개월 안에 해요.</p>
+</div>
+
+<h2>이런 분께 유리하고 이런 분께 불리해요</h2>
+<p>불리한 쪽은 PBR 0.8배 미만 상장사의 최대주주와 특수관계인이에요. 평가액이 순자산의 96%까지 올라가고, 특수관계인에게 넘길 때도 새 평가액이 기준이 돼요. 2028년 이후 승계를 준비하는 오너 일가일수록 부담이 커져요.</p>
+<p>유리한 쪽은 PBR 0.8배 이상이거나 업종 내 상위 50%, 밸류업 공시·배당 확대 기업, 자본잠식 기업의 최대주주예요. 일반 소액주주와 중소·중견기업도 영향이 작아요.</p>
+<div class="pc-check">
+<p>2028년 전에 챙겨 볼 것</p>
+<ul>
+<li>우리 회사 PBR과 최근 6반기 업종 내 순위</li>
+<li>최대주주·특수관계인 지분, 1년 안 양도·증여 주식 합산 여부</li>
+<li>2027년 안 증여 시 명의개서와 3개월 신고기한</li>
+<li>가업상속공제 2027-07-01 전후 어느 쪽이 유리한지</li>
+<li>시행령 공포 뒤 업종 구분·밸류업 요건·소명 절차</li>
+</ul>
+</div>
+
+<h2>많이 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<div class="q">Q. 2027년에 미리 증여해 두면 새 평가를 피할 수 있나요?</div><p>A. 2027년 12월 31일까지 증여를 마치면 지금처럼 주가로 평가받아요. 부칙 제9조가 2028년 1월 1일 이후 상속이 개시되거나 증여를 받는 경우부터 새 평가를 적용한다고 정해 뒀거든요. 대신 증여세는 증여일이 속한 달의 말일부터 3개월 안에 신고해야 하고, 주식은 명의개서까지 끝내야 증여가 끝나요.</p>
+<div class="q">Q. PBR 0.8배 아래면 세금이 꼭 오르나요?</div><p>A. 꼭 그렇지는 않아요. 최대주주와 특수관계인이 아니면 대상이 아니고, 업종 안에서 PBR 상위 50%에 들거나 밸류업 공시·배당 확대 요건을 갖추거나 자본잠식 등 어려움을 겪는 기업이면 빠져요. 또 조세 회피 목적이 없다는 걸 소명하면 적용되지 않아요. 다만 그 기준은 아직 시행령으로 정해지지 않았어요.</p>
+<div class="q">Q. 세금이 얼마나 더 나오는지 예시로 보여 주세요.</div><p>A. 순자산 1,000억 원, 1주당 순자산 10만 원인 회사가 PBR 0.4배라면 시가 4만 원이 1주당 9만 6,000원으로 평가돼요. 시가 100억 원 어치면 평가액이 120억 원에서 240억 원으로 뛰고, 성인 자녀 증여세는 53억 4,955만 원에서 111억 6,955만 원으로 58억 2,000만 원 늘어나요. 상속세라면 51억 3,130만 원에서 109억 5,130만 원이 돼요.</p>
+</div>
+
+<h2>확인한 자료</h2>
+<div class="pc-links">
+<ul class="pc-src">
+<li><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010102&amp;lsId=001561">국가법령정보센터 — 상속세 및 증여세법 일부개정법률(법률 제22150호, 2026-12-22 공포)</a></li>
+<li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=006300&amp;lsNm=%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&amp;mode=11">제63조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=003500&amp;lsNm=%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&amp;mode=11">제35조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=006700&amp;lsNm=%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&amp;mode=11">제67조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=006800&amp;lsNm=%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&amp;mode=11">제68조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=006900&amp;lsNm=%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&amp;mode=11">제69조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=007300&amp;lsNm=%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&amp;mode=11">제73조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=001802&amp;lsNm=%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&amp;mode=11">제18조의2</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=008700&amp;lsNm=%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95&amp;mode=11">제87조</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C54%EC%A1%B0">상속세 및 증여세법 시행령 제54조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%83%81%EC%86%8D%EC%84%B8%20%EB%B0%8F%20%EC%A6%9D%EC%97%AC%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C53%EC%A1%B0">시행령 제53조</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>같이 보면 좋은 글</strong>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-crypto-inheritance-nts-lookup.html">Blogger — 2027년 코인 상속·증여 국세청 일괄조회</a> · <a href="https://mystory20808.tistory.com/58">티스토리 판</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2028-non-business-land-tax-double.html">Blogger — 2028년 비사업용 토지 양도세 2배 폭탄, 장특공 30%→0%</a> · <a href="https://mystory20808.tistory.com/57">티스토리 판</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-retiree-employee-discount-tax.html">Blogger — 2027년 퇴직 임직원 할인 기타소득세</a> · <a href="https://mystory20808.tistory.com/61">티스토리 판</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2028-stock-valuation-pbr-inheritance-tax.html">Blogger — 2028년 주가누르기 상속세 폭탄, PBR 0.8배 미만 시가 박탈</a></li>
+<li><a href="https://turtlepark88-lab.github.io/">돈되는노트 계산기·가이드 모음</a></li>
+</ul>
+</div>
+<div class="pc-notice">2026년 12월 31일 오전 기준 국가법령정보센터 공포본과 보도로 정리한 일반 안내예요. 세액은 명시한 가정으로 계산한 산출세액이라 실제 고지서와 다를 수 있고, PBR 산정·업종 구분·밸류업 요건은 시행령이 나와야 확정돼요. 세부 판단은 세무 전문가와 확인하세요.</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2026-12-31-morning/action.jpg" alt="주식 증서와 상속 서류에 서명하는 일러스트">
+<p class="pc-cap">2027년 안 증여와 2028년 이후 승계, 남은 선택지는 시간과 시행령에 달려 있다. (일러스트)</p>
+</div>
