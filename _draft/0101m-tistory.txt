@@ -1,0 +1,248 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2027년 1월 1일 작성 · 2027년 1월 1일 오전 7시 40분 확인 · 돈되는 노트</p>
+<p>새해 첫날 아침이에요. 어제 저녁까지만 해도 "담뱃세 443원이 사라진다", "하루 41억 원이 증발한다"고 난리였는데, 자정을 두 시간 앞두고 국회에서 극적으로 합의가 됐어요. 결론부터 말하면 담뱃값은 그대로, 1주택 재산세 특례는 3년 더 이어지지만 2027년 고지서는 조금 올라요. 반대로 지원이 뚝 끊긴 것도 3개 있어요.</p>
+<p>어제 저녁 글에서 "밤사이 결론이 안 나면 1월 1일 반출분부터 443원이 사라진다"고 썼는데, 그 최악의 경우는 일어나지 않았어요. 대신 "세금은 걷는데 돈을 담을 그릇은 안 생겼다"는 새로운 걸 발견했죠. 하나씩 풀어 볼게요.</p>
+
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>일몰법 8건 중 5건 공포</strong> — 지방세법·지방세기본법·지방세특례제한법·청년고용촉진특별법·예금자보호법이 12월 31일 밤 9시 40분 국무회의를 통과해 오늘부터 시행돼요. 지자체 기금관리기본법·세종시 특별법·지방교육재정교부금법 3건은 오늘 0시로 효력이 끝났어요.</li>
+<li><strong>담뱃세 443원은 이름만 바뀌어요</strong> — 2027~2029년 소방분 지역자원시설세 221.5원 + 지방주거복지세 221.5원, 2030년부터 지방주거복지세 443원. 담뱃값 4,500원은 안 변해요.</li>
+<li><strong>재산세 특례 연장, 고지서는 인상</strong> — 공시 5억 원 1주택 본세가 2026년 26만 원에서 2027년 산출 42만 원이 되고, 세부담상한 덕에 첫해 고지서는 28만 6,000원이에요. 생애최초 300만 원·전기차 90만 원도 확정됐어요.</li>
+</ol>
+</div>
+
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>새해 0시, 뭐가 끝나고 뭐가 살아났나요?</li>
+<li>일몰법 8건, 최종 명단부터 정리해 볼게요</li>
+<li>담뱃세 443원, 없어진 게 아니라 이름만 바뀌었어요</li>
+<li>2027년부터 2030년까지, 443원은 이렇게 움직여요</li>
+<li>"담뱃값 오르나요?" 아니요, 4,500원 그대로예요</li>
+<li>지방주거복지세는 걷는데, 기금은 아직 없어요</li>
+<li>5억 아파트 재산세, 26만 원에서 42만 원이 돼요</li>
+<li>여기서 함정! 44% 비율은 2026년까지만이었어요</li>
+<li>세부담상한 덕에 첫해 고지서는 조금 덜 올라요</li>
+<li>생애최초 300만 원·오피스텔, 전기차 90만 원도 확정</li>
+<li>조용히 연장된 것들 — 청년 3%, 저축은행 특별계정</li>
+<li>1월 1일부터 멈춘 3가지, 1월에 다시 한다고 해요</li>
+<li>지금 해둘 일 체크리스트</li>
+</ol>
+</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-01-morning/cover.jpg" alt="국회의사당과 새해 일출 앞, 거대한 담배갑 저울에서 소방차와 아파트로 금화가 반반씩 쏟아지는 일러스트">
+<p class="pc-cap">담배 한 갑에 붙는 443원은 소방과 주거복지에 반반씩 간다. (일러스트)</p>
+
+<h2>새해 0시, 뭐가 끝나고 뭐가 살아났나요?</h2>
+<p>국회가 12월 29일부터 사흘 내내 필리버스터로 버텼어요. 그런데 2026년 12월 31일 오후 8시께, 자정까지 4시간을 남기고 여야가 합의했어요. 그 직후 본회의에서 지방세기본법은 154명, 지방세법은 155명 전원 찬성으로 통과됐고, 국민의힘 의원들은 표결에 빠졌어요.</p>
+<p>밤 9시에 한성숙 국무총리 주재로 임시국무회의가 열려 40분쯤 뒤 법률공포안 5건과 대통령령안 3건을 의결했어요. 그래서 오늘 1월 1일 0시를 기준으로 법 8건이 5건과 3건으로 갈렸답니다. 5건은 오늘부터 바로 시행이고, 3건은 효력이 끊겨 1월에 다시 발의된다고 해요.</p>
+
+<h2>일몰법 8건, 최종 명단부터 정리해 볼게요</h2>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>법</th><th>결과</th><th>뭐가 달라지나</th></tr>
+<tr><td class="h">지방세법</td><td class="ok">살아남음</td><td class="l">담뱃세 443원을 소방·주거복지로 전환, 1주택 재산세 특례 2029년까지</td></tr>
+<tr><td class="h">지방세기본법</td><td class="ok">살아남음</td><td class="l">지방주거복지세 세목 신설, 과태료 5,000만 원, 이행강제금 1일 300만 원</td></tr>
+<tr><td class="h">지방세특례제한법</td><td class="ok">살아남음</td><td class="l">지방세 감면 연장, 생애최초 300만 원·오피스텔, 전기차 90만 원</td></tr>
+<tr><td class="h">청년고용촉진특별법</td><td class="ok">살아남음</td><td class="l">공공기관 청년 의무고용 3%, 2029년까지</td></tr>
+<tr><td class="h">예금자보호법</td><td class="ok">살아남음</td><td class="l">저축은행 구조조정 특별계정 1년 연장</td></tr>
+<tr><td class="h">지방교육재정교부금법</td><td class="warn">멈춤</td><td class="l">디지털교육혁신 특별교부금 2027년 6,310억 원 근거 상실</td></tr>
+<tr><td class="h">세종특별자치시 설치 특별법</td><td class="warn">멈춤</td><td class="l">세종시·세종시교육청 재정 보정 756억 원 근거 상실</td></tr>
+<tr><td class="h">지자체 기금관리기본법</td><td class="warn">멈춤</td><td class="l">지방주거복지기금 설치 근거 상실</td></tr>
+</table>
+</div>
+
+<h2>담뱃세 443원, 없어진 게 아니라 이름만 바뀌었어요</h2>
+<p>2026년까지는 담배소비세 1,007원의 43.99%인 443원이 지방교육세였어요. 이게 12월 31일로 기한이 끝나서 "담뱃세가 사라진다"고 했던 건데, 새 지방세법이 같은 돈을 두 이름으로 나눠 다시 만들었어요.</p>
+<p>2029년 12월 31일까지는 소방분 지역자원시설세 21.995%와 지방주거복지세 21.995%로 절반씩 걷고, 2030년부터는 지방주거복지세 43.99% 하나로 합쳐요. 1,007원씩 곱해 보면 221.49원 + 221.49원 = 442.98원이라 2026년과 똑같아요. 세목별로 1원을 버리면 221원+221원=442원이 될 수도 있어서 1원 차이는 날 수 있어요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>시기</th><th>세목</th><th>갑당</th></tr>
+<tr><td class="h">2026년</td><td>지방교육세 43.99%</td><td>443원</td></tr>
+<tr><td class="h">2027~2029년</td><td>소방분 지역자원시설세 21.995% + 지방주거복지세 21.995%</td><td>221.5원 + 221.5원</td></tr>
+<tr><td class="h">2030년~</td><td>지방주거복지세 43.99%</td><td>443원</td></tr>
+</table>
+</div>
+<p>지방자치단체가 조례로 세율을 ±50% 안에서 올리거나 내릴 수 있는 조항도 생겼어요. 2027~2029년 기준으로 11.0~33.0%(110.7~332.2원) 사이인데, 1월 1일 아침 기준으로 인하 조례가 확정된 시·도는 없어요.</p>
+
+<h2>2027년부터 2030년까지, 443원은 이렇게 움직여요</h2>
+<p>연 1조 5,000억 원이 2027~2029년에는 소방 7,500억 원과 주거복지 7,500억 원으로 반반씩 나뉘어요. 하루 41.1억 원, 한 달 1,250억 원꼴이고요. 경기도는 내년 소방 목적재원으로 약 1,980억 원(추계)을 받게 됐고, 여기에 국가예산 미래대응기금 소방재정 2조 원 중 경기도 몫 약 3,160억 원을 더하면 5,000억 원 정도가 새로 붙어요.</p>
+<p>2030년부터는 1조 5,000억 원 전액이 지방주거복지세로 들어가요. 공공주택 건설·운영, 주택 공급, 주거환경 정비 같은 곳에 쓰이는 돈이에요.</p>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-01-morning/chart1.png" alt="일몰법 8건 공포 5건과 효력 상실 3건 보드, 2027년 재원 규모 비교 막대 차트">
+<p class="pc-cap">살아남은 5건과 멈춘 3건, 재원 규모를 한눈에 비교했어요. (차트)</p>
+
+<h2>"담뱃값 오르나요?" 아니요, 4,500원 그대로예요</h2>
+<p>담뱃값 4,500원은 2015년 이후 한 번도 안 바뀌었어요. 세금 총액이 443원 그대로라 편의점 가격표도 그대로예요. 담배 한 갑에 붙는 세금·부담금은 3,323원(73.8%)이고 원가·이익은 1,177원으로 2026년과 똑같아요.</p>
+<p>담배는 제조장에서 꺼내는 순간 과세돼요. 1월 1일 0시 이후 반출분부터 새 세목이 붙기 때문에, 12월 31일 밤에 꺼낸 담배와 1월 1일 새벽에 꺼낸 담배 사이에도 갑당 총액 차이는 없어요. 이름표만 바뀐 거예요.</p>
+<div class="pc-case">
+<p class="who">헷갈리기 쉬운 경계 1 — 12월 31일 밤 반출과 1월 1일 새벽 반출</p>
+<p>1분 차이지만 붙는 세목 이름이 달라져요. 전자는 지방교육세, 후자는 소방분 지역자원시설세와 지방주거복지세예요. 금액은 똑같이 443원이라 "자정 넘기면 싸진다"거나 "비싸진다"는 이야기는 둘 다 틀려요.</p>
+</div>
+
+<h2>지방주거복지세는 걷는데, 기금은 아직 없어요</h2>
+<p>여기서 좀 황당한 부분이 나와요. 지방세법은 지방주거복지세를 새로 만들었는데, 그 돈을 모아 둘 지방주거복지기금을 만들 근거는 지방자치단체 기금관리기본법에 있었어요. 그 법이 끝내 통과되지 못한 거죠.</p>
+<p>아주경제는 "세금을 걷을 근거는 마련했지만 공공임대주택 공급과 빈집 정비 등에 쓸 기금 설치는 해를 넘기게 됐다"고 전했어요. 2027년 1분기에 걷히는 7,500억 원은 당분간 기금 없이 시·도 세입으로 편성돼요. 기금이 언제 생기고 얼마를 적립할지는 1월 재입법을 봐야 확정돼요.</p>
+<div class="pc-case">
+<p class="who">헷갈리기 쉬운 경계 2 — 세금은 오늘부터, 기금은 나중에</p>
+<p>1월 1일부터 담뱃세를 소방분 지역자원시설세와 지방주거복지세로 걷는 건 바로 시행돼요. 하지만 그 돈을 담아 공공임대주택 사업에 쓰는 기금은 아직 문이 안 열렸어요. 걷는 시점과 쓰는 시점이 어긋난 상태라고 보면 돼요.</p>
+</div>
+
+<h2>5억 아파트 재산세, 26만 원에서 42만 원이 돼요</h2>
+<p>1세대 1주택 재산세 특례(표준세율에서 0.05%포인트 인하)가 2029년 12월 31일까지 3년 연장됐어요. 대상은 공시가격 9억 원 이하 1세대 1주택이고요. 그런데 특례만 연장된 게 아니라, 과세표준을 만드는 공정시장가액비율이 2027년부터 60%로 돌아가요.</p>
+<p>공시 5억 원이면 과세표준이 2026년 2억 2,000만 원(44%)에서 2027년 3억 원(60%)으로 커져요. 그래서 본세가 26만 원에서 42만 원으로 오르고, 지방교육세 20%를 더하면 50만 4,000원이 산출돼요. 다만 세부담상한이 걸려서 첫해 실제 고지 본세는 28만 6,000원이에요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>공시가격</th><th>2026년 본세</th><th>2027년 산출</th><th>세부담상한 적용 고지</th></tr>
+<tr><td class="h">3억 원</td><td>9만 9,000원</td><td>18만 원</td><td>10만 3,950원</td></tr>
+<tr><td class="h">5억 원</td><td>26만 원</td><td>42만 원</td><td>28만 6,000원</td></tr>
+<tr><td class="h">6억 원</td><td>34만 8,000원</td><td>63만 원</td><td>38만 2,800원</td></tr>
+<tr><td class="h">8억 원</td><td>63만 원</td><td>105만 원</td><td>81만 9,000원</td></tr>
+<tr><td class="h">9억 원</td><td>78만 7,500원</td><td>126만 원</td><td>102만 3,750원</td></tr>
+</table>
+</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-01-morning/chart2.png" alt="담뱃세 443원 전환 구조 2026·2027~2029·2030년 막대와 1주택 재산세 2026·2027·일몰 가정 비교 차트">
+<p class="pc-cap">왼쪽은 담뱃세 443원의 세목 이동, 오른쪽은 공시가격별 1주택 재산세 본세예요. (차트)</p>
+
+<h2>여기서 함정! 44% 비율은 2026년까지만이었어요</h2>
+<p>지방세법 시행령 제109조를 보면 주택 공정시장가액비율은 원래 60%예요. "2026년도에 납세의무가 성립하는 재산세"에만 1세대 1주택에게 43~45%를 적용한다는 단서가 붙어 있었어요. 2026년 5월 29일에 1년짜리로 만든 조항이에요.</p>
+<p>12월 31일 국무회의에서 의결된 지방세법 시행령 개정안에도 이 비율을 2027년까지 늘리는 내용은 없었어요. 그래서 2027년 6월 1일 기준 재산세부터는 1주택도 60%가 적용돼요. 특례 연장으로 아낀 15만 원보다 비율이 오르면서 늘어나는 16만 원이 더 커서, 결과적으로 2026년보다 16만 원 오른 42만 원이 산출되는 거예요.</p>
+<p>2027년 시행령을 또 고쳐서 비율을 낮출 수는 있지만, 1월 1일 아침 기준으로는 정해진 게 없어요.</p>
+<div class="pc-case">
+<p class="who">헷갈리기 쉬운 경계 3 — 공시 9억 원과 9억 1,000만 원</p>
+<p>9억 원은 특례 대상이라 2027년 본세가 126만 원이에요. 딱 1,000만 원 높은 9억 1,000만 원은 특례에서 빠져 153만 2,400원이 돼요. 같은 동네, 같은 평수라도 공시가격 9억 원 선을 넘으면 27만 원 넘게 더 내는 구조예요.</p>
+</div>
+
+<h2>세부담상한 덕에 첫해 고지서는 조금 덜 올라요</h2>
+<p>주택 재산세는 직전 연도 재산세액의 105%(공시 3억 원 이하), 110%(6억 원 이하), 130%(6억 원 초과)를 넘을 수 없어요. 이 경과조치는 2028년 12월 31일까지 이어져요. 그래서 2027년 고지서는 산출세액이 아니라 상한액으로 나와요.</p>
+<p>공시 5억 원이면 2026년 26만 원에서 10% 오른 28만 6,000원, 6억 원은 38만 2,800원, 9억 원은 30% 오른 102만 3,750원이에요. 8억·9억 원은 상한율이 높아서 2년이면 산출세액까지 올라가고, 5억 원은 6년이 걸려요.</p>
+
+<h2>생애최초 300만 원·오피스텔, 전기차 90만 원도 확정</h2>
+<p>생애최초 취득세 감면은 40세 미만이면 300만 원까지 받아요. 오피스텔도 감면 대상에 들어왔고, 전용 60㎡ 이하이면서 3억 원(수도권 6억 원) 이하인 오피스텔은 나이와 상관없이 300만 원 한도예요.</p>
+<p>5억 원 아파트를 40세 미만이 처음 산다면 취득세 500만 원에서 300만 원을 빼고 200만 원만 내요. 지방교육세 50만 원은 따로 붙어요. 전기차 취득세는 2027년 90만 원, 2028~2029년 70만 원 한도로 줄어들어요. 6,000만 원 전기차는 2027년에 330만 원, 2028년에는 350만 원이에요.</p>
+<div class="pc-case">
+<p class="who">헷갈리기 쉬운 경계 4 — 3억 원 오피스텔 생애최초</p>
+<p>오피스텔 취득세는 4%라서 3억 원이면 1,200만 원이에요. 여기서 300만 원을 빼면 900만 원이고, 지방교육세 120만 원과 농어촌특별세 60만 원까지 더하면 실제 부담은 1,080만 원이에요. 같은 값 아파트보다 여전히 세 배 가까이 비싸요.</p>
+</div>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>제도</th><th>2027년</th><th>기한</th></tr>
+<tr><td class="h">생애최초(40세 미만)</td><td>300만 원 한도</td><td>2028-12-31</td></tr>
+<tr><td class="h">생애최초 오피스텔</td><td>300만 원 한도</td><td>2028-12-31</td></tr>
+<tr><td class="h">전세사기 피해자</td><td>최대 200만 원</td><td>2029-12-31</td></tr>
+<tr><td class="h">전기차 취득세</td><td>90만 원 한도</td><td>2028~2029년 70만 원</td></tr>
+<tr><td class="h">비수도권 준공 후 미분양</td><td>취득세 중과 제외</td><td>2027-12-31</td></tr>
+</table>
+</div>
+<p>이 밖에 근린생활시설·판매시설을 대수선해 기숙사·오피스텔·도시형 생활주택으로 용도 변경할 때 취득세를 면제하는 조항도 2027년 12월 31일까지 연장됐어요. 준공 후 미분양 아파트를 감면받고 3년 안에 팔거나 증여하면 감면세액을 추징하는 규정도 새로 생겼어요.</p>
+
+<h2>조용히 연장된 것들 — 청년 3%, 저축은행 특별계정</h2>
+<p>청년고용촉진특별법 때문에 공공기관과 지방공기업은 매년 정원의 3% 이상을 청년 미취업자로 뽑아야 해요. 이 의무가 2029년 12월 31일까지 3년 더 이어져요. 예금자보호법의 상호저축은행 구조조정 특별계정은 2027년 12월 31일까지 1년 연장됐어요.</p>
+<p>지방세기본법도 바뀌었어요. 세무공무원 질문에 거짓말하거나 조사를 거부하면 과태료가 500만 원에서 5,000만 원으로 오르고, 장부를 안 내면 하루에 300만 원 이하의 이행강제금이 붙어요.</p>
+
+<h2>1월 1일부터 멈춘 3가지, 1월에 다시 한다고 해요</h2>
+<p>디지털교육혁신 특별교부금은 2027년 6,310억 원이 잡혀 있었는데 법적 근거가 끊겼어요. 세종시와 세종시교육청에 가던 재정 보정 756억 원(세종시 240억·세종시교육청 516억)도 멈췄고요. 지방주거복지기금은 만들지 못했어요.</p>
+<p>SBS는 여야가 이 3건을 1월 안에 다시 처리하기로 합의했다고 했어요. 다만 언제부터 다시 적용되고 공백 기간을 소급해 채워 주는지는 새 법안 부칙에 달려서, 1월 1일 아침에는 확정되지 않았어요.</p>
+
+<h2>지금 해둘 일 체크리스트</h2>
+<div class="pc-check">
+<p>2027년 1월에 확인할 것</p>
+<ul>
+<li>담뱃값 4,500원 그대로인지 확인하고 인상 루머는 접기</li>
+<li>올해 집 살 계획이면 잔금일 기준으로 생애최초·40세 미만 300만 원 해당 여부 확인</li>
+<li>전기차는 2027년 안에 등록해야 90만 원 감면</li>
+<li>6월 1일 전에 1세대 1주택·공시 9억 원 이하 요건 확인</li>
+<li>7월 고지서에서 세부담상한과 도시지역분 나눠 보기</li>
+</ul>
+</div>
+
+<h2>자주 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<div class="q">Q. 담뱃값 4,500원, 오늘부터 오르는 건가요?</div><p>A. 아니에요. 담배 한 갑에 붙는 세금·부담금 합계는 3,323원 그대로예요. 443원의 이름이 지방교육세에서 소방분 지역자원시설세 221.5원과 지방주거복지세 221.5원으로 바뀌는 거라서 편의점 가격표는 안 바뀌어요. 2030년부터는 그 443원이 전부 지방주거복지세로 바뀌어요.</p>
+<div class="q">Q. 재산세 특례가 연장됐는데 왜 2027년 고지서는 올라가요?</div><p>A. 특례세율은 3년 더 이어지지만, 1주택 공정시장가액비율 43~45%는 2026년 납세의무 성립분에만 붙은 한시 조항이었어요. 2027년 6월 1일 기준으로 다시 60%가 적용되니까 5억 원 아파트 본세가 26만 원에서 42만 원(산출 기준)으로 뛰고, 세부담상한 110% 덕에 첫해 고지서는 28만 6,000원이 돼요.</p>
+<div class="q">Q. 1월 1일부터 멈춘 3법, 다시 되면 소급해서 받나요?</div><p>A. 여야가 1월 안에 다시 처리하기로 했지만 부칙에서 소급 적용 여부와 적용 시점을 정해야 해서, 2027년 1월 1일 아침 기준으로는 확정되지 않았어요. 디지털교육혁신 특별교부금 2027년 몫 6,310억 원과 세종시 재정특례 756억 원은 그 공백 기간만큼 지급 근거가 없는 상태예요.</p>
+</div>
+
+<h2>확인한 자료와 원문 링크 모음</h2>
+<p>아래 자료를 2027년 1월 1일 오전 7시 40분에 직접 확인해 정리했어요. 확정된 내용과 1월에 다시 정할 내용을 나눠 적었어요.</p>
+<div class="pc-links">
+<strong>정부·법령 원문</strong>
+<ul class="pc-src">
+<li><a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156796293">대한민국 정책브리핑 — 제57회 임시국무회의 결과 브리핑(2026-12-31)</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95">국가법령정보센터 — 지방세법</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95">지방세기본법</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95">지방세특례제한법</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9">국가법령정보센터 — 지방세법 시행령 제109조(공정시장가액비율)</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>보도</strong>
+<ul class="pc-src">
+<li><a href="https://www.yna.co.kr/view/MYH20261231018800038">연합뉴스 — 임시국무회의 일몰법 5건 의결(2026-12-31 22:11)</a></li>
+<li><a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008919019">SBS — 일몰법안 5건 극적 처리(2027-01-01 06:26)</a></li>
+<li><a href="https://www.ajunews.com/view/20261231234924760">아주경제 — 일몰법 8건 중 5건 처리(2026-12-31 23:51)</a></li>
+<li><a href="https://www.fnnews.com/news/202612312301477068">파이낸셜뉴스(뉴스1) — 일몰 앞두고 심야 국무회의(2026-12-31 23:01)</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>같이 보면 좋은 글</strong>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-tobacco-tax-443-sunset-bills.html">Blogger — 2027년 담뱃세 하루 40억 증발, 일몰법 8건 무산·한 갑 443원 공백</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-homeowner-property-tax-special-sunset.html">Blogger — 2027년 1주택 재산세 특례 0.05%p 일몰?</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-local-tax-special-act-passed.html">Blogger — 2027년 지방세특례법 국회 통과</a> · <a href="https://mystory20808.tistory.com/60">티스토리 판</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-ev-excise-tax-143.html">Blogger — 2027년 전기차 개소세 143만 원</a> · <a href="https://mystory20808.tistory.com/59">티스토리 판</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-first-home-acquisition-tax-300.html">Blogger — 2027년 생애최초 취득세 300만 원</a> · <a href="https://mystory20808.tistory.com/51">티스토리 판</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2028-stock-valuation-pbr-inheritance-tax.html">Blogger — 2028년 주가누르기 상속세 폭탄</a></li>
+<li><a href="https://turtlepark88-lab.github.io/">돈되는노트 계산기·가이드 모음</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2027/01/2027-sunset-bills-5-passed-3-lapsed.html">Blogger — 2027년 일몰법 5건 극적 통과, 담뱃세 443원·1주택 재산세 확정</a></li>
+</ul>
+</div>
+<div class="pc-notice">2027년 1월 1일 오전 7시 40분 기준 보도와 법령 원문으로 정리한 일반 안내예요. 1월 재입법과 2027년 시행령 개정 결과에 따라 달라질 수 있어요.</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-01-morning/action.jpg" alt="눈 내린 아파트 앞에서 30대 부부가 세금 고지서 봉투를 들고 새해 달력을 바라보는 일러스트">
+<p class="pc-cap">특례는 이어지지만 고지서 숫자는 오른다. 새해 첫날 확인할 것은 세목과 비율이에요. (일러스트)</p>
+</div>
