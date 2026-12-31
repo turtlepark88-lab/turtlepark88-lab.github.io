@@ -1,0 +1,249 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2026년 12월 31일 작성 · 2026년 12월 31일 저녁 5시 50분 기준 · 지방세법·국회법 원문과 보도 확인 · 돈되는 노트</p>
+<p>해가 넘어가기 직전인데 국회가 오늘도 멈춰 있어요. 12월 31일 오후 5시 50분, 한병도·정점식 원내대표가 두 번 만났지만 "합의된 게 없다"로 끝났고, 오늘 자정에 효력이 끝나는 일몰법 8건은 하나도 더 처리되지 않았어요.</p>
+<p>그중에서도 제일 급한 게 담배소비세분 지방교육세예요. 담배 한 갑(4,500원)에 붙는 443원, 1년에 1조 5,000억 원이죠. 하루로 따지면 41.1억 원이에요. 2027년 1월 1일부터 이 세금을 걷을 근거가 없어져요. 내 담뱃값이 내려가는 건 아니고요, 학교·소방·주거복지·세종시로 가던 돈이 멈춰요.</p>
+
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>12월 31일 오후 5시 50분 현재 일몰법 8건은 확정된 게 없다.</strong> 29일 통과한 3건도 정부 이송·국무회의·공포를 못 하면 1월 1일 효력을 잃어요.</li>
+<li>안 넘긴 5건 중 지방세법이 무산되면 <strong>한 갑 443원(담배소비세 1,007원×43.99%)</strong>이 2026년 12월 31일로 끝나요. 하루 41.1억 원, 한 달이면 1,233억 원이에요.</li>
+<li>임시국무회의는 <strong>오후 7시</strong> 예정이에요. 31일 자정까지 이송·의결·공포가 끝나야 살아나고, 아니면 세종시 756억·디지털교육 6,310억·소방·주거복지 7,500억씩도 멈춰요.</li>
+</ol>
+</div>
+
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>12월 31일 저녁 국회 상황과 남은 시간표</li>
+<li>담뱃세 443원이 어디서 나온 숫자인지</li>
+<li>한 갑 4,500원 중 세금 3,323원 구조와 1월 1일 공백 영향</li>
+<li>통과 3건과 못 넘긴 5건, 각각 뭐가 걸려 있나</li>
+<li>필리버스터 179석 계산과 여야·범여 4당 입장</li>
+<li>담뱃값 인하 질문, 경계 사례, 시나리오와 체크리스트</li>
+</ol>
+</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2026-12-31-evening/cover.jpg" alt="담배갑에서 금화가 흩어지고 국회·학교·소방서·아파트가 보이는 수채화 일러스트">
+<p class="pc-cap">담배 한 갑 443원, 하루 41.1억 원이 국회 문턱을 못 넘고 있어요. (일러스트)</p>
+
+<h2>12월 31일 저녁, 국회에서 무슨 일이 있었길래</h2>
+<p>29일 본회의에서 청년고용촉진특별법·예금자보호법·지방세특례제한법 3건은 통과했어요. 그 직후 국민의힘이 지방세기본법에 필리버스터를 걸었고, 남은 5건은 사흘째 표결을 못 하고 있어요.</p>
+<p>오늘은 오후 2시 20분부터 의장실에서 40여 분, 3시 35분부터 운영위원장실에서 33분, 두 번 만났는데 둘 다 빈손이었어요. 국회의장실이 본 정부 이송 마지노선은 오후 4~5시였고, 임시국무회의는 오후 7시예요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>시각</th><th>무슨 일</th><th>결과</th></tr>
+<tr><td class="h">12-29</td><td class="l">일몰법 3건 의결, 국민의힘 필리버스터 시작</td><td>3건 통과·5건 계류</td></tr>
+<tr><td class="h">12-31 14:20</td><td class="l">의장실 회동 40여 분</td><td>합의 없음</td></tr>
+<tr><td class="h">12-31 15:35</td><td class="l">운영위원장실 재회동 33분</td><td>합의 없음</td></tr>
+<tr><td class="h">12-31 16~17시</td><td class="l">국회의장실 이송 마지노선</td><td>지남</td></tr>
+<tr><td class="h">12-31 19:00</td><td class="l">임시국무회의 예정</td><td>이송이 전제</td></tr>
+<tr><td class="h">12-31 24:00</td><td class="l">이송·의결·공포·관보 게재 마감</td><td>못 하면 일몰</td></tr>
+</table>
+</div>
+<p class="pc-cap">표 1. 12월 31일 일몰법 처리 시간표(국회·언론 보도 종합).</p>
+
+<h2>담뱃세 443원, 한 갑 팔 때마다 어디로 갔나</h2>
+<p>담배 한 갑엔 담배소비세 1,007원이 붙어요. 이 금액의 43.99%(1만분의 4,399)가 담배소비세분 지방교육세로 다시 붙어요. 1,007×0.4399=442.98원, 반올림해서 443원이에요.</p>
+<p>이 조항은 2010년 지방세법 부칙에 2026년 12월 31일까지 유효하다고 적혀 있어요. 2024년에 두 해 더 늘렸는데, 이번엔 기한을 늘리는 대신 소방분 지역자원시설세랑 지방주거복지세로 옮기는 법안(대안 2224180)이 통과돼야 이어지는 구조예요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>항목</th><th>갑당(원)</th><th>비율</th></tr>
+<tr><td class="h">담배소비세</td><td>1,007</td><td>22.4%</td></tr>
+<tr><td class="h">개별소비세</td><td>594</td><td>13.2%</td></tr>
+<tr><td class="h warn">지방교육세</td><td class="warn">443</td><td>9.8%</td></tr>
+<tr><td class="h">부가가치세</td><td>409</td><td>9.1%</td></tr>
+<tr><td class="h">국민건강증진부담금</td><td>841</td><td>18.7%</td></tr>
+<tr><td class="h">폐기물부담금</td><td>24</td><td>0.5%</td></tr>
+<tr><td class="h">연초경작지원사업 출연금</td><td>5</td><td>0.1%</td></tr>
+<tr><td class="h">세금·부담금 합계</td><td class="warn">3,323</td><td>73.8%</td></tr>
+<tr><td class="h">원가·이익 등</td><td>1,177</td><td>26.2%</td></tr>
+</table>
+</div>
+<p class="pc-cap">표 2. 궐련 한 갑 4,500원 기준(지방세법·국회예산정책처 '2026 대한민국 조세').</p>
+<p>4,500원이라는 가격은 2015년 이후 11년째 그대로예요. 세금·부담금 3,323원 안에서 담배소비세 1,007원도 이번 일몰 대상은 아니에요. 12월 31일에 끝나는 건 443원 한 줄이에요.</p>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2026-12-31-evening/chart1.png" alt="입법 공백 기간별 누적 세수 손실 막대그래프와 담배 한 갑 세금·부담금 3,323원 분해 차트">
+<p class="pc-cap">왼쪽: 공백 3~90일 누적 세수 손실, 오른쪽: 한 갑 4,500원 중 지방교육세 443원의 위치. (돈되는노트 제작)</p>
+
+<h2>내 담뱃값도 443원 내려요? (아니에요)</h2>
+<p>세금이 사라진다니까 제일 많이 나오는 질문이 "그럼 담뱃값이 싸지나요?"인데요, 아니에요. 4,500원은 제조사가 정하는 소매가이고 정부가 내려 주는 구조가 아니에요. 담배소비세 1,007원, 개별소비세 594원은 그대로 붙어요.</p>
+<p>443원은 제조사가 담배를 제조장에서 꺼내는(반출하는) 순간을 기준으로 붙어요. 1월 1일부터 반출하면 그 443원을 낼 근거가 없어요. 나중에 법을 고쳐도 이미 나간 물량에는 소급해서 못 매겨요(지방세기본법 제20조 제2항). 그래서 혜택은 소비자가 아니라 1월 1일~법 개정 전 사이에 반출하는 쪽으로 가요.</p>
+
+<h2>1월 1일부터 멈출 수 있는 혜택 8가지</h2>
+<p>8건을 "내 생활 기준"으로 바꿔 보면 이래요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>법안</th><th>1월 1일부터</th><th>규모</th></tr>
+<tr><td class="h">지방세법(담배분)</td><td class="l">443원 과세 근거 소멸, 소방·주거복지로 가려던 세원 중단</td><td>연 1조 5,000억</td></tr>
+<tr><td class="h">지방세법(1주택 특례·가상자산)</td><td class="l">1세대 1주택 재산세 특례 연장 무산, 가상자산 지방소득세 2027년 과세</td><td>공시 5억 기준 15만 원 등</td></tr>
+<tr><td class="h">지방세특례제한법</td><td class="l">전세사기 피해자·농어민·벤처기업·생애최초·전기차 감면 근거 소멸</td><td>7,000억 원대</td></tr>
+<tr><td class="h">지방세기본법·기금법</td><td class="l">지방주거복지세 세목·지방주거복지기금 설치 무산</td><td>7,500억씩 신설 예정</td></tr>
+<tr><td class="h">세종시 특별법</td><td class="l">재정 보정 특례 종료(세종시 240억+교육청 516억)</td><td>756억</td></tr>
+<tr><td class="h">지방교육재정교부금법</td><td class="l">디지털교육혁신 특별교부금 종료(특별교부금 3.8%→3%)</td><td>2027년 6,310억</td></tr>
+<tr><td class="h">청년고용촉진특별법</td><td class="l">공공기관·지방공기업 청년 의무고용 3% 종료</td><td>정원 3%</td></tr>
+<tr><td class="h">예금자보호법</td><td class="l">저축은행 구조조정 특별계정 1년 연장 무산</td><td>1년</td></tr>
+</table>
+</div>
+<p class="pc-cap">표 3. 일몰법 8건 1월 1일 공백 영향.</p>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2026-12-31-evening/chart2.png" alt="일몰법 8건 기의결·계류 상태 보드와 공백 시 재원 규모 막대 차트">
+<p class="pc-cap">기의결 3건과 계류 5건, 그리고 1월 1일 공백 시 멈추는 재원 규모. (돈되는노트 제작)</p>
+
+<h2>이미 통과한 3건도 아직 끝난 게 아니에요</h2>
+<p>국회에서 의결만 하면 효력이 생기는 줄 아시는 분들이 많은데, 법률은 국회의장이 정부로 이송하고 국무회의에서 의결한 뒤 대통령이 공포해 관보에 실려야 효력이 생겨요.</p>
+<p>국회의장실은 본회의가 산회한 뒤에 일괄 이송하는 게 관례이자 원칙이고, 산회 전에 개별 이송한 전례는 없다고 해요. 국민의힘은 국회법 제98조에 산회 후 이송이라는 규정이 없다며 이미 의결된 3건부터 즉시 넘기라고 맞서고요.</p>
+<p>그래서 29일 통과한 청년고용촉진특별법(청년 의무고용 3%→2029년), 예금자보호법(구조조정 특별계정 1년), 지방세특례제한법(지방세 감면)도 아직 효력이 살아난 게 아니에요. 오늘 자정 안에 공포가 안 되면 세 법안도 함께 사라져요.</p>
+
+<h2>아직 못 넘은 5건, 뭐가 걸려 있나</h2>
+<p>5건을 한 줄씩 정리하면 이래요.</p>
+<ul>
+<li><strong>지방세법(대안 2224180):</strong> 담배분 지방교육세 폐지, 소방분 지역자원시설세 21.995%+지방주거복지세 21.995%(2027~2029년), 2030년부터 지방주거복지세 43.99%. 1세대 1주택 재산세 특례 2029년 연장, 가상자산 지방소득세 2029년 유예, 장기대여 차량 비영업용 세율, 취득세 성실신고확인서(세액공제 5%)도 들어 있어요.</li>
+<li><strong>지방세기본법:</strong> 지방주거복지세를 지방세 목적세 세목으로 신설. 과태료 상한 500만→5,000만 원, 세무조사 장부 미제출 이행강제금 1일 300만 원 이하.</li>
+<li><strong>지자체 기금관리기본법:</strong> 시·도에 지방주거복지기금 설치·운용 근거.</li>
+<li><strong>세종시 설치 특별법:</strong> 보통교부세·보통교부금 보정 특례(차액 25% 이내)를 2029년까지 3년 연장. 올해 세종시 240억+교육청 516억=756억 원.</li>
+<li><strong>지방교육재정교부금법:</strong> 디지털교육혁신 특별교부금 특례(특별교부금 3%→3.8%)를 2029년까지 3년 연장. 2027년 6,310억 원 추산.</li>
+</ul>
+<p>세종시교육청은 2013~2026년 7,894억 원을 받았어요. 연평균 564억 원이에요. 특례가 끝나도 보통교부세 전체가 끊기는 건 아니지만, 부족액의 25% 이내 추가분인 756억 원은 빠져요.</p>
+
+<h2>하루 41억·한 달 1,250억, 30일이면 1,233억이에요</h2>
+<p>2024년 결산은 담배소비세 35,025억 원, 담배소비세분 지방교육세 15,422억 원이에요. 연 1조 5,000억 기준으로 하루 41.1억 원, 한 달 1,250억 원이에요. 결산 기준이면 하루 42.3억 원, 한 달 1,285억 원이에요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>공백 기간</th><th>1조 5,000억 기준</th><th>2024년 결산 기준</th></tr>
+<tr><td class="h">7일</td><td>288억 원</td><td>296억 원</td></tr>
+<tr><td class="h">14일</td><td>575억 원</td><td>592억 원</td></tr>
+<tr><td class="h warn">30일</td><td class="warn">1,233억 원</td><td>1,268억 원</td></tr>
+<tr><td class="h">60일</td><td>2,466억 원</td><td>2,535억 원</td></tr>
+<tr><td class="h">90일</td><td>3,699억 원</td><td>3,803억 원</td></tr>
+</table>
+</div>
+<p class="pc-cap">표 4. 입법 공백 기간별 누적 세수 손실.</p>
+<p>여기에 앞당겨 출고하는 몫까지 붙으면 더 커져요. 한 달 공백에 두 달치를 미리 반출한다고 가정하면 1,233억 원에 2,500억 원이 더해져 3,733억 원까지 불어나요. 담배는 소매점에서 팔리는 때가 아니라 제조장에서 반출하는 때 납세의무가 성립하거든요(지방세기본법 제34조 제1항 제4호).</p>
+
+<h2>국민의힘은 왜 필리버스터를 걸었나</h2>
+<p>국민의힘은 조희대 대법원장 탄핵소추에 반발해 모든 법안에 협조하지 않겠다는 방침이에요. 필리버스터를 멈추는 조건으로 탄핵소추 취소 결의안을 본회의에 올리라고 요구하고 있어요.</p>
+<p>정점식 원내대표는 "본회의가 산회해야만 법안을 이송할 수 있다는 법적 근거는 아무것도 없다"면서 이미 의결된 3건부터 넘기라고 했어요.</p>
+
+<h2>민주당은 왜 산회 후 이송을 고집하나</h2>
+<p>국회의장실과 민주당은 본회의가 끝나기 전에는 이미 의결된 법안도 수정될 수 있어서 산회 후 일괄 이송이 원칙이라고 해요. 산회 전 개별 이송 전례가 한 번도 없다는 게 국회사무처 설명이에요.</p>
+<p>한병도 원내대표는 국민의힘 주장을 "국회법을 왜곡한 가짜뉴스"라고 했고, 담배세 하루 40억 원 공백의 책임은 국민의힘에 있다고 말했어요.</p>
+
+<h2>범여권 4당까지 발목을 잡은 이유</h2>
+<p>필리버스터를 강제로 끝내려면 종결 동의안을 낸 뒤 24시간이 지나야 하고, 재적의원 5분의 3인 180석 이상이 찬성해야 해요(국회법 제106조의2). 민주당 161석에 범여권 4당 18석을 합치면 179석, 1석이 모자라요.</p>
+<p>조국혁신당·진보당·기본소득당·사회민주당은 29일 청해부대 파병 연장 수정동의안이 민생 법안보다 먼저 처리된 데 반발해 종결 표결에 협조하지 않겠다고 했어요. 그래서 종결 동의안 자체가 제출되지 않았어요.</p>
+
+<h2>1월 1일 지나면 어떻게 되나요 — 시나리오</h2>
+<p>① 자정 전 극적 합의: 오후 7시 임시국무회의 전에 이송이 끝나고 8건이 모두 공포돼요. 이송 마지노선이 이미 지나서 시간이 아주 촉박해요.</p>
+<p>② 통과 3건만 살아남음: 산회·이송·공포가 이뤄져 3건은 효력 유지, 못 넘긴 5건은 일몰. 담배분 1조 5,000억, 세종시 756억, 디지털교육 6,310억, 소방·주거복지 재원이 멈춰요.</p>
+<p>③ 8건 모두 무산: 기의결 3건까지 폐기. 지방세 감면 7,000억대, 청년 의무고용 3%, 예금자보호 특별계정까지 효력을 잃고 법안을 처음부터 다시 발의해야 해요.</p>
+<p>앞서 2022년 말에도 안전운임제, 30인 미만 추가연장근로제, 건강보험 국고지원 연장이 일몰했어요. 건강보험은 2023년, 안전운임제는 2025년에 다시 들어왔지만 추가연장근로제는 없이 끝났어요.</p>
+
+<h2>헷갈리기 쉬운 경계 4가지</h2>
+<div class="pc-case">
+<p class="who">밤 11시 59분 반출과 0시 1분 반출</p>
+<p>12월 31일 밤 11시 59분에 제조장에서 나가면 443원이 붙어요. 1월 1일 0시 1분에 나가면 붙일 근거가 없어요. 기준은 소매점 판매일이 아니라 반출 시각이에요.</p>
+</div>
+<div class="pc-case">
+<p class="who">나중에 법을 고쳐도 소급 추징은 없어요</p>
+<p>지방세기본법 제20조 제2항이 납세의무가 성립한 거래에 새 법을 소급 적용하지 못하게 해요. 1월 중순에 재입법을 해도 공백기 반출분은 그대로 비과세로 남아요.</p>
+</div>
+<div class="pc-case">
+<p class="who">전자담배도 같은 43.99%</p>
+<p>궐련형 전자담배(20개비당 897원)는 약 395원, 액상형(1㎖당 628원)은 약 276원이 지방교육세예요. 담배 종류와 상관없이 담배소비세액의 43.99%가 붙어요.</p>
+</div>
+<div class="pc-case">
+<p class="who">수입담배도 같은 시점</p>
+<p>수입담배는 보세구역에서 반출하거나 국내로 반입하는 때 납세의무가 성립해요. 국내 제조담배와 같은 날 같은 방식으로 443원 과세 근거가 끝나요.</p>
+</div>
+
+<h2>집·차·교육·청년고용, 내 생활에 미치는 영향</h2>
+<p>집: 1세대 1주택 재산세 특례(공시 9억 이하 표준세율 0.05%p 감면)를 2029년까지 연장하는 조항이 지방세법에 들어 있어요. 이게 무산되면 2027년 재산세부터 특례가 사라져요. 전세사기 피해주택 취득세·재산세 감면도 지방세특례제한법 공포 여부에 걸려 있어요.</p>
+<p>차: 전기차 취득세 감면(140만→2027년 90만→2028~2029년 70만 원)과 장기대여 차량 비영업용 세율 적용이 걸려 있어요. 청년고용: 공공기관·지방공기업 정원 3% 이상 청년 의무채용이 걸려 있어요. 교육: 디지털교육혁신 특별교부금 6,310억 원과 세종시교육청 516억 원이 걸려 있어요.</p>
+<p>담배: 소매가 4,500원은 그대로예요. 443원이 사라지는 건 가격이 아니라 세금이에요.</p>
+<p>정리하면 이번 일몰은 "세금이 사라져서 내가 이득을 보는" 구조가 아니에요. 1월 1일 이후 반출되는 담배에서 빠지는 443원은 소비자 가격이 아니라 교육청·소방·주거복지로 가던 재원이고, 공백기에 미리 출고하는 쪽이 가져가는 몫이 돼요. 그래서 국회가 31일 자정 전에 이송·공포를 끝내는지가 사실상 유일한 변수예요.</p>
+
+<h2>지금 확인해 둘 것 체크리스트</h2>
+<div class="pc-check">
+<p>1월 1일 오전에 확인하기</p>
+<ul>
+<li>본회의 산회 및 법안 이송·공포 여부(국회 의안정보시스템·관보)</li>
+<li>시·도교육청 2027년 예산에 담배분 443원 반영 여부</li>
+<li>지방주거복지세·소방분 지역자원시설세 조례·고시</li>
+<li>담배 제조사·소매점 가격 변동 공지</li>
+<li>1월 임시국회 재발의 일정</li>
+</ul>
+</div>
+
+<h2>많이 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<div class="q">Q. 담뱃값이 진짜 443원 내려요?</div><p>A. 아니에요. 4,500원은 제조사가 정하는 소매가이고, 정부가 세금을 빼서 가격을 내려 주는 구조가 아니에요. 12월 31일로 끝나는 건 담배소비세 1,007원의 43.99%인 지방교육세 443원 한 줄이에요. 담배소비세와 개별소비세는 그대로 남고, 소매가 인하 방침도 없어요. 1월 1일 이후 공백기에 반출하는 담배만 제조사 세 부담이 갑당 443원 줄어요.</p>
+<div class="q">Q. 12월 31일 밤에 합의하면 늦지 않나요?</div><p>A. 법이 효력을 가지려면 국회 의결 뒤 정부 이송, 국무회의 의결, 대통령 공포, 관보 게재까지 끝나야 해요. 국회의장실은 오후 4~5시를 이송 마지노선으로 봤고 이미 지났어요. 임시국무회의는 오후 7시 예정이라, 자정 전에 절차를 다 마치려면 시간이 아주 촉박해요.</p>
+<div class="q">Q. 이미 통과된 3건도 사라질 수 있어요?</div><p>A. 네. 국회의장실은 본회의가 산회한 뒤 일괄 이송하는 게 원칙이고 산회 전 개별 이송 전례가 없다고 해요. 국민의힘은 국회법 제98조에 산회 후 이송이라는 명문이 없다며 즉시 이송하라고 맞서고 있어요. 31일 자정까지 공포되지 않으면 청년고용촉진특별법, 예금자보호법, 지방세특례제한법 3건도 효력을 잃어요.</p>
+</div>
+
+<h2>확인한 자료</h2>
+<div class="pc-links">
+<ul class="pc-src">
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95">지방세법</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=005200&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&amp;mode=11&amp;lsId=001649">제52조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=015100&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&amp;mode=11&amp;lsId=001649">제151조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95">지방세기본법</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=003400&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95&amp;mode=11">제34조</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=002000&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95&amp;mode=11">제20조</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%ED%9A%8C%EB%B2%95">국회법</a> · <a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=010602&amp;lsNm=%EA%B5%AD%ED%9A%8C%EB%B2%95&amp;mode=11">제106조의2</a></li>
+<li><a href="https://www.inews24.com/view/9994187">아이뉴스24(17:46)</a> · <a href="https://www.newsis.com/view/NISX20261231_0003931486">뉴시스(15:23)</a> · <a href="https://www.mt.co.kr/politics/2026/12/31/2026123114350198616">머니투데이(16:10)</a> · <a href="https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=03175046645684096">이데일리(15:29)</a> · <a href="https://www.fnnews.com/news/202612311726009486">파이낸셜뉴스(17:26)</a> · <a href="https://www.nocutnews.co.kr/news/6629878">CBS(18:05)</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>같이 보면 좋은 글</strong>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-homeowner-property-tax-special-sunset.html">Blogger — 2027년 1주택 재산세 특례 0.05%p 일몰</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-local-tax-special-act-passed.html">Blogger — 2027년 지방세특례법 국회 통과</a> · <a href="https://mystory20808.tistory.com/60">티스토리 판</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-ev-excise-tax-143.html">Blogger — 2027년 전기차 개소세 143만 원</a> · <a href="https://mystory20808.tistory.com/59">티스토리 판</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2028-stock-valuation-pbr-inheritance-tax.html">Blogger — 2028년 주가누르기 상속세 폭탄</a></li>
+<li><a href="https://turtlepark88-lab.github.io/">돈되는노트 계산기·가이드 모음</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-tobacco-tax-443-sunset-bills.html">Blogger — 2027년 담뱃세 하루 40억 증발, 일몰법 8건 무산·한 갑 443원 공백</a></li>
+</ul>
+</div>
+<div class="pc-notice">2026년 12월 31일 저녁 5시 50분 기준 보도와 법령 원문으로 정리한 일반 안내예요. 협상 결과는 보는 시점에 이미 확정되지 않았거나 달라졌을 수 있고, 세액은 단수 처리에 따라 1원 차이가 날 수 있어요.</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2026-12-31-evening/action.jpg" alt="편의점 계산대 위 담배갑과 금화, 창밖 학교와 소방차 일러스트">
+<p class="pc-cap">12월 31일 밤이 지나면 443원의 근거는 사라지고 담배값은 그대로예요. (일러스트)</p>
+</div>
