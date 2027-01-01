@@ -1,0 +1,240 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2027년 1월 2일 작성 · 2027년 1월 2일 오전 7시 40분 확인 · 아동수당법(법률 제22101호) · 소득세법(법률 제22151호) · 돈되는 노트</p>
+<p>새해 첫날 0시가 지나자마자 아이를 낳은 집에서 가장 먼저 부딪히는 숫자가 있어요. 출산·입양 세액공제가 2026년 12월 31일까지만 남기고 사라졌거든요. 첫째 30만 원, 둘째 50만 원, 셋째 이상 70만 원이었고 지방소득세까지 치면 33만·55만·77만 원이었어요. 2027년 1월 1일에 태어난 아이는 이 돈이 0원이에요.</p>
+<p>그렇다고 그냥 없앤 건 아니래요. 대신 아이맞이지원금 1,000만 원과 아동기본수당 월 20만 원을 준대요. 그런데 여기서 발이 걸려요. <strong>그 돈을 줄 법이 아직 국회 문턱을 못 넘었어요.</strong> 12월 31일 밤 본회의도 일몰법 5건만 처리하고 끝났어요. 게다가 1월 1일에서 20일 사이에 태어난 아기는 부모가 직접 신청하는 옛 절차를 따라야 해요. 헷갈리는 부분을 하나씩 짚어볼게요.</p>
+
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>세액공제는 끝</strong> — 2027년 1월 1일 0시부터 출산·입양 세액공제 0원. 2026년 12월 31일에 태어났다면 1월에 출생신고를 해도 1~2월 연말정산에서 받아요(출산은 출생일, 입양은 신고일 기준).</li>
+<li><strong>대신 줄 아이맞이지원금·아동기본수당은 법이 계류 중</strong> — 아동수당법 개정안(의안 2224172)이 12월 7일 복지위, 12월 21일 법사위를 통과했지만 12월 29일·31일 본회의에 오르지 못했어요. 회기는 1월 8일까지이고 예산은 이미 확정됐어요.</li>
+<li><strong>1월 1~20일생은 직접 신청</strong> — 신청서가 없어지는 법(법률 제22101호)은 1월 21일 시행이라, 그 전에 태어난 아기는 출생일을 포함한 60일 안에 아동수당·부모급여를 신청해야 출생월부터 받아요.</li>
+</ol>
+</div>
+
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>새해 0시에 사라진 돈, 33만 원</li>
+<li>우리 집은 어디서 갈리나요? 12월 31일생 vs 1월 1일생</li>
+<li>출생신고를 1월에 해도 12월생은 괜찮아요</li>
+<li>입양은 신고일이 지나면 끝이에요</li>
+<li>세금 낼 게 없으면 공제도 없어요</li>
+<li>그래도 남는 혜택은 뭐가 있나요?</li>
+<li>아이맞이지원금, 얼마를 언제 받나요?</li>
+<li>아동기본수당은 매달 얼마? 우대지역은 더 받아요</li>
+<li>그런데 법이 아직 안 됐어요 — 1월 8일이 고비</li>
+<li>예산은 이미 정해졌어요</li>
+<li>1월 1~20일에 낳으면 직접 신청해야 해요</li>
+<li>1~6월에 낳으면 7월에 정산받아요</li>
+<li>12월 31일생이 1월 1일생보다 적게 받는 이유</li>
+<li>찬성과 반대, 양쪽 다 들어보면</li>
+<li>지금 해 둘 일 체크리스트</li>
+</ol>
+</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-02-morning/cover.jpg" alt="자정을 가리키는 시계를 가운데 두고 왼쪽 12월 달력과 금화·아기 신발, 오른쪽 1월 일출과 신생아 침대·빈 유리병·법봉과 모래시계를 그린 일러스트">
+<p class="pc-cap">12월 31일과 1월 1일 사이, 세액공제는 사라지고 대체법은 법봉 앞에서 멈춰 있다. (일러스트)</p>
+
+<h2>새해 0시에 사라진 돈, 33만 원</h2>
+<p>출산·입양 세액공제는 아이를 낳거나 입양 신고한 해에 한 번, 세금에서 빼 주던 제도예요. 2026년 12월 22일 공포된 소득세법 개정(법률 제22151호)이 그 조항(제59조의2 제3항)을 지웠고, 시행일이 2027년 1월 1일이에요.</p>
+<p>얼마였는지 표로 보면 이래요. 소득세 30만·50만·70만 원에 개인지방소득세 3만·5만·7만 원이 붙어서 33만·55만·77만 원이었어요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>구분</th><th>첫째</th><th>둘째</th><th>셋째 이상</th></tr>
+<tr><td class="h">소득세 공제</td><td>30만 원</td><td>50만 원</td><td>70만 원</td></tr>
+<tr><td class="h">개인지방소득세</td><td>3만 원</td><td>5만 원</td><td>7만 원</td></tr>
+<tr><td class="h">합계 절세액</td><td class="ok">33만 원</td><td class="ok">55만 원</td><td class="ok">77만 원</td></tr>
+<tr><td class="h">2027년 1월 1일 이후</td><td class="warn">0원</td><td class="warn">0원</td><td class="warn">0원</td></tr>
+</table>
+</div>
+<p>한 해에 쌍둥이를 낳으면 두 몫을 더 받았어요. 첫 출산 쌍둥이면 30만+50만=80만 원(지방세 포함 88만 원), 첫째가 있는 집의 쌍둥이면 50만+70만=120만 원(지방세 포함 132만 원)이었는데 이제 둘 다 0원이에요.</p>
+
+<h2>우리 집은 어디서 갈리나요? 12월 31일생 vs 1월 1일생</h2>
+<p>기준선은 2026년 12월 31일과 2027년 1월 1일 사이에 있어요. 소득세법 부칙 제21조가 "시행 전에 출산하거나 입양 신고한 자녀는 종전 규정에 따른다"고 정했거든요.</p>
+<div class="pc-case">
+<p class="who">사례 1 — 12월 31일 23시 59분생 둘째 vs 1월 1일 0시 01분생 둘째</p>
+<p>2분 차이인데 12월 31일생은 2027년 1~2월 연말정산에서 55만 원(지방세 포함)을 돌려받고, 1월 1일생은 0원이에요. 대신 1월 1일생은 7월부터 아이맞이지원금(둘째 1,200만 원)과 아동기본수당(월 20만 원)을 받는 쪽이죠. 법이 통과하면요.</p>
+</div>
+
+<h2>출생신고를 1월에 해도 12월생은 괜찮아요</h2>
+<p>많이들 헷갈리는 부분인데, 기준은 출생신고일이 아니라 아이가 실제로 태어난 날이에요. 조문도 '출산'과 '입양 신고'를 나눠 적어 뒀어요. 그래서 12월 31일에 태어나 1월 첫째 주에 출생신고를 마쳤어도 2026년 출산으로 쳐서 공제를 받아요. 출생신고 기한은 출생일부터 1개월이니까 12월 31일생은 1월 31일까지 하면 돼요.</p>
+<p>반대로 신고를 아무리 빨리 해도 태어난 날이 1월 1일이면 대상이 아니에요. 병원에서 나오는 '출생증명서'의 출생일시를 한 번 확인해 두면 좋아요.</p>
+
+<h2>입양은 신고일이 지나면 끝이에요</h2>
+<p>입양은 출생일 같은 게 없으니 입양 신고일이 기준이에요. 2026년 12월 31일까지 신고를 마쳤으면 2027년 1~2월 연말정산에서 출산 순서대로 30만·50만·70만 원을 받고, 1월 1일 이후 신고분은 0원이에요.</p>
+<div class="pc-case">
+<p class="who">사례 2 — 입양 신고가 하루 늦었다면</p>
+<p>12월 31일 접수와 1월 1일 접수 사이에서 첫째 입양 기준 33만 원(지방세 포함)이 갈려요. 입양을 앞두고 있다면 신고 접수일을 주민센터에서 미리 확인해 두는 게 좋아요.</p>
+</div>
+
+<h2>세금 낼 게 없으면 공제도 없어요</h2>
+<p>세액공제는 내야 할 세금에서 빼 주는 방식이라, 낼 세금이 적으면 다 못 받아요. 소득세법 제61조가 공제액이 산출세액을 넘으면 초과분은 없는 것으로 하거든요.</p>
+<p>예를 들어 첫째를 낳았는데 한 해 산출세액이 20만 원이었다면, 30만 원 전부가 아니라 소득세 20만 원과 지방세 2만 원, 합계 22만 원만 줄었어요. 나머지 11만 원은 사라졌고, 원래 낼 세금이 0원인 면세자는 처음부터 받는 돈이 0원이었어요. 국회예산정책처는 2024년 귀속 기준 근로소득자의 32.5%가 면세자라고 했어요.</p>
+<p>그래서 정부는 "세금 내는 사람만 받는 공제를 없애고, 출산할 때 누구나 받는 현금으로 바꾸는 것"이라고 설명해요. 반대로 세금을 내던 가구 입장에서는 꼬박 받던 30~70만 원이 없어진 것도 맞아요.</p>
+
+<h2>그래도 남는 혜택은 뭐가 있나요?</h2>
+<p>출산·입양 세액공제만 사라졌어요. 자녀 관련 세제가 다 없어진 건 아니에요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td class="h">자녀세액공제</td><td>1명 25만·2명 55만·3명 이상 55만 원 + 1명당 40만 원 (4명 135만 원)</td></tr>
+<tr><td class="h">자녀 기본공제</td><td>1명당 150만 원</td></tr>
+<tr><td class="h">자녀세액공제 나이</td><td>2027년 귀속 10세 이상(2028년 11세, 2029년 12세, 2030년부터 13세 이상)</td></tr>
+<tr><td class="h">출산지원금 비과세</td><td>회사가 주는 출산지원금, 임신기간 받은 것도 비과세(2027-01-01 지급분부터)</td></tr>
+<tr><td class="h">보육수당 비과세</td><td>6세 이하 위탁아동 포함 월 20만 원 이내</td></tr>
+</table>
+</div>
+
+<h2>아이맞이지원금, 얼마를 언제 받나요?</h2>
+<p>정부안 기준이에요. 기본지역은 첫째 1,000만 원, 둘째 1,200만 원, 셋째 이상 1,500만 원이에요. 우대지역(3·4권역)은 여기에 500만 원을 더해서 첫째 1,500만·둘째 1,700만·셋째 이상 2,000만 원이에요.</p>
+<p>출생 후 1년 동안 분기별로 네 번, 현금으로 나눠 줘요. 첫째 1,000만 원이면 회당 평균 250만 원, 우대지역 첫째는 375만 원꼴이에요. 사용처나 사용기한 제한이 없어서 기존 첫만남이용권(바우처)과 달라요. 다만 회차별 나눠 주는 비율은 시행령에서 정해요.</p>
+
+<h2>아동기본수당은 매달 얼마? 우대지역은 더 받아요</h2>
+<p>기존 아동수당(월 10만 원)이 아동기본수당으로 바뀌면서 월 20만 원으로 올라요. 기본지역은 월 20만 원(현금 10만 + 지역사랑상품권 10만), 우대지역은 월 30만 원(현금 15만 + 상품권 15만)이에요. 0세부터 13세 생일이 오는 달 전까지 받아요.</p>
+<p>0~1세를 어린이집에 보내지 않고 집에서 키우면 가산금 30만 원이 현금으로 더 붙어요. 기본지역이면 월 50만 원, 우대지역이면 월 60만 원이에요. 2026년 12월 31일 이전에 태어난 아이는 종전 아동수당(월 10만 원) 그대로예요.</p>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-02-morning/chart2.png" alt="0~12세 총액 비교 스택 막대 2026-12-31생 3,593만 원, 2027-01-01생 4,840만 원, 우대지역 6,900만 원과 매달 지급액 비교 차트">
+<p class="pc-cap">0~12세 총액은 12월 31일생 3,593만 원, 1월 1일생 4,840만 원(우대 6,900만 원). 오른쪽은 매달 받는 돈 비교. (차트)</p>
+
+<h2>그런데 법이 아직 안 됐어요 — 1월 8일이 고비</h2>
+<p>이 금액들은 전부 '정부안'이에요. 아동수당법을 「아동기본수당법」으로 바꾸고 월 20만 원 이상·1,000만 원 이상을 담는 개정안(대안, 의안번호 2224172)이 국회에 걸려 있거든요.</p>
+<p>12월 7일 보건복지위원회를 대안으로 통과하고 12월 21일 법제사법위원회도 통과했는데, 12월 29일과 31일 본회의에는 안건이 오르지 못했어요. 12월 31일 밤 본회의는 필리버스터 끝에 일몰법 5건만 처리하고 끝났어요. 2027년 1월 2일 0시 기준으로 여전히 계류 중이에요.</p>
+<p>그렇다고 법안이 사라지는 건 아니에요. 헌법 제51조 회기계속 원칙 때문에 회기가 끝나도 다음 회기로 넘어가요. 다만 제440회 임시국회 회기가 1월 8일까지라, 그 안에 통과하지 못하면 7월 시행을 준비할 시행령 만들 시간이 줄어들어요. 정부는 새해 첫날에도 "7월부터 본격 시행하고 1월 이후 출생아까지 빠짐없이 소급 지원하겠다"는 방침을 다시 확인했어요(정은경 장관 신년사).</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>일자</th><th>아동수당법 개정안(2224172) 진행</th></tr>
+<tr><td class="h">2026-12-07</td><td>보건복지위 대안 가결 → 법사위 회부</td></tr>
+<tr><td class="h">2026-12-21</td><td>법사위 수정가결 → 본회의 부의</td></tr>
+<tr><td class="h">2026-12-29</td><td>본회의 상정 안 됨(일몰법 필리버스터)</td></tr>
+<tr><td class="h">2026-12-31</td><td>본회의 미상정, 계류</td></tr>
+<tr><td class="h">2027-01-01 ~ 01-02</td><td>0시 기준 계류(표결 기록 없음)</td></tr>
+<tr><td class="h">2027-01-08</td><td>제440회 임시국회 회기 종료</td></tr>
+</table>
+</div>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-02-morning/chart1.png" alt="출산·입양 세액공제 2026년 33·55·77만 원과 2027년 0원 비교 막대, 아이맞이지원금 정부안 첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원(우대 +500만) 막대 차트">
+<p class="pc-cap">왼쪽은 2027년부터 0원이 된 세액공제, 오른쪽은 계류 중인 아이맞이지원금 정부안. (차트)</p>
+
+<h2>예산은 이미 정해졌어요</h2>
+<p>법은 아직인데 돈은 먼저 정해졌어요. 12월 2일 국회가 의결한 2027년 예산에 아동기본수당 3조 3,252억 원, 아이맞이지원금 1조 1,135억 원이 들어갔어요. 애초 정부안은 7월 이후 출생아만 대상으로 했는데, 국회에서 1월 1일 출생아까지 소급하기로 하면서 두 사업에 8,134억 원을 늘리고 부모급여를 5,745억 원 줄였어요. 순증은 2,389억 원이에요.</p>
+<p>보건복지부 2027년 예산은 153조 3,397억 원으로 확정됐고, 두 사업은 미래대응기금이 아니라 일반회계로 옮겼어요. 법만 통과하면 돈은 준비돼 있는 셈이에요.</p>
+
+<h2>1월 1~20일에 낳으면 직접 신청해야 해요</h2>
+<p>여기서 하루 차이가 하나 더 있어요. 아동수당법 개정(법률 제22101호)이 2027년 1월 21일 시행되면서 아동수당·부모급여·첫만남이용권의 신청서가 없어져요. 출생신고가 들어오면 지자체가 먼저 안내하고, 부모는 계좌 확인 동의서만 내면 돼요.</p>
+<p>그런데 이 법은 1월 21일 이후 출생아부터 적용돼요. 그래서 1월 1일부터 20일 사이에 태어난 아기는 옛 방식대로 부모가 직접 신청해야 해요.</p>
+<div class="pc-case">
+<p class="who">사례 3 — 1월 1일생은 3월 1일, 1월 20일생은 3월 22일까지</p>
+<p>출생일을 포함한 60일 안에 신청하면 출생한 달부터 소급해 받아요. 1월 1일생은 60일째인 3월 1일(월)까지, 1월 20일생은 60일째가 3월 20일(토)이라 다음 날인 3월 22일(월)까지예요.</p>
+</div>
+<div class="pc-case">
+<p class="who">사례 4 — 기한을 넘겨 3월 5일에 신청하면 220만 원 손해</p>
+<p>1월 1일생을 3월 5일에 신청하면 1~2월 몫이 사라져요. 부모급여 100만 원×2개월=200만 원, 아동수당 10만 원×2개월=20만 원, 합계 220만 원이에요.</p>
+</div>
+
+<h2>1~6월에 낳으면 7월에 정산받아요</h2>
+<p>개편 급여는 2027년 7월 1일 시행이지만 대상은 1월 1일 이후 출생아예요. 그래서 1~6월에 낳으면 출생한 달부터 기존 급여(아동수당 월 10만·부모급여 0세 월 100만·첫만남이용권)를 먼저 받고, 7월에 차액을 정산받아요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>출생월</th><th>기지급(부모급여+첫만남이용권)</th><th>7월 이후 아이맞이 잔액</th><th>7월 아동기본수당</th></tr>
+<tr><td class="h">1월</td><td>600만+200만 = 800만 원</td><td>200만 원</td><td>80만 원</td></tr>
+<tr><td class="h">3월</td><td>400만+200만 = 600만 원</td><td>400만 원</td><td>60만 원</td></tr>
+<tr><td class="h">6월</td><td>100만+200만 = 300만 원</td><td>700만 원</td><td>30만 원</td></tr>
+</table>
+</div>
+<p class="pc-cap">첫째·기본지역 기준. 아동기본수당은 7월에 그달 20만 원에 1~6월 인상분(10만 원×개월 수)을 더해 지급.</p>
+<p>1월생은 800만 원을 먼저 받고 7월에 200만 원을 받아요. 합계는 1,000만 원으로 똑같아요. 6월생은 300만 원 먼저, 7월에 700만 원이에요.</p>
+
+<h2>12월 31일생이 1월 1일생보다 적게 받는 이유</h2>
+<p>여기가 좀 이상한 부분이에요. 0~12세까지 합치면 2026년 12월 31일생은 3,593만 원(세액공제 33만 원 포함), 2027년 1월 1일생은 4,840만 원이에요. 우대지역 1월 1일생이면 6,900만 원이에요. 하루 차이로 오히려 12월 31일생이 1,247만 원 적어요(법이 통과한다는 전제에서요).</p>
+<p>더 눈에 띄는 건 매달 받는 돈이에요. 2026년까지 태어난 아이는 아동수당 월 10만 원, 2027년에 태어난 아이는 아동기본수당 월 20만 원이에요. 매달 10만 원씩, 13세까지 156개월이면 1,560만 원 차이예요. 이걸 없애려고 문진석 의원이 2026년까지 태어난 아이도 아동수당을 월 20만 원으로 올리는 법안을 12월 29일 냈지만 이것도 본회의에 걸려 있어요.</p>
+
+<h2>찬성과 반대, 양쪽 다 들어보면</h2>
+<p>정부 말은 이래요. 세액공제는 세금을 낼 사람만 받고, 낼 세금이 없으면 한 푼도 못 받았다. 출산할 때 바로 현금으로 주면 면세자도 받고 시기도 앞당겨진다. 재정경제부는 2026년 8월 보도참고에서 "공제 최대액(첫째 30만·둘째 50만·셋째 70만 원) 이상의 혜택을 받을 수 있도록 하겠다"고 했어요.</p>
+<p>반대 쪽은 이렇게 말해요. 세금을 깎아주던 혜택을 거둬가는 것이라고요. 박수영 국민의힘 의원은 국세청 자료를 들어 "10년 동안 167만 명이 5,635억 원을 받았고, 내년부터 16만 7,000명이 받던 563억 원이 사라진다"며 "역대 최악의 세제개악"이라고 했어요. 국회예산정책처는 세금이 연평균 1,245억 원 더 걷힐 것으로 봤고, 지방비 부담·재원 지속성·행정비용 우려도 함께 적었어요.</p>
+
+<h2>지금 해 둘 일 체크리스트</h2>
+<div class="pc-check">
+<p>2027년 1월 2일 기준</p>
+<ul>
+<li>출생일이 2026년 12월 31일 이전 → 1~2월 연말정산에서 33·55·77만 원 공제(지방세 포함) 받기. 입양은 2026-12-31까지 신고분.</li>
+<li>출생일이 2027년 1월 1일 이후 → 세액공제 0원. 자녀 기본공제 150만 원은 그대로 챙기기.</li>
+<li>1월 1~20일생 → 60일 안에 아동수당·부모급여 직접 신청(1/1생 3/1까지, 1/20생 3/22까지).</li>
+<li>1월 21일 이후 출생 → 지자체 안내 받으면 계좌 확인 동의서 제출.</li>
+<li>1~6월 출생 → 7월 이후 정산 내역 확인.</li>
+<li>1월 임시국회에서 아동수당법 개정안(2224172) 통과 여부 확인.</li>
+</ul>
+</div>
+
+<h2>자주 묻는 질문</h2>
+<div class="pc-faq">
+<div class="q">Q. 12월 31일에 낳았는데 1월에 출생신고하면 세액공제 못 받나요?</div><p>A. 받아요. 기준은 출생신고일이 아니라 아이가 태어난 날이에요. 2026년 12월 31일에 태어났다면 출생신고를 1월에 해도 2026년 출산으로 보고 2027년 1~2월 연말정산에서 첫째 30만 원(지방세 포함 33만 원)을 돌려받아요. 입양은 반대로 입양 신고일이 기준이에요.</p>
+<div class="q">Q. 1월 1일에 낳았는데 세액공제는 0원인데, 7월에 정말 1,000만 원을 받을 수 있나요?</div><p>A. 예산은 2026년 12월 2일 국회에서 확정됐지만 근거법(아동수당법 개정안, 의안 2224172)이 2027년 1월 2일 0시 기준 본회의에 계류 중이에요. 임시국회 회기인 1월 8일까지 통과하면 7월 1일 시행, 1월 1일 이후 출생아 소급 적용이 그대로 이뤄져요. 통과 전에는 금액이 확정됐다고 말할 수 없어요.</p>
+<div class="q">Q. 1월 5일에 태어난 아이, 아동수당·부모급여를 따로 신청해야 하나요?</div><p>A. 네. 신청서가 사라지는 아동수당법 개정(법률 제22101호)은 2027년 1월 21일 시행이고 그날 이후 태어난 아이부터 적용돼요. 1월 1~20일생은 출생일을 포함한 60일 안에 주민센터나 복지로에서 직접 신청해야 출생한 달부터 받을 수 있어요.</p>
+</div>
+
+<h2>원문과 더 읽을 글</h2>
+<p class="pc-src">
+· 국가법령정보센터 「소득세법」(법률 제22151호, 2027. 1. 1. 시행) — <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95">law.go.kr</a><br>
+· 국가법령정보센터 「아동수당법」(법률 제22101호, 2027. 1. 21. 시행) — <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%95%84%EB%8F%99%EC%88%98%EB%8B%B9%EB%B2%95">law.go.kr</a><br>
+· 국회 의안정보시스템 아동수당법 일부개정법률안(대안) 의안 2224172 — <a href="https://likms.assembly.go.kr/bill/main.do">likms.assembly.go.kr</a> · <a href="https://watch.peoplepower21.org/BillDetail/2224172">의안 현황</a><br>
+· 보건복지부 2027년 예산 확정 보도참고(2026. 12. 3.) — <a href="https://www.korea.kr/common/download.do?fileId=198602646&tblKey=GMN">korea.kr</a><br>
+· 베이비뉴스(2027. 1. 1.) — <a href="https://www.ibabynews.com/news/articleView.html?idxno=159345">ibabynews.com</a> · 연합뉴스 신년사(2026. 12. 31.) — <a href="https://www.yna.co.kr/view/AKR20261231099300530">yna.co.kr</a><br>
+· 재정경제부 보도참고(2026. 8. 5.) — <a href="https://mofe.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000032377&fileSn=2">mofe.go.kr</a> · 국회예산정책처 「2026년 개정세법 심의 결과 및 주요 내용」 — <a href="https://nabo.go.kr/board/file/down.do?fid=33319816">nabo.go.kr</a>
+</p>
+<div class="pc-links">
+<p><strong>함께 보면 좋은 글</strong></p>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-jongbuse-14eok-chulsan-deduction.html">2027년 종부세·출산공제, 실거주 아니면 111만원 더 낸다</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2027/01/2027-preschool-academy-tax-credit-end.html">2027년 영어유치원·취학 전 학원비 공제 폐지, 49.5만원 날린다</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2027/01/2027-birth-adoption-tax-credit-end.html">Blogger — 2027년 출산·입양 세액공제 폐지, 1월생 0원·대체법은 계류</a></li>
+<li><a href="https://turtlepark88-lab.github.io/tax-calc/">연말정산 절세 계산기</a> · <a href="https://turtlepark88-lab.github.io/">계산기·가이드 모음</a></li>
+</ul>
+</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-02-morning/action.jpg" alt="부모가 갓 태어난 아기를 안고 지방자치단체 창구에서 신청서를 내고, 창구 옆 모래시계와 동전·상품권 카드가 놓인 일러스트">
+<p class="pc-cap">1월 1~20일생은 60일 안에 직접 신청, 1월 21일생부터는 신청서 없이. (일러스트)</p>
+<div class="pc-notice">2027년 1월 2일 오전 7시 40분 기준 보도와 법령 원문으로 정리한 일반 안내예요. 1월 임시국회 처리 결과와 시행령에 따라 달라질 수 있어요.</div>
+</div>
