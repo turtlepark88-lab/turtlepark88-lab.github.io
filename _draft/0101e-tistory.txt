@@ -1,0 +1,261 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2027년 1월 1일 작성 · 2027년 1월 1일 오후 6시 확인 · 돈되는 노트</p>
+<p>새해 첫날 저녁이에요. 오늘 0시부터 취학 전 아이의 영어·수학 학원비는 연말정산 교육비 세액공제에서 빠졌어요. 어제까지 12월 31일에 낸 학원비는 예전 규칙 그대로 공제됐는데, 오늘부터 내는 돈은 예능 학원이 아니면 공제액이 0원이 돼요.</p>
+<p>왜 갑자기이냐고요? 지난해 8월 정부가 낸 세제개편안에서 시작해 12월 2일 국회를 통과했고, 12월 22일 법률 제22151호로 공포됐어요. 예고된 변화였는데, 막상 연말정산 때가 되니 "12월에 낸 건 되나요?", "영어유치원은요?" 하는 질문이 쏟아져서 하나씩 정리해 볼게요.</p>
+<p>얼마가 달라지는지, 우리 아이는 어디에 걸리는지, 12월에 미리 낸 돈은 어떻게 되는지까지 순서대로 풀어볼게요.</p>
+
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>오늘부터 취학 전 학원비는 예능 학원만</strong> — 소득세법 제59조의4 제3항 제1호 라목 개정(법률 제22151호, 2027-01-01 시행). 취학 전 영어·수학·논술·한글 학원과 학원 등록 영어유치원은 2027년 지급분부터 빠져요.</li>
+<li><strong>12월 31일까지 낸 돈은 종전 규정</strong> — 기준은 수업한 달이 아니라 지급한 날이에요. 2026년 귀속 연말정산(2027년 1~2월)에서는 2026년에 낸 학원비가 예전처럼 공제돼요.</li>
+<li><strong>최대 49만 5,000원 손실</strong> — 300만 원 × 15%(국세 45만 원) + 개인지방소득세 10%(4만 5,000원). 유치원·어린이집·체육시설·예능학원(시행령 예정)은 그대로 남아요.</li>
+</ol>
+</div>
+
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>오늘부터 달라진 게 뭐예요?</li>
+<li>12월 31일까지 냈으면 아직 공제됩니다 — 지급일 기준</li>
+<li>우리 아이는 어디에 해당되나요? — 2026년과 2027년 표</li>
+<li>49만 5,000원, 왜 이 숫자일까요?</li>
+<li>영어유치원은 유치원인가요 학원인가요?</li>
+<li>미술·피아노·태권도는 그대로 — 예능학원 범위는 아직 시행령 숙제</li>
+<li>케이스별로 얼마씩 달라지나요? — 다섯 가정 비교</li>
+<li>한도 300만 원, 형제끼리 합치는 거 아니에요</li>
+<li>헷갈리는 경계 3가지 — 선납·입학 예정·12월 결제</li>
+<li>이번 연말정산은 언제 하나요? — 1월 15일·19일 일정</li>
+<li>2027년에 아끼는 현실적인 방법 3가지</li>
+<li>근로자라서 다 받는 건 아니에요 — 세금 적으면 공제도 작아요</li>
+<li>어떻게 하면 덜 잃나요? 체크리스트</li>
+<li>자주 묻는 질문 3가지</li>
+<li>확인한 자료와 링크 모음</li>
+</ol>
+</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-01-evening/cover.jpg" alt="영어유치원 건물 앞에서 엄마와 손을 잡은 아이, 큰 가위가 세액공제 쿠폰을 반으로 자르고 동전이 흩어지는 일러스트">
+<p class="pc-cap">쿠폰의 절반이 잘려 나갔어요. 남는 조건은 등록 형태와 교습 분야예요. (일러스트)</p>
+
+<h2>오늘부터 달라진 게 뭐예요?</h2>
+<p>소득세법 제59조의4 제3항 제1호 라목이 바뀌었어요. 원래는 "학원의 설립·운영 및 과외교습에 관한 법률에 따른 학원"이면 과목을 가리지 않고 취학 전 자녀의 학원비를 교육비 세액공제 대상으로 인정했어요. 오늘부터는 그중 "예능을 교습하는 학원으로서 대통령령으로 정하는 학원"만 남아요.</p>
+<p>그래서 취학 전 아이가 다니는 영어·수학·논술·한글 학원과, 학원으로 등록한 영어유치원 수강료는 2027년 1월 1일 지급분부터 공제 대상에서 빠졌어요. 지난해 12월 2일 국회 본회의에서 재석 253명 중 찬성 142·반대 97·기권 14로 통과됐고, 12월 22일 공포된 뒤 오늘 시행에 들어갔어요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>구분</th><th>내용</th></tr>
+<tr><td class="h">바뀐 조문</td><td class="l">소득세법 제59조의4 제3항 제1호 라목 — 학원 중 예능을 교습하는 학원(대통령령으로 정하는 학원)만 공제</td></tr>
+<tr><td class="h">공포·시행</td><td class="l">법률 제22151호, 2026-12-22 공포, 2027-01-01 시행</td></tr>
+<tr><td class="h">적용 기준</td><td class="l">지급일 — 2026-12-31까지 지급분은 종전 규정(부칙 제22조)</td></tr>
+<tr><td class="h">공제율·한도</td><td class="l">15%, 취학 전 아동 1명당 연 300만 원 (변경 없음)</td></tr>
+</table>
+</div>
+
+<h2>12월 31일까지 냈으면 아직 공제됩니다 — 지급일 기준</h2>
+<p>부칙 제22조가 "이 법 시행 전에 지급한 교육비"에는 종전 규정을 적용한다고 못 박았어요. 수업을 들은 달이 아니라 돈을 낸 날이 기준이에요. 그래서 2026년 12월 31일 목요일까지 낸 학원비는 과목과 상관없이 2026년 귀속으로 공제돼요.</p>
+<p>반대로 12월 수강료를 2027년 1월에 결제하면 그 돈은 2027년 지급분이 돼요. 수업은 작년 12월에 받았어도 세법상으로는 새 규정을 받아서, 취학 전 영어·수학 학원이라면 공제액이 0원이 되는 거예요. 카드 승인일이나 계좌이체일로 실제 지급일을 확인해 보세요.</p>
+
+<h2>우리 아이는 어디에 해당되나요? — 2026년과 2027년 표</h2>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>낸 곳</th><th>2026년 지급분</th><th>2027년 지급분</th></tr>
+<tr><td class="h">정식 유치원(유아교육법)</td><td class="ok">공제</td><td class="ok">공제</td></tr>
+<tr><td class="h">어린이집</td><td class="ok">공제</td><td class="ok">공제</td></tr>
+<tr><td class="h">예능학원(음악·미술·무용)</td><td class="ok">공제</td><td class="ok">공제 예정(시행령 미확정)</td></tr>
+<tr><td class="h">체육시설(태권도·수영 등)</td><td class="ok">공제</td><td class="ok">공제</td></tr>
+<tr><td class="h">영어·수학·논술·한글 학원</td><td class="ok">공제</td><td class="warn">제외</td></tr>
+<tr><td class="h">학원 등록 영어유치원</td><td class="ok">공제</td><td class="warn">제외</td></tr>
+<tr><td class="h">초1·2(9세 미만·2학년 이하) 예능·체육</td><td class="ok">공제</td><td class="ok">공제</td></tr>
+<tr><td class="h">초1·2 영어·수학 학원</td><td>제외</td><td>제외</td></tr>
+<tr><td class="h">교습소·과외·방문학습지</td><td>제외</td><td>제외</td></tr>
+</table>
+</div>
+<p>표에서 진짜로 달라진 건 두 줄이에요. 취학 전 영어·수학 같은 교과학원과 학원 등록 영어유치원이 2027년부터 빠져요. 나머지는 그대로거나, 원래부터 공제 대상이 아니었던 것들이에요.</p>
+
+<h2>49만 5,000원, 왜 이 숫자일까요?</h2>
+<p>교육비 세액공제는 낸 돈 전부가 아니라 한도 안의 금액에 15%를 곱해요. 취학 전 아동과 초·중·고등학생은 자녀 1명당 연 300만 원이 한도라서, 300만 원의 15%인 45만 원이 국세 공제액이에요.</p>
+<p>여기에 지방세도 붙어요. 지방세특례제한법 제167조의2 제1항에 따라 소득세 세액공제 금액의 10%에 해당하는 개인지방소득세가 함께 빠져요. 45만 원의 10%가 4만 5,000원이라, 둘을 더하면 49만 5,000원이 되는 거예요. 실효 공제율로는 16.5%예요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>구분</th><th>계산</th><th>금액</th></tr>
+<tr><td class="h">한도</td><td>자녀 1명당 연</td><td>300만 원</td></tr>
+<tr><td class="h">국세</td><td>300만 원 × 15%</td><td class="ok">45만 원</td></tr>
+<tr><td class="h">개인지방소득세</td><td>45만 원 × 10%</td><td class="ok">4만 5,000원</td></tr>
+<tr><td class="h">합계</td><td>실효 16.5%</td><td class="ok">49만 5,000원</td></tr>
+</table>
+</div>
+<p>300만 원을 12달로 나누면 월 25만 원이에요. 취학 전 영어학원에 월 25만 원 넘게 내면 그 학원 하나로 한도가 꽉 찬다는 뜻이고, 영어유치원 월 150만 원이면 두 달 만에 한도가 끝나요.</p>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-01-evening/chart2.png" alt="300만 원 한도의 국세 45만 원·지방소득세 4만 5,000원·합계 49만 5,000원 구조와 시나리오별 2026년·2027년 공제액 비교 차트">
+<p class="pc-cap">49만 5,000원이 나오는 구조와, 같은 지출을 2026년과 2027년에 냈을 때의 차이예요. (차트)</p>
+
+<h2>영어유치원은 유치원인가요 학원인가요?</h2>
+<p>'영어유치원'은 법에 있는 이름이 아니에요. 유아교육법에 따라 정식 인가를 받은 유치원이면 제59조의4 제3항 제1호 가목의 학교 교육비라서 이번 개정과 상관없이 계속 공제돼요. 영어를 중심으로 가르쳐도 수업료·입학금·급식비·방과후 과정비가 300만 원 한도 안에서 인정돼요.</p>
+<p>문제는 학원법에 따라 학원(어학원)으로 등록한 곳이에요. 이곳은 라목의 학원이라서 2027년 지급분부터 시행령이 정하는 예능학원이 아니면 영어 교습과정 수강료가 빠져요. 원장에게 등록 형태를 물어보거나, 영수증·교육비납입증명서에 찍힌 발행 기관명과 교육청 학원 등록 내역으로 확인하면 돼요.</p>
+
+<h2>미술·피아노·태권도는 그대로 — 예능학원 범위는 아직 시행령 숙제</h2>
+<p>태권도·수영 같은 체육시설 수강료는 확정으로 남아요. 음악·미술·무용 예능학원도 법에 남았는데, 조금 찝찝한 부분이 있어요. "대통령령으로 정하는 학원"이라는 문구를 채울 시행령 개정이 오늘 오후 6시 기준 아직 없어요.</p>
+<p>현행 시행령 제118조의6 제8항은 초등 저학년(마목)에 대해서만 예능학원을 "학원법 시행령 별표 2의 예능분야 교습과정을 운영하는 학원"으로 정하고 그게 음악·미술·무용이에요. 취학 전 아동(라목)의 예능학원을 정하는 항은 아직 없어서, 같은 기준이 이어질 가능성이 높지만 확정이라고 말할 수는 없어요. 음악·미술·무용이 그대로 기준이 될 것 같아요. 시행령이 나오기 전까지는 미확정으로 보고 있어야 해요.</p>
+<p>한 학원에서 영어와 미술을 같이 가르치면 실제로 들은 과정이 예능인지 영수증으로 구분돼야 해요. 교습과정별로 수강료가 나뉘지 않은 영수증은 공제 금액을 입증하기 어려워요.</p>
+
+<h2>케이스별로 얼마씩 달라지나요? — 다섯 가정 비교</h2>
+<p>자녀 1명, 다른 특별세액공제 없음, 산출세액 충분을 가정하고 지방소득세까지 포함한 금액이에요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>가정</th><th>2026년 공제</th><th>2027년 공제</th><th>손실</th></tr>
+<tr><td class="h">영어유치원 월 150만 원</td><td>49만 5,000원</td><td class="warn">0원</td><td class="warn">49만 5,000원</td></tr>
+<tr><td class="h">어린이집 120만 원 + 영어학원 240만 원</td><td>49만 5,000원</td><td>19만 8,000원</td><td>29만 7,000원</td></tr>
+<tr><td class="h">유치원 250만 원 + 영어학원 100만 원</td><td>49만 5,000원</td><td>41만 2,500원</td><td>8만 2,500원</td></tr>
+<tr><td class="h">유치원 240만 원 + 영어학원 120만 원</td><td>49만 5,000원</td><td>39만 6,000원</td><td>9만 9,000원</td></tr>
+<tr><td class="h">유치원 300만 원 + 영어학원 100만 원</td><td>49만 5,000원</td><td>49만 5,000원</td><td class="ok">0원</td></tr>
+</table>
+</div>
+<p>영어유치원만 다니면 49만 5,000원을 통째로 잃어요. 그런데 유치원이나 어린이집에 이미 낸 돈이 있으면 그만큼 한도가 차 있어서, 2027년에 남는 유치원·어린이집 비용만 새로 공제되고 잃는 금액은 줄어요. 유치원비로 이미 300만 원을 채운 집은 0원이에요.</p>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-01-evening/chart1.png" alt="2027년 지급분부터 남는 것과 빠지는 것 보드, 시나리오별 2027년 잃는 세액공제 가로 막대 차트">
+<p class="pc-cap">남는 항목과 빠지는 항목, 그리고 케이스별로 잃는 금액이에요. (차트)</p>
+
+<h2>한도 300만 원, 형제끼리 합치는 거 아니에요</h2>
+<p>한도는 기관별이 아니라 아이 1명당이에요. 아이가 둘이면 300만 원 한도도 두 개라서 최대 99만 원까지 공제돼요. 대신 한 아이가 한도를 넘긴 금액을 다른 아이의 남은 한도로 옮겨 쓰지는 못해요.</p>
+<p>예를 들어 첫째가 영어유치원으로 연 1,800만 원을 내고 둘째가 어린이집에 120만 원을 낸다면, 2026년에는 첫째 49만 5,000원과 둘째 19만 8,000원을 합쳐 69만 3,000원을 받았어요. 2027년에는 첫째가 0원, 둘째가 19만 8,000원만 남아서 49만 5,000원이 줄어요. 첫째의 초과분을 둘째 한도로 채우는 건 안 돼요.</p>
+
+<h2>헷갈리는 경계 3가지 — 선납·입학 예정·12월 결제</h2>
+<div class="pc-case">
+<p class="who">경계 1 — 12월분 150만 원을 12월 31일에 냈는지, 1월 1일에 냈는지</p>
+<p>12월 31일 지급이면 2026년 귀속으로 24만 7,500원을 받았어요. 하루 뒤 1월 1일 지급이면 2027년 귀속이고 예능 과정이 아니라 0원이에요. 같은 수업료인데 하루 차이로 24만 7,500원이 갈렸어요.</p>
+</div>
+<div class="pc-case">
+<p class="who">경계 2 — 2027년 3월 입학 예정 자녀의 1~2월 학원비</p>
+<p>국세청은 입학하는 해의 1~2월을 취학 전으로 봐요. 그런데 2027년 1~2월에 지급하면 지급일이 2027년이라 새 규정을 받아요. 그래서 2027년 1월에 낸 1~2월분 영어학원비(월 50만 원이면 100만 원)는 0원이에요. 2026년 12월 31일까지 미리 냈다면 종전 규정으로 16만 5,000원을 받았을 텐데요. 3월 입학 뒤에는 초1로 예능·체육만 공제돼요.</p>
+</div>
+<div class="pc-case">
+<p class="who">경계 3 — 12월에 2027년 1~2월분을 선납하면?</p>
+<p>지급한 날 기준이라 2026년 지급분으로 종전 규정을 받아요. 다만 2026년 한도 300만 원 안에서만이에요. 월 20만 원 영어학원이면 240만 원에 40만 원을 선납해 280만 원이 되면서 6만 6,000원이 늘었어요. 반대로 한도를 이미 채운 가정은 더 내도 공제액이 늘지 않았어요. 그리고 오늘 이후인 지금은 이미 지난 선택지예요.</p>
+</div>
+
+<div class="pc-case">
+<p class="who">한 가지 더 — 한도가 이미 찬 집, 더 내도 손실은 0원</p>
+<p>유치원비로 300만 원을 이미 낸 가정이라면 영어학원비는 2026년에도 한도 밖이라 공제받지 못했어요. 2027년에 빠져도 달라지는 게 없어요. 반면 유치원비가 250만 원이면 남는 한도 50만 원만큼 2027년 공제액이 41만 2,500원으로 줄어요.</p>
+</div>
+
+<h2>이번 연말정산은 언제 하나요? — 1월 15일·19일 일정</h2>
+<p>2026년에 낸 학원비는 2026년 귀속 연말정산에서 예전 규정 그대로 공제돼요. 국세청은 2027년 1월 15일 금요일에 간소화 서비스를 열고, 공제자료 46종을 제공한다고 밝혔어요. 회사가 일괄제공을 쓰면 명단 등록은 1월 14일까지, 근로자 동의는 1월 19일(화)까지예요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>일자</th><th>할 일</th></tr>
+<tr><td class="h">2027-01-14(목)</td><td class="l">회사가 일괄제공 근로자 명단 등록 마감</td></tr>
+<tr><td class="h">2027-01-15(금)</td><td class="l">연말정산 간소화 서비스 개통</td></tr>
+<tr><td class="h">2027-01-19(화)</td><td class="l">근로자·부양가족 일괄제공 동의 마감</td></tr>
+<tr><td class="h">2027-01-20(수)~22(금)</td><td class="l">국세청이 회사에 자료 제공</td></tr>
+<tr><td class="h">2027-03-10</td><td class="l">근로소득 지급명세서 제출 기한</td></tr>
+</table>
+</div>
+<p>간소화 서비스에 학원비가 안 뜨면 학원에서 교육비납입증명서를 받아 회사에 내면 돼요. 2027년에 낸 학원비는 2027년 귀속이라 내년 초 연말정산에 반영돼요.</p>
+
+<h2>2027년에 아끼는 현실적인 방법 3가지</h2>
+<p>이미 시행된 규정이라 2027년에 내는 돈을 옛 규칙으로 되돌릴 순 없어요. 대신 남는 한도를 활용하고 증빙을 챙기는 쪽이 현실적이에요.</p>
+<p>첫째, 공제가 남는 항목으로 300만 원 한도를 먼저 채우세요. 유치원·어린이집, 태권도·수영 같은 체육시설, 음악·미술·무용 예능학원이 해당돼요. 월 25만 원이면 한도가 차요.</p>
+<p>둘째, 교습과정과 증빙을 확인하세요. 학원비는 월 단위·주 1회 이상 과정의 수강료만 인정되고, 교재비·재료비·차량비는 빠져요. 영어와 미술을 같이 가르치는 학원이면 과정별로 나뉜 영수증을 받아 두세요.</p>
+<p>셋째, 이번 연말정산에서 2026년에 낸 학원비를 빠짐없이 챙기세요. 1월 15일 간소화 서비스에서 조회되는지 보고, 안 나오면 납입증명서를 내면 돼요.</p>
+
+<h2>근로자라서 다 받는 건 아니에요 — 세금 적으면 공제도 작아요</h2>
+<p>세액공제는 낼 세금에서 빼는 구조라서, 공제액이 산출세액보다 크면 남는 금액은 없는 것으로 처리돼요. 산출세액이 30만 원이면 45만 원을 다 받지 못하고 30만 원까지만 반영돼요. 개인지방소득세도 소득세 공제액의 10% 기준이라 같이 줄어요.</p>
+<p>또 교육비 세액공제는 근로소득이 있는 거주자(일용근로자 제외)가 기본공제대상자를 위해 낸 교육비에 적용돼요. 맞벌이라면 아이를 기본공제대상자로 올린 쪽이 낸 교육비만 공제받을 수 있어요.</p>
+
+<h2>어떻게 하면 덜 잃나요? 체크리스트</h2>
+<div class="pc-check">
+<p>2027년 1월에 확인할 것</p>
+<ul>
+<li>2026년 12월 31일까지 낸 학원비가 2026년 귀속으로 들어갔는지 확인</li>
+<li>1월 15일 간소화 서비스에서 학원비 조회, 없으면 교육비납입증명서 요청</li>
+<li>아이 학원이 유아교육법상 유치원인지 학원법상 학원인지 등록 형태 확인</li>
+<li>예능학원은 시행령 확정 후 음악·미술·무용 교습과정인지 확인</li>
+<li>아이 1명당 한도 300만 원을 따로 계산해 남는 한도 파악</li>
+<li>2027년에는 공제가 남는 항목으로 한도를 먼저 채우기</li>
+</ul>
+</div>
+
+<h2>자주 묻는 질문 3가지</h2>
+<div class="pc-faq">
+<div class="q">Q. 2027년 1월에 내는 12월분 학원비는 어느 쪽 규정이에요?</div><p>A. 지급한 날 기준이라서 1월 1일 이후에 내면 새 규정을 받아요. 12월 수업이었다고 해서 2026년으로 돌아가지 않아요. 부칙 제22조가 시행 전에 지급한 교육비에만 종전 규정을 적용한다고 정했거든요.</p>
+<div class="q">Q. 미술·피아노 학원과 태권도장은 2027년에도 공제되나요?</div><p>A. 태권도·수영 같은 체육시설 수강료는 확정으로 계속 공제돼요. 음악·미술·무용 예능학원도 공제 대상으로 남았는데, 취학 전 아동의 예능학원 범위를 정하는 시행령은 아직 나오지 않아서 확정됐다고 말하긴 일러요. 현행 시행령이 초등 저학년에 쓰는 기준은 학원법 시행령 별표 2의 음악·미술·무용이에요.</p>
+<div class="q">Q. 아이가 둘이면 한도가 두 배인가요?</div><p>A. 네, 300만 원 한도는 기관이 아니라 아이 1명당이라서 두 아이면 600만 원이고 최대 99만 원까지 공제돼요. 다만 한 아이가 한도를 넘긴 금액을 다른 아이 한도로 옮겨 쓰지는 못해요.</p>
+</div>
+
+<h2>확인한 자료와 링크 모음</h2>
+<p>아래 자료를 2027년 1월 1일 오후 6시에 직접 확인해 정리했어요. 법에 이미 정해진 내용과 시행령으로 정할 내용을 나눠 적었어요.</p>
+<div class="pc-links">
+<strong>법령·정부·국세청 원문</strong>
+<ul class="pc-src">
+<li><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=292829">국가법령정보센터 — 소득세법 [시행 2027. 1. 1.] [법률 제22151호, 2026. 12. 22., 일부개정]</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9">국가법령정보센터 — 소득세법 시행령 제118조의6(교육비 세액공제)</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%95%99%EC%9B%90%EC%9D%98%20%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%20%EB%B0%8F%20%EA%B3%BC%EC%99%B8%EA%B5%90%EC%8A%B5%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9">학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행령 별표 2</a></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95">지방세특례제한법 제167조의2</a></li>
+<li><a href="https://nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356780">국세청 — 연말정산 꼼꼼하게 챙겨서 혜택으로 돌려받으세요(2026-12-16)</a></li>
+<li><a href="https://nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1356610">국세청 — 연말정산 일괄제공 서비스 이용 안내(2026-12-02)</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>보도·참고</strong>
+<ul class="pc-src">
+<li><a href="https://www.sedaily.com/article/20116084">서울경제 — 유아 영·수 학원비 세액공제 폐지에 제동(2026-11-18)</a></li>
+<li><a href="https://news.edpen.kr/n/preschool-academy-fee-tax-credit-arts-only-from-2027-20261226">에드펜 뉴스 — 유아 영어·수학 학원비, 내년부터 세액공제 빠진다(2026-12-26)</a></li>
+<li><a href="https://www.mt.co.kr/policy/2026/08/04/2026080413121427372">머니투데이 — 내년부터 영유 세액공제 제외(2026-08-04)</a></li>
+</ul>
+</div>
+<div class="pc-links">
+<strong>같이 보면 좋은 글</strong>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2027/01/2027-sunset-bills-5-passed-3-lapsed.html">Blogger — 2027년 일몰법 5건 극적 통과, 담뱃세 443원·1주택 재산세 확정</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-retiree-employee-discount-tax.html">Blogger — 2027년 퇴직 임직원 할인 기타소득세</a> · <a href="https://mystory20808.tistory.com/61">티스토리 판</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2026/12/2027-marriage-tax-credit-end-dec31.html">Blogger — 2027년 혼인세액공제 종료</a></li>
+<li><a href="https://turtlepark88-lab.github.io/tax-calc/">연말정산 절세 계산기</a> · <a href="https://turtlepark88-lab.github.io/">돈되는노트 계산기·가이드 모음</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2027/01/2027-preschool-academy-tax-credit-end.html">Blogger — 2027년 영어유치원·취학 전 학원비 공제 폐지, 49.5만원 날린다</a></li>
+</ul>
+</div>
+<div class="pc-notice">2027년 1월 1일 오후 6시 기준 법령과 국세청 자료로 정리한 일반 안내예요. 2027년 시행령 개정과 개인 조건에 따라 실제 공제액은 달라질 수 있어요.</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-01-evening/action.jpg" alt="새해 전날 밤 식탁에서 달력과 계산기, 학원비 영수증을 놓고 카드를 든 부부와 아이 책가방 일러스트">
+<p class="pc-cap">지급일과 한도, 이 두 가지를 보면 내 공제액이 보여요. (일러스트)</p>
+</div>
