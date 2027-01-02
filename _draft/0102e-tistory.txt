@@ -1,0 +1,249 @@
+<style>
+.pc-wrap{max-width:780px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;font-size:16px;word-break:keep-all;}
+.pc-meta{font-size:13px;color:#6b7a83;border-bottom:1px solid #e6ebee;padding-bottom:10px;margin:0 0 18px;}
+.pc-wrap h2{font-size:20px;line-height:1.45;margin:40px 0 12px;padding-left:11px;border-left:5px solid #22456b;color:#16324f;}
+.pc-wrap h3{font-size:16.5px;margin:26px 0 8px;color:#16324f;}
+.pc-wrap p{margin:0 0 14px;}
+.pc-wrap ul,.pc-wrap ol{margin:0 0 16px;padding-left:22px;}
+.pc-wrap li{margin:0 0 6px;}
+.pc-summary{background:#f2f6fa;border:1px solid #d3e1ec;border-radius:12px;padding:18px 20px;margin:20px 0 22px;}
+.pc-summary .t{font-weight:700;font-size:17px;color:#16324f;margin:0 0 10px;}
+.pc-summary ol{margin:0;padding-left:20px;}
+.pc-summary li{margin:0 0 9px;}
+.pc-toc{background:#fafbfc;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:0 0 10px;}
+.pc-toc p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-toc ol{margin:0;padding-left:20px;font-size:15px;color:#3b4a52;}
+.pc-table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:13.6px;}
+.pc-table th,.pc-table td{border:1px solid #dde3ea;padding:8px 6px;text-align:center;vertical-align:middle;}
+.pc-table th{background:#eef3f8;color:#16324f;font-weight:700;line-height:1.4;}
+.pc-table td.h{background:#f8fafc;font-weight:600;text-align:left;}
+.pc-table td.l{text-align:left;}
+.pc-table td.warn{color:#b03a2e;font-weight:700;}
+.pc-table td.ok{color:#1f7a4d;font-weight:700;}
+.pc-table .sub{font-size:11.5px;color:#7b8794;font-weight:400;}
+.pc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.pc-cap{font-size:12.5px;color:#6f7b85;text-align:left;margin:6px 0 22px;line-height:1.65;}
+.pc-case{background:#fbfbf8;border:1px solid #e9e4d9;border-radius:10px;padding:14px 18px;margin:14px 0 18px;}
+.pc-case .who{font-weight:700;color:#16324f;margin:0 0 8px;font-size:15.5px;}
+.pc-case p{margin:0 0 8px;font-size:15px;}
+.pc-case p:last-child{margin:0;}
+.pc-faq{border-top:1px solid #e5e5e5;padding-top:14px;margin-top:16px;}
+.pc-faq .q{font-weight:700;color:#16324f;margin:14px 0 4px;}
+.pc-links{background:#f7f9fb;border:1px solid #e7ecef;border-radius:10px;padding:14px 18px;margin:22px 0;}
+.pc-links a{color:#1f5f8b;}
+.pc-notice{font-size:13px;color:#5e6b73;background:#fafafa;border:1px dashed #ddd;border-radius:8px;padding:11px 13px;margin:16px 0;line-height:1.65;}
+.pc-check{background:#fffdf6;border:1px solid #eddfbc;border-radius:10px;padding:14px 18px;margin:16px 0;}
+.pc-check p{margin:0 0 6px;font-weight:700;color:#16324f;}
+.pc-check ul{list-style:none;padding-left:0;margin:0;}
+.pc-check li{margin:0 0 7px;padding-left:20px;position:relative;}
+.pc-check li:before{content:'☐';position:absolute;left:0;color:#b07a18;font-weight:700;}
+.pc-key{background:#eef7f2;border-left:4px solid #1f7a4d;padding:12px 16px;margin:14px 0 18px;border-radius:0 8px 8px 0;font-weight:600;color:#174a33;}
+.pc-src{font-size:13px;color:#55636d;line-height:1.9;}
+.pc-src a{color:#1f5f8b;}
+.pc-img{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;}
+</style>
+<div class="pc-wrap">
+<p class="pc-meta">2027년 1월 2일 작성 · 2027년 1월 2일 오후 6시 확인 · 청와대·재정경제부 발표(2026-12-29) · 소득세법(법률 제22151호) · 조세특례제한법(법률 제22159호) · 돈되는 노트</p>
+<p>2026년 12월 29일 청와대가 '월급방위대' 1호 과제를 꺼내 들었어요. 소득세 과표 하위 두 칸을 올리고 식대 비과세를 월 25만 원으로 높여 직장인 세 부담을 덜겠다는 거였죠. 그런데 숫자를 뜯어보면 연봉 5,000만 원 직장인이 1년에 돌려받는 돈은 19만 원, 한 달 1만 6,000원이에요. 그 사이 2027년 근로소득세는 102조 원을 넘어섰고, 1월 급여명세서에서는 세금보다 보험료가 먼저 오릅니다.</p>
+<p>그래서 오늘은 "내 연봉이면 얼마나 줄어드는지", "왜 월급은 오히려 줄어드는지", "이게 벌써 확정된 얘기인지"를 하나씩 따져 볼게요.</p>
+
+<div class="pc-summary">
+<p class="t">바쁜 분들을 위한 결론 3줄</p>
+<ol>
+<li><strong>세금이 줄긴 해요, 최대 39만 6,000원</strong> — 과표 1,400만→1,500만 원(6%), 5,000만→5,300만 원(15%)으로 올리고 식대 비과세는 월 20만→25만 원. 연봉 5,000만 원은 19만 8,000원, 8,500만 원은 최대 55만 4,400원(지방세 포함). 단 2027년 1월 2일 기준 정부 발표안이고 국회 통과 전이에요.</li>
+<li><strong>받는 사람이 한정돼 있어요</strong> — 과표 1,400만 원 이하·면세자 32.5%는 0원, 식대가 20만 원 이하면 0원, 연봉 1억 2,000만 원이 넘으면 공제한도를 줄인다고만 했어요(폭 미정). 8,800만 원 구간은 이번에도 그대로예요.</li>
+<li><strong>1월 월급은 오히려 줄어요</strong> — 국민연금 5.0%, 고용보험 1.0%, 장기요양 13.90%로 연봉 5,000만 원은 1년에 18만 원 보험료를 더 내요. 감세 19만 8,000원과 맞대 보면 1년 순증은 1만 8,000원이에요. 과표 조정은 2028년 초 연말정산에나 돌아와요.</li>
+</ol>
+</div>
+
+<div class="pc-toc">
+<p>이 글에서 알 수 있는 것</p>
+<ol>
+<li>102조 원, 이 돈 다 어디서 오나요?</li>
+<li>12월 29일 청와대가 꺼낸 카드 네 장</li>
+<li>과표 1,400만→1,500만·5,000만→5,300만, 내 과표는 얼마?</li>
+<li>내 연봉이면 세금이 얼마나 줄까요?</li>
+<li>식대 25만 원, 안 받으면 소용없어요</li>
+<li>1억 2,000만 원 넘으면 오히려 불리할 수도 있어요</li>
+<li>8,800만 원은 왜 또 그대로인가요?</li>
+<li>"2년마다 물가 반영" 말만 믿어도 될까요</li>
+<li>세금 2조 6,000억 돌려줘도 102조는 그대로</li>
+<li>월급방위대, 2호 과제는 아직</li>
+<li>그래서 1월 월급은 오히려 줄어요</li>
+<li>연봉 5,000만 원, 한 해 따져보니 +1만 8,000원</li>
+<li>저소득·면세자는 근로장려금으로</li>
+<li>찬성과 반대, 양쪽 목소리</li>
+<li>국회에서 언제 통과되나요? 지금 해 둘 것</li>
+</ol>
+</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-02-evening/cover.jpg" alt="유리처럼 비치는 월급봉투에서 금화가 국고 건물로 흘러 들어가고 뒤편 계단식 세율 구간과 식판이 놓인 일러스트">
+<p class="pc-cap">유리지갑에서 국고로 흘러가는 근로소득세. (일러스트)</p>
+
+<h2>102조 원, 이 돈 다 어디서 오나요?</h2>
+<p>2027년 세입예산에 잡힌 근로소득세는 102조 4,446억 원이에요. 2027년 국세수입 584조 4,000억 원의 17.5%, 소득세 180조 원의 절반을 훌쩍 넘는 56.9%예요. 하루로 나누면 2,805억 원, 시간으로 나누면 11억 7,000만 원꼴이에요.</p>
+<p>2023년 59조 1,000억 원에서 2025년 68조 4,216억 원, 2026년 재추계 77조 7,000억 원, 2027년 102조 4,446억 원으로 왔어요. 4년 만에 73.3% 늘었고, 2026년에서 2027년 사이에만 24조 7,000억 원(31.8%)이 뛰었어요. 그런데 같은 기간 2026년 1~11월 평균 물가는 2023년보다 7.3% 오르는 데 그쳤죠. 과표 구간은 2023년 이후 그대로였으니, 월급이 물가만큼 올라도 더 높은 세율 칸으로 밀려나는 '스텔스 증세'가 쌓인 거예요.</p>
+
+<h2>12월 29일 청와대가 꺼낸 카드 네 장</h2>
+<p>임광현 대통령 비서실장이 2026년 12월 29일 오후 춘추관에서 발표한 내용은 네 가지예요. ① 6% 과표 상한을 1,400만 원에서 1,500만 원으로, 15% 상한을 5,000만 원에서 5,300만 원으로 올리기 ② 2년마다 물가를 반영해 과표 구간 다시 조정하기 ③ 식대 비과세를 월 20만 원에서 25만 원으로 올리기 ④ 연봉 1억 2,000만 원이 넘으면 공제한도를 줄이기.</p>
+<p>임 실장은 "세금을 깎아주는 정책이 아니라 덜 늘어나게 완화하는 조절 장치"라고 했어요. 발표 전 11월 27일~12월 6일 대국민 정책제안에는 1만 5,058건이 들어왔다고 해요.</p>
+<div class="pc-notice">여기서 꼭 짚을 게 있어요. 이 네 가지는 모두 2026년 12월 29일 정부가 내놓은 추진안이에요. 2027년 1월 2일 기준으로 소득세법 개정안은 아직 국회에 발의되지 않았어요. 국회를 통과해야 효력이 생기는 안이라는 뜻이에요.</div>
+
+<h2>과표 1,400만→1,500만·5,000만→5,300만, 내 과표는 얼마?</h2>
+<p>과표는 연봉이 아니라 연봉에서 근로소득공제·기본공제·보험료 공제 등을 다 뺀 '세금을 매기는 기준'이에요. 정부 예시를 보면 총급여 5,000만 원이면 과표가 약 3,000만 원, 총급여 8,300만~8,500만 원이면 과표가 약 5,300만 원쯤 돼요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>과세표준</th><th>지금 세율</th><th>정부안 세율</th><th>내 세금 변화</th></tr>
+<tr><td class="h">1,400만 원까지</td><td>6%</td><td>1,500만 원까지 6%</td><td class="warn">과표 1,400만 원 이하는 0원</td></tr>
+<tr><td class="h">1,400만 초과~5,000만 원</td><td>15%</td><td>1,500만 초과~5,300만 원 15%</td><td>최대 39만 6,000원</td></tr>
+<tr><td class="h">5,000만 초과~8,800만 원</td><td>24%</td><td>5,300만 초과~8,800만 원 24%</td><td>위와 같음</td></tr>
+<tr><td class="h">8,800만 초과~1억 5,000만 원</td><td>35%</td><td class="warn">그대로 35%</td><td class="warn">구간 동결</td></tr>
+</table>
+</div>
+<p class="pc-cap">근거: 소득세법 제55조(시행 2027. 1. 1., 법률 제22151호), 2026년 12월 29일 정부 발표. 38·40·42·45% 상위 구간은 그대로다.</p>
+<div class="pc-case">
+<p class="who">사례 — 과표 1,400만 원(총급여 3,000만 원 안팎) 직장인</p>
+<p>6% 구간이 1,500만 원까지 넓어져도 과표가 1,400만 원에 머무르면 세금은 1원도 안 줄어요. 같은 6%를 그대로 적용받기 때문이에요. 소득세를 안 내는 면세자(2024년 귀속 32.5%)도 똑같이 0원이에요.</p>
+</div>
+<p>내 과표가 1,400만 원 이하면 세금이 0원만큼 줄어요. 이미 6% 구간 안이라 칸이 넓어져도 같은 6%를 적용받거든요. 과표 1,500만 원에 이르면 9만 원(지방세 포함 9만 9,000원), 5,300만 원을 넘어서면 36만 원(지방세 포함 39만 6,000원)에서 감세가 멈춰요. 그 위로는 연봉이 10억이어도 똑같이 39만 6,000원이에요.</p>
+
+<h2>내 연봉이면 세금이 얼마나 줄까요?</h2>
+<p>정부가 내놓은 예시는 두 개예요. 총급여 5,000만 원은 연 19만 원, 8,500만 원은 최대 55만 원이에요. 식대 25만 원을 받는다는 전제로 산출세액을 직접 계산해 보면 조금 더 나와요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>총급여</th><th>과표 조정</th><th>식대 비과세(연 60만 원)</th><th>합계(지방세 포함)</th><th>정부 발표</th></tr>
+<tr><td class="h">5,000만 원</td><td>9만 9,000원</td><td>9만 9,000원(15% 구간)</td><td class="ok">19만 8,000원</td><td>약 19만 원</td></tr>
+<tr><td class="h">8,500만 원</td><td>39만 6,000원</td><td>15만 8,400원(24% 구간)</td><td class="ok">55만 4,400원</td><td>최대 55만 원</td></tr>
+</table>
+</div>
+<p class="pc-cap">식대 월 25만 원 수령, 총급여 5,000만 원은 과표 3,000만 원·8,500만 원은 과표 5,300만 원 기준. 정부 발표와의 차이는 근로소득세액공제·과표 반올림에서 나온다.</p>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-02-evening/chart1.png" alt="과세표준별 감세액 막대 차트(1,400만 원 0원, 3,000만·5,000만 9.9만 원, 5,300만 이상 39.6만 원)와 근로소득세수 2023년 59.1조에서 2027년 102.4조 막대 차트">
+<p class="pc-cap">왼쪽: 감세는 최대 39만 6,000원에서 멈춘다. 오른쪽: 근로소득세는 4년 만에 73.3% 늘어 102조 원을 넘었다. (차트)</p>
+<p>연봉 5,000만 원은 한 달로 나누면 1만 6,500원이에요. 커피 한 잔 값이죠. 8,500만 원은 한 달 4만 6,000원꼴이고요. 이 돈은 2027년 월급에서 바로 빠지는 게 아니라 2028년 초 연말정산에서 돌려받는 돈이에요.</p>
+
+<h2>식대 25만 원, 안 받으면 소용없어요</h2>
+<p>식대 비과세는 회사가 밥을 안 주는 대신 급여로 주는 식대에만 붙어요. 지금은 월 20만 원까지 비과세인데, 정부안은 이걸 25만 원으로 올리는 거예요. 5만 원×12개월, 1년에 60만 원이 새로 비과세돼요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>매달 받는 식대</th><th>지금 비과세</th><th>정부안 비과세</th><th>내게 생기는 혜택</th></tr>
+<tr><td class="h">구내식당(식대 0원)</td><td>—</td><td>—</td><td class="warn">0원</td></tr>
+<tr><td class="h">17만 원</td><td>17만 원</td><td>17만 원</td><td class="warn">0원</td></tr>
+<tr><td class="h">20만 원</td><td>20만 원</td><td>20만 원</td><td class="warn">0원</td></tr>
+<tr><td class="h">25만 원</td><td>20만 원</td><td>25만 원</td><td class="ok">연 60만 원 비과세</td></tr>
+<tr><td class="h">30만 원</td><td>20만 원</td><td>25만 원</td><td class="ok">연 60만 원(5만 원은 과세)</td></tr>
+</table>
+</div>
+<p>재정경제부 관계자는 "현재 식대가 17만 원가량인데 조금만 더 챙겨주면 직장인이 세금 없이 고스란히 받을 수 있다"며 회사에 식대 인상을 요청했어요. 반대로 말하면 식대가 20만 원 이하인 직장인은 이번 발표로 달라지는 게 없어요. 회사가 식대를 25만 원으로 올려 줘야 혜택이 생겨요.</p>
+<div class="pc-case">
+<p class="who">사례 — 식대 17만 원 직장인 vs 식대 25만 원 직장인</p>
+<p>17만 원을 받으면 비과세 한도가 올라가도 새로 빠지는 금액이 없어요. 25만 원을 받으면 연 60만 원이 비과세돼 총급여 5,000만 원 기준 세금이 9만 9,000원 줄어요. 같은 회사 동료라도 식대가 얼마냐에 따라 혜택이 갈려요.</p>
+</div>
+
+<h2>1억 2,000만 원 넘으면 오히려 불리할 수도 있어요</h2>
+<p>정부는 "연봉 1억 2,000만 원 초과자의 공제한도를 축소하겠다"고만 했어요. 얼마나 어떻게 줄일지는 아직 안 정했어요. 여기서 공제한도는 근로소득세액공제 한도를 말해요.</p>
+<p>그런데 현행 소득세법을 보면 총급여 1억 2,000만 원이 넘는 사람의 근로소득세액공제 한도는 이미 20만 원 하한에 걸려 있어요. 총급여 1억 2,060만 원부터는 연봉이 얼마든 한도가 20만 원이에요. 이걸 0원으로 낮춘다 해도 최대 22만 원(지방세 포함)이 더 빠지는 정도예요.</p>
+<div class="pc-case">
+<p class="who">사례 — 연봉 1억 5,000만 원, 공제한도 20만 원이 사라진다면</p>
+<p>과표 조정으로 39만 6,000원을 아끼고, 근로소득세액공제 20만 원(지방세 포함 22만 원)을 잃으면 순감세는 17만 6,000원이 돼요. 39만 6,000원을 그대로 받는 게 아니라 상당 부분을 도로 토해내는 셈이에요.</p>
+</div>
+
+<h2>8,800만 원은 왜 또 그대로인가요?</h2>
+<p>세율이 24%에서 35%로 껑충 뛰는 과표 8,800만 원 기준은 2008년에 만들어진 뒤 19년째 제자리예요. 2023년에도, 이번에도 하위 두 칸만 손댔어요. 문화일보는 2008년 대비 2026년 11월까지 물가가 47.4% 올랐으니 이 기준이 1억 2,970만 원 안팎이어야 한다고 짚었어요.</p>
+<p>총급여 1억 원이 넘는 근로자는 2008년 1.4%에서 2024년 7.3%로 5.2배 늘었어요. 재경제부는 "고소득층보다 서민·중산층에 초점을 맞췄고 재정 효과도 고려했다"고 설명했어요.</p>
+
+<h2>"2년마다 물가 반영" 말만 믿어도 될까요</h2>
+<p>정부는 2년마다 물가에 맞춰 과표 구간을 조정하는 '실질적 물가연동제'를 하겠다고 했어요. 하지만 물가가 오르면 과표가 자동으로 따라 올라가는 산식은 없어요. 2년마다 정부가 세법 개정을 추진해야 하고, 법적 구속력도 없어요. 재정경제부도 "미국처럼 매년 자동으로 연동하는 제도는 아니다"라고 했어요.</p>
+<p>면세자 비율이 32.5%로 높은 상황에서 물가연동제가 면세자를 더 늘릴 수 있다는 우려도 나와요. 2024년 한국의 GDP 대비 소득세 비중은 5.1%로 OECD 평균 8.4%보다 낮아요. 재경제부는 2026년 6월 국회 보고서에서 신중한 입장을 보였다가 6개월 만에 방향을 바꿨어요.</p>
+
+<h2>세금 2조 6,000억 돌려줘도 102조는 그대로</h2>
+<p>정부가 추산한 세수 감소는 과표 조정 2조 6,000억 원, 식대 비과세 1,400억 원, 합쳐서 2조 7,000억 원이에요. 2027년 근로소득세 102조 4,000억 원의 2.6%예요. 5년 단순 합산 13조 원이에요.</p>
+<p>재경제부는 2027년 4월 임시국회에서 통과되면 2027년 세입에 1조 2,000억~1조 5,000억 원 정도 영향이 있을 것으로 보고, 세입예산 조정은 필요 없다고 했어요. 돌려주는 돈보다 걷히는 돈이 훨씬 빠르게 느는 구조예요.</p>
+
+<h2>월급방위대, 2호 과제는 아직</h2>
+<p>청와대는 2호 과제도 곧 발표할 예정이에요. 2호는 세제 개편보다 직장인의 가처분소득을 늘리는 쪽에 초점을 맞춘다고 해요. 1호가 세금 19만 원짜리라면, 2호에 기대를 걸어 볼 만한 이유는 그 때문이에요.</p>
+<p>여야가 이미 낸 법안도 있어요. 박선원 의원은 5,000만~8,800만 원 구간을 6,000만~1억 원으로 올리는 안을, 이인선 의원은 매년 물가를 반영하는 안을 냈어요. 임광현 비서실장도 의원 시절 식대 비과세 상향안을 대표발의했어요.</p>
+
+<h2>그래서 1월 월급은 오히려 줄어요</h2>
+<p>2027년 1월부터 국민연금은 9.5%에서 10.0%로(근로자 몫 4.75→5.0%), 고용보험은 1.8%에서 2.0%로(근로자 몫 0.9→1.0%) 올랐어요. 장기요양은 건강보험료의 13.14%에서 13.90%로 올랐고 건강보험은 7.19%로 동결됐어요. 고용보험 인상은 2026년 12월 31일 대통령령 제37053호로 공포돼 2027년 1월 1일부터 시행됐어요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>총급여</th><th>국민연금</th><th>장기요양</th><th>고용보험</th><th>월 증가</th><th>연 증가</th></tr>
+<tr><td class="h">3,000만 원</td><td>5,750원</td><td>628원</td><td>2,300원</td><td>8,678원</td><td>10만 4,136원</td></tr>
+<tr><td class="h">4,000만 원</td><td>7,834원</td><td>856원</td><td>3,133원</td><td>11,823원</td><td>14만 1,876원</td></tr>
+<tr><td class="h">5,000만 원</td><td>9,917원</td><td>1,084원</td><td>3,967원</td><td class="warn">14,967원</td><td class="warn">17만 9,604원</td></tr>
+<tr><td class="h">7,000만 원</td><td>14,083원</td><td>1,539원</td><td>5,633원</td><td>21,256원</td><td>25만 5,072원</td></tr>
+<tr><td class="h">1억 원</td><td>16,475원</td><td>2,223원</td><td>8,133원</td><td>26,831원</td><td>32만 1,972원</td></tr>
+</table>
+</div>
+<p class="pc-cap">비과세 식대 월 20만 원 포함 총급여 기준, 2027년 확정 요율(국민연금 5.0%, 건강보험 3.595% 동결, 장기요양 건보료의 13.90%, 고용보험 1.0%). 국민연금 기준소득월액 상한 659만 원(2027년 1~6월).</p>
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-02-evening/chart2.png" alt="총급여 5,000만 원 연간 세금 감소 19.8만 원과 보험료 증가 18.0만 원, 순증 1.8만 원 막대와 연봉별 4대보험 월 증가액 차트">
+<p class="pc-cap">세금 19만 8,000원 아끼고 보험료 18만 원 더 내는 구조. (차트)</p>
+
+<div class="pc-case">
+<p class="who">사례 — 연봉 5,000만 원, 2027년 1월 급여명세서</p>
+<p>세전 월급 416만 7,000원(식대 20만 원 포함) 기준으로 국민연금 9,917원, 장기요양 1,084원, 고용보험 3,967원이 늘어 월 1만 4,967원이 더 빠져요. 소득세는 2026년과 같아요. 과표 조정은 2027년에 번 소득을 기준으로 2028년 초 연말정산에나 반영돼요.</p>
+</div>
+
+<h2>연봉 5,000만 원, 한 해 따져보니 +1만 8,000원</h2>
+<p>5,000만 원 버는 직장인의 1년을 따져 보면 세금은 19만 8,000원 줄고 보험료는 17만 9,604원 늘어요. 차이는 1만 8,000원, 한 달 1,500원꼴이에요.</p>
+<p>2027년 1월 명세서를 보면 소득세는 간이세액표대로 그대로인데 보험료만 1만 4,967원 늘어서 실수령액은 1만 5,000원 줄어 보일 거예요. 감세는 2028년 초 연말정산 때 정산돼요. 식대가 25만 원으로 오르면 보험료 과세 월급이 5만 원 줄어 월 5,048원(연 6만 원가량) 보험료가 더 내려갈 수 있어요. 이 부분은 급여 형태에 따라 달라요.</p>
+<p>이재명 대통령은 2026년 12월 30일 X에 "노동자들 세금 2조 6000억원이 줄고 그만큼 실질소득이 증가하는데, 2조 6000억원이 찔끔은 아닐 것"이라고 적었어요. 맞는 말이면서도, 한 사람당 1년에 19만 원은 월급명세서에서는 잘 안 보이는 숫자예요.</p>
+
+<h2>저소득·면세자는 근로장려금으로</h2>
+<p>소득세를 안 내는 면세자는 2024년 귀속 기준 32.5%, 세 명 중 한 명꼴이에요. 이들에게 과표 구간 상향은 0원이에요. 대신 2027년 귀속 근로장려금부터 소득요건과 최대 지급액이 올라요. 조세특례제한법 개정(법률 제22159호)에 따른 거예요.</p>
+<div class="pc-scroll">
+<table class="pc-table">
+<tr><th>가구</th><th>2027년 귀속 소득기준</th><th>최대 지급액</th><th>전과 비교</th></tr>
+<tr><td class="h">단독</td><td>2,600만 원 미만</td><td class="ok">180만 원</td><td>165만 원</td></tr>
+<tr><td class="h">홑벌이</td><td>3,700만 원 미만</td><td class="ok">310만 원</td><td>285만 원</td></tr>
+<tr><td class="h">맞벌이</td><td>5,200만 원 미만</td><td class="ok">360만 원</td><td>330만 원</td></tr>
+</table>
+</div>
+<p class="pc-cap">근로장려금은 2027년 9월 신청분부터 새 기준이 적용된다. 재산 요건 등 나머지 요건은 별도로 충족해야 한다.</p>
+
+<h2>찬성과 반대, 양쪽 목소리</h2>
+<p>반대 쪽은 "반쪽 개편"이라고 말해요. 8,800만 원 구간은 그대로 두고 하위 두 칸만 올렸고, 물가연동제는 법적 구속력이 없으며, 고소득층 혜택은 39만 6,000원에서 끊긴다는 거예요. 홍기용 인천대 교수는 "물가 상승이 저소득층만의 일이 아닌데 하위 구간만 조정했다"며 "피부로 느끼는 감세는 크지 않을 것"이라고 했어요.</p>
+<p>재정 쪽 우려도 있어요. 면세자가 더 늘고, 세수의 근간인 소득세가 흔들릴 수 있다는 거예요. 김현동 배재대 교수는 "우리나라 소득세 실효세율이 낮은 상황에서 물가연동제로 가면 다른 세목에도 요구가 이어질 수 있다"고 했어요. 반면 정부는 "서민·중산층에 초점을 맞춘 방안", "정권이 바뀌어도 합리적인 제도는 유지해야 한다"고 맞섰어요.</p>
+
+<h2>국회에서 언제 통과되나요? 지금 해 둘 것</h2>
+<div class="pc-check">
+<p>2027년 1월 2일 기준으로 확인할 것</p>
+<ul>
+<li>2026년 귀속 연말정산(2027년 1~2월)에서 내 과표와 총급여를 확인한다. 과표 1,400만 원 이하면 혜택은 0원이다.</li>
+<li>급여명세서에서 식대가 월 20만 원을 넘는지 본다. 20만 원 이하면 식대 혜택은 0원이다.</li>
+<li>1월 급여명세서에서 국민연금 5.0%, 고용보험 1.0%, 장기요양 13.90%가 반영됐는지 확인한다.</li>
+<li>총급여 1억 2,000만 원을 넘으면 공제한도 축소 방식이 정해지는지 지켜본다.</li>
+<li>2027년 1~4월 국회 발의·통과 여부를 확인한다. 그전에는 확정된 금액이 아니다.</li>
+</ul>
+</div>
+<p>내 세금이 얼마나 달라지는지 궁금하면 <a href="https://turtlepark88-lab.github.io/tax-calc/">연말정산 절세 계산기</a>에 총급여와 공제를 넣어 직접 계산해 볼 수 있어요. 계산기는 현행 세율표 기준이라 이번 정부안은 국회 통과 뒤 반영 여부를 확인해야 해요.</p>
+
+<h2>자주 묻는 질문</h2>
+<div class="pc-faq">
+<div class="q">Q. 1월 월급명세서에서 소득세가 줄어든 걸 못 봤어요. 왜 그런가요?</div><p>A. 과표 구간 조정은 2027년에 번 소득을 기준으로 2028년 초 연말정산 때 정산되는 거라 2027년 1월 명세서의 소득세는 그대로예요. 오히려 1월부터 국민연금 5.0%, 고용보험 1.0%, 장기요양 13.90%가 적용돼 보험료가 먼저 늘어요. 식대 비과세 25만 원은 법이 통과된 뒤 지급분부터 원천징수에 반영돼요.</p>
+<div class="q">Q. 식대를 월 20만 원만 받고 있는데도 혜택이 있나요?</div><p>A. 없어요. 식대 비과세가 20만 원에서 25만 원으로 오르는 거라, 지금 받는 식대가 20만 원 이하면 추가로 비과세되는 금액이 0원이에요. 회사 구내식당을 이용하거나 식대를 급여로 받지 않는 경우도 마찬가지예요. 월 25만 원을 받아야 연 60만 원이 새로 비과세돼요.</p>
+<div class="q">Q. 연봉 1억 2,000만 원이 넘으면 세금이 오히려 늘어나나요?</div><p>A. 과표 조정으로 소득세 36만 원(지방세 포함 39만 6,000원)을 덜 내는 건 똑같아요. 다만 정부가 연봉 1억 2,000만 원 초과자의 공제한도를 축소하겠다고만 밝혀서 폭은 아직 몰라요. 현행 근로소득세액공제 한도가 총급여 1억 2,060만 원부터 이미 20만 원 하한이라, 이걸 0원으로 낮춘다 해도 최대 22만 원(지방세 포함)이 상쇄돼 순감세는 17만 6,000원 수준이 돼요.</p>
+</div>
+
+<h2>확인한 자료와 함께 볼 글</h2>
+<p class="pc-src">
+· 재정경제부·정책브리핑 「직장인 세부담 줄인다…소득세 과표구간 상향·식대 비과세 확대」(2026. 12. 29.) — <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978926">korea.kr</a> · 청와대 브리핑 — <a href="https://www.korea.kr/briefing/presidentView.do?newsId=148978959">korea.kr</a> · 보도자료 — <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795815">korea.kr</a><br>
+· 소득세법 [시행 2027. 1. 1.] [법률 제22151호] — <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95">law.go.kr</a> · 조세특례제한법 [법률 제22159호] — <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95">law.go.kr</a> · 국회 의안정보 — <a href="https://likms.assembly.go.kr/bill/main.do">likms.assembly.go.kr</a><br>
+· 연합뉴스(2026. 12. 29.) — <a href="https://www.yna.co.kr/view/AKR20261229098551001">yna.co.kr</a> · 머니투데이(2026. 12. 29.) — <a href="https://www.mt.co.kr/economy/2026/12/30/2026122921500836554">mt.co.kr</a> · 세계일보(2026. 12. 29.) — <a href="https://www.segye.com/newsView/20261229511846">segye.com</a> · 문화일보(2026. 12. 30.) — <a href="https://www.munhwa.com/article/11642284">munhwa.com</a><br>
+· 이데일리(2026. 12. 29.) — <a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03995046645683440">edaily.co.kr</a> · 헤럴드경제(2026. 12. 30.) — <a href="https://biz.heraldcorp.com/article/10983877">heraldcorp.com</a> · 시대신문(2026. 12. 31.) — <a href="https://www.sidae.com/article/2026123117480176626">sidae.com</a> · 매일경제TV(2027. 1. 2.) — <a href="https://mbnmoney.mbn.co.kr/mobile/view?news_no=MM1005996941">mbnmoney.mbn.co.kr</a><br>
+· 국회예산정책처 「2027년도 예산안 검토보고」·이택스뉴스(2026. 11. 26.) — <a href="https://www.etaxnews.com/news/articleView.html?idxno=11000">etaxnews.com</a> · 국세청 보도참고자료(2026. 12. 17.) — <a href="https://nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356796">nts.go.kr</a> · 디지털타임스(2026. 12. 31.) — <a href="https://www.dt.co.kr/article/12103316">dt.co.kr</a>
+</p>
+<div class="pc-links">
+<p><strong>함께 보면 좋은 글</strong></p>
+<ul>
+<li><a href="https://goldmoneytree-us.blogspot.com/2027/01/2027-birth-adoption-tax-credit-end.html">2027년 출산·입양 세액공제 폐지, 1월생 0원·대체법은 계류</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2027/01/2027-sunset-bills-5-passed-3-lapsed.html">2027년 일몰법 5건 극적 통과, 담뱃세 443원·1주택 재산세 확정</a></li>
+<li><a href="https://goldmoneytree-us.blogspot.com/2027/01/2027-income-tax-102t-bracket-reform.html">Blogger — 2027년 근로소득세 102조 시대, 연봉 5,000만 감세 19만원뿐</a></li>
+<li><a href="https://turtlepark88-lab.github.io/tax-calc/">연말정산 절세 계산기</a> · <a href="https://turtlepark88-lab.github.io/">계산기·가이드 모음</a></li>
+</ul>
+</div>
+
+<img class="pc-img" src="https://turtlepark88-lab.github.io/img/2027-01-02-evening/action.jpg" alt="월급명세서를 들고 걱정스러운 표정의 직장인, 동전 저울과 밥그릇, 우산 아래 체크리스트 판이 있는 일러스트">
+<p class="pc-cap">세금은 2028년 초 연말정산에 돌아오고, 보험료는 2027년 1월부터 먼저 빠진다. (일러스트)</p>
+<div class="pc-notice">2027년 1월 2일 오후 6시 기준 보도와 법령 원문으로 정리한 일반 안내예요. 소득세법 개정안은 2027년 1월 2일 기준 국회에 발의되지 않은 정부 추진안이고, 국회 심의 과정에서 금액과 방식이 달라질 수 있어요. 세액은 산출세액 기준 단순 계산이라 개인의 공제·세액공제에 따라 달라져요.</div>
+</div>
